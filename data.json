@@ -348,7 +348,21 @@
       "Previously expected a gradual, managed return to Red Sea shipping; Hapag-Lloyd's Q1 2027 full Suez target raises near-term vessel bunching and yard-congestion risks at Antwerp.": "Eerder werd een geleidelijke, beheerste terugkeer naar de Rode Zee verwacht; Hapag-Lloyds doel om in Q1 2027 volledig via het Suezkanaal te varen vergroot op korte termijn het risico op scheepsophoping en terminalcongestie in Antwerpen.",
       "Previously assumed industrial water reuse was mainly an engineering hurdle; proving 23-billion-litre technical potential shifts the primary bottleneck to commercial water pricing.": "Eerder werd aangenomen dat industrieel waterhergebruik vooral een technische uitdaging was; het bewezen potentieel van 23 miljard liter verschuift het voornaamste knelpunt naar commerciële waterprijzen.",
       "Previously viewed Rotterdam as the unchallenged Benelux bunker leader; Antwerp-Bruges pulling 15% ahead in 9M 2026 shows regulatory timing can rapidly shift marine fuel market share.": "Eerder gold Rotterdam als de onbetwiste Benelux-bunkermarktleider; dat Antwerp-Bruges in de eerste negen maanden van 2026 15% vooruitloopt, toont hoe regelgevingstiming marktaandeel snel kan verschuiven.",
-      "Previously feared H1 strikes and spills had caused lasting container share loss; Q3's strongest volume since late 2020 confirms resilient shipper demand despite elevated empty-box imbalances.": "Eerder werd gevreesd dat stakingen en incidenten in de eerste jaarhelft blijvend containerverlies hadden veroorzaakt; het sterkste derde kwartaal sinds eind 2020 bevestigt veerkrachtige verladersvraag ondanks veel lege containers."
+      "Previously feared H1 strikes and spills had caused lasting container share loss; Q3's strongest volume since late 2020 confirms resilient shipper demand despite elevated empty-box imbalances.": "Eerder werd gevreesd dat stakingen en incidenten in de eerste jaarhelft blijvend containerverlies hadden veroorzaakt; het sterkste derde kwartaal sinds eind 2020 bevestigt veerkrachtige verladersvraag ondanks veel lege containers.",
+      "European Commission opens in-depth probe into €131m Belgian restructuring aid for Lineas": "Europese Commissie start diepgaand onderzoek naar € 131 miljoen Belgische herstructureringssteun voor Lineas",
+      "Brussels doubts the aid is proportionate because no private investor is putting in money on a similar scale. Most other conditions appear to be met.": "Brussel betwijfelt of de steun evenredig is, omdat geen private investeerder op vergelijkbare schaal geld inbrengt. Aan de meeste andere voorwaarden lijkt te zijn voldaan.",
+      "Lineas, which runs the port's consolidated rail freight services, faces an open state-aid probe on its €131 million rescue. That adds uncertainty to the rail pooling the port counts on to move containers off roads.": "Lineas, dat de gebundelde spoorgoederendiensten van de haven uitvoert, krijgt te maken met een openstaand staatssteunonderzoek naar de reddingssteun van € 131 miljoen. Dat vergroot de onzekerheid rond de spoorbundeling waarop de haven rekent om containers van de weg te halen.",
+      "Rail consolidation by Lineas now depends on the outcome of an EU state-aid investigation.": "De spoorbundeling door Lineas hangt nu af van de uitkomst van een EU-onderzoek naar staatssteun.",
+      "Port of Antwerp-Bruges and Infrabel speed up Rail Trans Port Manager rollout": "Havenbedrijf Antwerp-Bruges en Infrabel versnellen de uitrol van Rail Trans Port Manager",
+      "The application shows train and wagon status in the port area to railway undertakings, siding owners, shippers and freight payers. Infrabel takes over the Antwerp-North hump yard from Lineas two weeks later.": "De toepassing toont de status van treinen en wagons in het havengebied aan spoorwegondernemingen, eigenaars van aansluitsporen, verladers en vrachtbetalers. Infrabel neemt twee weken later de rangeerheuvel Antwerpen-Noord over van Lineas.",
+      "Rail customers in the port get shared train and wagon status data just as Infrabel takes over the Antwerp-North hump yard from Lineas, changing who runs rail operations there.": "Spoorklanten in de haven krijgen gedeelde gegevens over de status van treinen en wagons, net nu Infrabel de rangeerheuvel Antwerpen-Noord overneemt van Lineas, waardoor verandert wie daar het spoorbedrijf uitvoert.",
+      "Infrabel replaces Lineas at the Antwerp-North hump yard, with train and wagon status visible to rail users.": "Infrabel vervangt Lineas op de rangeerheuvel Antwerpen-Noord, met zichtbare status van treinen en wagons voor spoorgebruikers.",
+      "Gains a rail tracking application that shows train and wagon status to port rail users.": "Krijgt een trackingtoepassing die de status van treinen en wagons toont aan spoorgebruikers in de haven.",
+      "US ambassador Bill White says US LNG worth $45 billion will flow to Belgium": "Amerikaanse ambassadeur Bill White: Amerikaans lng ter waarde van 45 miljard dollar stroomt naar België",
+      "The ambassador expects US LNG to fill the gap left by the Russian ban and will announce a bid to replace Novatek at a Belgian terminal. The Financial Times reported it.": "De ambassadeur verwacht dat Amerikaans lng het gat opvult dat het Russische verbod achterlaat en zal een bod aankondigen om Novatek te vervangen bij een Belgische terminal. De Financial Times meldde dit.",
+      "A US bid to take over Novatek's role at a Belgian LNG terminal offers a route to re-anchor Zeebrugge LNG volumes lost to the Russian ban.": "Een Amerikaans bod om de rol van Novatek bij een Belgische lng-terminal over te nemen biedt een weg om de door het Russische verbod verloren lng-volumes in Zeebrugge opnieuw te verankeren.",
+      "Faces a US bid to replace Novatek at a Belgian LNG terminal.": "Krijgt te maken met een Amerikaans bod om Novatek te vervangen bij een Belgische lng-terminal.",
+      "Could receive US LNG volumes to replace terminated Russian contracts at Zeebrugge.": "Kan Amerikaanse lng-volumes ontvangen ter vervanging van beëindigde Russische contracten in Zeebrugge."
     }
   },
   "company_map": {
@@ -5109,41 +5123,6 @@
         }
       ]
     },
-    "tech:green-ammonia-export-infrastructure-121c9fa3-0b9b-4b31-91ad-7ab017b288b8": {
-      "level": 8,
-      "explainer": "green-ammonia-export-infrastructure",
-      "explainer_text": {
-        "headline": "Gulf states turn green hydrogen into ammonia, so clean energy can be exported by ship.",
-        "caption": "Ammonia can use existing shipping infrastructure, but production and dedicated export facilities still have to scale."
-      },
-      "description": [
-        "Green ammonia is being positioned by Gulf states as a key vector for clean energy exports, leveraging their established petrochemical expertise, port infrastructure, and global energy trade relationships. This strategy aims to maintain their position as major energy suppliers in a decarbonizing world.",
-        "As of August 2026, Saudi Arabia is actively developing green ammonia production and export facilities. The NEOM green hydrogen project, a significant undertaking, is in its commissioning phase with commercial operations anticipated in 2027. This project, alongside initiatives like the Saudi-German Hydrogen Bridge agreement and Oman's Hydrom projects, demonstrates a concrete shift towards building the necessary infrastructure for large-scale green ammonia export.",
-        "While ammonia can utilize existing shipping infrastructure, the development of dedicated export facilities and the scaling of green ammonia production are critical. Challenges remain in optimizing supply chains and addressing potential market failures that could inhibit the full development of this export industry, as highlighted by recent research."
-      ],
-      "history": [
-        {
-          "level": 2,
-          "reached_on": "2020-07-07",
-          "event": "Air Products, ACWA Power and NEOM signed an agreement for a USD 5 billion renewable-powered plant at NEOM to make 1.2 million t/yr of green ammonia for export; Air Products to transport it worldwide and crack it back to hydrogen.",
-          "confidence": "high",
-          "source": {
-            "url": "https://acwapower.com/en/media-center/latest-news/air-products-acwa-power-and-neom-sign-agreement-for-5-billion-production-facility-in-neom-powered-by-renewable-energy-for-production-and-export-of-green-hydrogen-to-global-markets/",
-            "title": "Air Products, ACWA Power and NEOM sign agreement for $5 billion production facility in NEOM powered by renewable energy for production and export of green hydrogen to global markets"
-          }
-        },
-        {
-          "level": 8,
-          "reached_on": "2023-05-22",
-          "event": "NEOM Green Hydrogen Company reached financial close (USD 8.4 billion) and secured an exclusive 30-year offtake agreement with Air Products for all green ammonia from the NEOM plant, for export.",
-          "confidence": "medium",
-          "source": {
-            "url": "https://acwapower.com/en/media-center/latest-news/neom-green-hydrogen-company-completes-financial-close-at-a-total-investment-value-of-usd-84-billion-in-the-world-s-largest-carbon-free-green-hydrogen-plant/",
-            "title": "NEOM Green Hydrogen Company completes financial close at a total investment value of USD 8.4 billion"
-          }
-        }
-      ]
-    },
     "tech:solid-state-transformers-ce89129a-9c6c-4606-990a-8efdf2402463": {
       "level": 7,
       "explainer": "solid-state-transformers",
@@ -5238,190 +5217,6 @@
             "relation": "same"
           },
           "url": "https://www.envisioning.com/hindsight/claims/mit-tr-quoted-2011-003"
-        }
-      ]
-    },
-    "tech:electrically-heated-firebrick-thermal-battery-455591a6-d08b-4dd4-b37c-d15f9298e075": {
-      "level": 8,
-      "explainer": "electrically-heated-firebrick-thermal-battery",
-      "explainer_text": {
-        "headline": "Intermittent renewable power goes into hot bricks, and continuous process heat comes out.",
-        "caption": "Air or steam passed through the insulated stack picks up stored heat for industry, reducing reliance on fossil fuels."
-      },
-      "description": [
-        "These systems store intermittent renewable electricity as sensible heat within insulated stacks of refractory ceramic bricks, reaching temperatures over 1,500 °C. When heat is needed, air or steam is passed through the brick matrix to deliver continuous process heat. This technology is particularly suited for high-temperature industrial applications such as cement, steel, food processing, and chemical manufacturing.",
-        "The primary advantage lies in its ability to provide a low-cost method for decarbonizing industrial heat, a sector that is challenging to electrify directly. By converting surplus renewable electricity into a storable thermal form, these batteries help balance grid supply and demand while reducing reliance on fossil fuels for industrial heat generation.",
-        "Commercial units are now operational at industrial sites, validating the technology's performance in real-world conditions. This marks a significant step towards widespread adoption, positioning firebrick thermal storage as a key enabler for industrial decarbonization. Current limitations may include the specific temperature requirements of certain niche industrial processes and the integration challenges with existing plant infrastructure."
-      ],
-      "history": [
-        {
-          "level": 2,
-          "reached_on": "2015-11",
-          "event": "Ibekwe and Forsberg (MIT) present FIRES at the ANS Winter Meeting. It converts low-price electricity into high-temperature firebrick heat for industrial applications.",
-          "confidence": "medium",
-          "source": {
-            "url": "https://www.osti.gov/biblio/1484358",
-            "title": "Firebrick Resistance-Heated Energy Storage: Existing Technology Base"
-          }
-        },
-        {
-          "level": 3,
-          "reached_on": "2021-02",
-          "event": "Daniel Stack's MIT PhD thesis reports measured resistivity of doped ceramic firebrick up to 1500 °C and a proof of concept of direct resistance heating of a small stack of doped samples.",
-          "confidence": "medium",
-          "source": {
-            "url": "https://dspace.mit.edu/handle/1721.1/130800",
-            "title": "Development of high-temperature firebrick resistance-heated energy storage (FIRES) using doped ceramic heating system"
-          }
-        },
-        {
-          "level": 4,
-          "reached_on": "2022",
-          "event": "Rondo founders O'Donnell and von Behrens proved their heat-battery brick prototype with a 200 kWh project. The result led to the 2 MWh Calgren installation.",
-          "confidence": "medium",
-          "source": {
-            "url": "https://www.latitudemedia.com/news/how-big-does-a-heat-battery-brick-need-to-be/",
-            "title": "How big does a heat battery brick need to be?"
-          }
-        },
-        {
-          "level": 5,
-          "reached_on": "2022",
-          "event": "Rondo Energy deployed small-scale brick heat batteries before its Calgren unit, starting with a 40 kWh project (with a 200 kWh project after it).",
-          "confidence": "low",
-          "source": {
-            "url": "https://www.latitudemedia.com/news/green-blueprint-rondo-energys-complicated-path-to-building-heat-batteries/",
-            "title": "Rondo Energy's complicated path to building heat batteries"
-          }
-        },
-        {
-          "level": 7,
-          "reached_on": "2023-03",
-          "event": "Rondo started a 2 MWh heat battery in commercial operation at Calgren Renewable Fuels' ethanol plant in Pixley, California.",
-          "confidence": "medium",
-          "source": {
-            "url": "https://rondo.com/news/rondo-energy-announces-worlds-highest-temperature-thermal-energy-storage",
-            "title": "Rondo Energy Announces World's Highest Temperature Thermal Energy Storage"
-          }
-        },
-        {
-          "level": 8,
-          "reached_on": "2023-03",
-          "event": "Rondo delivered heat from the Calgren battery on a Heat-as-a-Service basis at a price per MMBtu below gas, a commercial supply arrangement.",
-          "confidence": "medium",
-          "source": {
-            "url": "https://rondo.com/news/rondo-energy-announces-worlds-highest-temperature-thermal-energy-storage",
-            "title": "Rondo Energy Announces World's Highest Temperature Thermal Energy Storage"
-          }
-        }
-      ],
-      "forecasts": [
-        {
-          "year": 2014,
-          "statement": "Products and services using Thermal storage are generally available around 2027",
-          "verdict": null,
-          "about": {
-            "title": "Thermal storage",
-            "relation": "narrower"
-          },
-          "url": "https://www.envisioning.com/hindsight/claims/envisioning-horizons-2014-058"
-        },
-        {
-          "year": 2024,
-          "statement": "Thermal batteries",
-          "verdict": null,
-          "about": {
-            "title": "Thermal batteries",
-            "relation": "narrower"
-          },
-          "url": "https://www.envisioning.com/hindsight/claims/mit-tr-10-breakthrough-2024-011"
-        }
-      ]
-    },
-    "tech:floating-offshore-wind-b2ff761b-7add-4ccd-8387-aa02bfd7a615": {
-      "level": 8,
-      "explainer": "floating-offshore-wind",
-      "explainer_text": {
-        "headline": "A floating foundation moored to the seabed puts turbines in water too deep for fixed towers.",
-        "caption": "Semi-submersible and spar hulls built in shipyards open deep-water sites where fixed-bottom structures cannot reach."
-      },
-      "description": [
-        "South Korea is targeting 14.3 GW of offshore wind by 2030, with a significant portion planned for floating wind installations in deep waters. Major shipbuilders like HD Hyundai Heavy Industries and Samsung Heavy Industries are leveraging their extensive experience in constructing deepwater vessels and offshore platforms to develop and manufacture floating wind turbine foundations. These foundations, primarily semi-submersible and spar-type designs, are crucial for enabling wind energy generation in locations where fixed-bottom structures are not feasible due to water depth.",
-        "The manufacturing capabilities of Korean shipyards align closely with the requirements for floating wind foundations. Skills in welding large steel structures, managing complex offshore logistics, and operating heavy-lift equipment, honed over decades of shipbuilding, are directly transferable. This positions companies like HD Hyundai, with its Ulsan shipyard, to produce these foundations at a scale and potentially cost that offers a competitive advantage.",
-        "The Ulsan Floating Offshore Wind Project, a 1.5 GW development, serves as a key initiative, attracting participation from major Korean conglomerates such as SK, Hanwha, and HD Hyundai. The successful transition of these shipyards into floating wind foundation manufacturing represents a strategic diversification, providing a new revenue stream to mitigate the cyclical nature of the commercial shipbuilding industry while utilizing existing infrastructure and skilled labor."
-      ],
-      "history": [
-        {
-          "level": 2,
-          "reached_on": "1972",
-          "event": "William Heronemus (UMass Amherst) introduced the concept of large-scale offshore floating wind turbines.",
-          "confidence": "medium",
-          "source": {
-            "url": "https://en.wikipedia.org/wiki/Floating_wind_turbine",
-            "title": "Floating wind turbine"
-          }
-        },
-        {
-          "level": 4,
-          "reached_on": "2005",
-          "event": "Statoil/Norsk Hydro tested a 1:47 scale Hywind model in the MARINTEK ocean basin, the first tests of the offshore floating turbine design.",
-          "confidence": "low",
-          "source": {
-            "url": "https://www.sintef.no/en/sintef-group/timeline/green-world-premiere/",
-            "title": "2005: Green world premiere"
-          }
-        },
-        {
-          "level": 6,
-          "reached_on": "2007-12",
-          "event": "Blue H Technologies deployed an 80 kW floating wind turbine prototype off Apulia, Italy, in deep water.",
-          "confidence": "medium",
-          "source": {
-            "url": "https://en.wikipedia.org/wiki/Floating_wind_turbine",
-            "title": "Floating wind turbine"
-          }
-        },
-        {
-          "level": 7,
-          "reached_on": "2009-09-08",
-          "event": "Statoil's 2.3 MW Hywind Demo, grid-connected in August 2009, officially opened off Karmøy as a pilot test deployment.",
-          "confidence": "high",
-          "source": {
-            "url": "https://en.wikipedia.org/wiki/Hywind",
-            "title": "Hywind"
-          }
-        },
-        {
-          "level": 8,
-          "reached_on": "2017-10",
-          "event": "Hywind Scotland, a 30 MW floating wind farm of five 6 MW turbines, was commissioned off Peterhead by Equinor and Masdar.",
-          "confidence": "high",
-          "source": {
-            "url": "https://en.wikipedia.org/wiki/Hywind_Scotland",
-            "title": "Hywind Scotland"
-          }
-        }
-      ],
-      "forecasts": [
-        {
-          "year": 2023,
-          "statement": "The development of floating offshore wind farms continue to accelerate.",
-          "verdict": "persisted",
-          "about": {
-            "title": "Offshore Floating Wind Turbines",
-            "relation": "narrower"
-          },
-          "url": "https://www.envisioning.com/hindsight/claims/ftsg-tech-trends-2023-078"
-        },
-        {
-          "year": 2024,
-          "statement": "Offshore floating wind technology is growing with changes in base designs, innovative turbine configurations, and strengthened regulatory backing in the US and Europe.",
-          "verdict": null,
-          "about": {
-            "title": "Offshore Floating Wind Turbines",
-            "relation": "narrower"
-          },
-          "url": "https://www.envisioning.com/hindsight/claims/ftsg-tech-trends-2024-267"
         }
       ]
     },
@@ -6063,143 +5858,6 @@
         }
       ]
     },
-    "tech:supply-chain-digital-twins-7a4bf360-94b8-4279-9ce7-81ced54fe73b": {
-      "level": 7,
-      "explainer": "supply-chain-digital-twins",
-      "explainer_text": {
-        "headline": "A digital twin lets a port close in a replica of the supply chain before it closes in the world.",
-        "caption": "Teams can test other routes and find single points of failure while the real network keeps running."
-      },
-      "description": [
-        "Supply chain digital twins are virtual replicas of supply, manufacturing and logistics networks that mirror live operations. They simulate the supply chain from raw material sourcing through manufacturing, distribution and retail, with monitoring, predictive analytics and scenario planning. They integrate data from IoT sensors, ERP, WMS and TMS systems. They use cloud infrastructure, machine learning and visualization tools.",
-        "Organizations use twins for simulation and optimization of supply networks. Twins let them simulate scenarios such as port closures, supplier bankruptcies, demand surges and delays before they happen. They help optimize inventory positioning, identify single points of failure and evaluate sourcing, warehouse location, transport mode and supplier diversification decisions. Twins also model the carbon footprint of sourcing and transport decisions, which lets planners balance cost, speed and environmental impact. By breaking down silos, they give a unified view across procurement, manufacturing, logistics and sales.",
-        "Dassault Systèmes, Siemens and specialist software providers are developing supply chain twin capabilities. As of February 2026, early implementations are mainly at large manufacturers and retailers, with cloud platforms starting to reach mid-sized firms."
-      ],
-      "history": [
-        {
-          "level": 1,
-          "reached_on": "1961",
-          "event": "Jay Forrester's Industrial Dynamics reports a simulation model of a production and distribution chain. It shows that inventory swings come from the chain's own decision rules (the later bullwhip effect). This is the earliest principle behind simulating a supply chain.",
-          "confidence": "low",
-          "source": {
-            "url": "https://en.wikipedia.org/wiki/Jay_Wright_Forrester",
-            "title": "Jay Wright Forrester"
-          }
-        },
-        {
-          "level": 2,
-          "reached_on": "1997-01",
-          "event": "NIST researchers describe a virtual supply chain management framework. It has a simulation-based decision support system for an integration testbed, and the paper gives the concept, architecture and business process models. No experiment is reported on the page.",
-          "confidence": "medium",
-          "source": {
-            "url": "https://www.nist.gov/node/740506",
-            "title": "Virtual Supply Chain Management: A Re-Engineering Approach Using Discrete Event Simulation"
-          }
-        },
-        {
-          "level": 6,
-          "reached_on": "2017-07-07",
-          "event": "A GE Global Research team builds digital twins of supply chain and factory processes. The Baker Hughes plant in Minden, Nevada uses them for inventory and throughput decisions. The page does not say pilot or prototype, and this may be level 7 evidence.",
-          "confidence": "low",
-          "source": {
-            "url": "https://www.ge.com/news/reports/twinsies-digital-twin-wins-accolades-tames-factory-operations/",
-            "title": "Twinsies: Digital Twin Wins Accolades, Tames Factory Operations"
-          }
-        },
-        {
-          "level": 7,
-          "reached_on": "2018-09-19",
-          "event": "GE and Baker Hughes (BHGE) report a supply chain digital twin in real operation at the Turbomachinery & Process Solutions unit. It combines supplier, sensor and database data. It cut inventory costs by more than $30 million and raised inventory turns by over 100 percent.",
-          "confidence": "medium",
-          "source": {
-            "url": "https://www.ge.com/news/reports/seeing-double-digital-twins-make-ge-baker-hughes-supply-chain-innovators",
-            "title": "Seeing Double: Digital Twins Make GE and Baker Hughes Supply Chain Innovators"
-          }
-        }
-      ],
-      "forecasts": [
-        {
-          "year": 2017,
-          "statement": "Digital Twin: phase not stated, plateau in 5-10 years",
-          "verdict": null,
-          "about": {
-            "title": "Digital Twin",
-            "relation": "narrower"
-          },
-          "url": "https://www.envisioning.com/hindsight/claims/gartner-hype-cycle-2017-009"
-        },
-        {
-          "year": 2018,
-          "statement": "Digital Twin: phase not stated, plateau in 5-10 years",
-          "verdict": null,
-          "about": {
-            "title": "Digital Twin",
-            "relation": "narrower"
-          },
-          "url": "https://www.envisioning.com/hindsight/claims/gartner-hype-cycle-2018-013"
-        },
-        {
-          "year": 2020,
-          "statement": "That scale may not happen in the next 18 to 24 months, but the digital twins trend will evolve and grow for years to come.",
-          "verdict": "faded",
-          "about": {
-            "title": "Digital Twin",
-            "relation": "narrower"
-          },
-          "url": "https://www.envisioning.com/hindsight/claims/deloitte-tech-trends-2020-003"
-        },
-        {
-          "year": 2021,
-          "statement": "As leaders thread technology through all aspects of the business, the valuable troves of data generated are being used to build massive networks of intelligent digital twins.",
-          "verdict": "faded",
-          "about": {
-            "title": "Digital Twin",
-            "relation": "narrower"
-          },
-          "url": "https://www.envisioning.com/hindsight/claims/accenture-tech-vision-2021-002"
-        },
-        {
-          "year": 2021,
-          "statement": "Over the next 18 to 24 months, we expect to see manufacturers, retailers, and others take supply chain transformation to the next level by optimizing their supply chain ecosystems for resilience and risk.",
-          "verdict": "faded",
-          "about": {
-            "title": "Digital supply chains",
-            "relation": "narrower"
-          },
-          "url": "https://www.envisioning.com/hindsight/claims/deloitte-tech-trends-2021-003"
-        },
-        {
-          "year": 2021,
-          "statement": "Digital twins are virtual representations of real-world environments, products, or assets for a variety of purposes.",
-          "verdict": "renamed",
-          "about": {
-            "title": "Digital Twin",
-            "relation": "narrower"
-          },
-          "url": "https://www.envisioning.com/hindsight/claims/ftsg-tech-trends-2021-010"
-        },
-        {
-          "year": 2023,
-          "statement": "Digital twins, which are virtual duplicates of physical objects or processes, can assist in the monitoring of resources; model production needs and shipping routes; and prepare the supply chain for future disruptions.",
-          "verdict": "faded",
-          "about": {
-            "title": "Digital Twin Testing for Preparedness",
-            "relation": "same"
-          },
-          "url": "https://www.envisioning.com/hindsight/claims/ftsg-tech-trends-2023-590"
-        },
-        {
-          "year": 2024,
-          "statement": "True-to-reality digital twins are revolutionizing industries from autonomous vehicles to smart cities by enabling virtual testing and optimization of complex real-world systems.",
-          "verdict": null,
-          "about": {
-            "title": "Industrial True-to-Reality Simulations and Digital Twins",
-            "relation": "narrower"
-          },
-          "url": "https://www.envisioning.com/hindsight/claims/ftsg-tech-trends-2024-145"
-        }
-      ]
-    },
     "tech:underwater-detection-systems-f6689387-bfb7-4fb4-86a3-2fdf32ae19b6": {
       "level": 9,
       "explainer": "underwater-detection-systems",
@@ -6424,40 +6082,6 @@
             "relation": "narrower"
           },
           "url": "https://www.envisioning.com/hindsight/claims/deloitte-tech-trends-2015-014"
-        }
-      ]
-    },
-    "tech:green-ammonia-for-export-and-shipping-fuel-5f0f5092-ab9f-4604-af18-41094a0a9ddc": {
-      "level": 6,
-      "explainer": "green-ammonia-for-export-and-shipping-fuel",
-      "explainer_text": {
-        "headline": "Green ammonia is being developed to give ammonia two new jobs: carrying hydrogen exports and fuelling ships.",
-        "caption": "Existing ammonia transport gives it a base, but Australian efforts are still early and global rules for net-zero shipping fuels keep being deferred."
-      },
-      "description": [
-        "Green ammonia is being developed for dual purposes: as a carrier for hydrogen exports and as a fuel for maritime shipping. The existing global infrastructure for ammonia transport provides a foundation for its use in these applications. As of late 2026, several Australian initiatives are focused on producing green ammonia for export markets, particularly to Japan and Korea, supported by Australia's Guarantee of Origin scheme.",
-        "Despite these developments, the technology's adoption remains in the project stage. For instance, a significant project anticipated final investment decisions in 2027, with construction planned for 2028. A key impediment to broader deployment is the slow pace of international regulatory alignment. Decisions on frameworks for net-zero shipping fuels have been repeatedly deferred by the International Maritime Organization (IMO), with discussions set to continue into 2027, highlighting the challenges in establishing a clear regulatory path for green ammonia as a shipping fuel."
-      ],
-      "history": [
-        {
-          "level": 2,
-          "reached_on": "1976-04",
-          "event": "An APL-linked report described ocean thermal plant-ships making ammonia at sea from renewable power for delivery to the US.",
-          "confidence": "high",
-          "source": {
-            "url": "https://www.osti.gov/biblio/7294627",
-            "title": "Maritime and construction aspects of ocean thermal energy conversion (OTEC) plant ships: detailed report"
-          }
-        },
-        {
-          "level": 6,
-          "reached_on": "2013",
-          "event": "The University of Minnesota's West Central Research and Outreach Center brought online a wind-powered ammonia pilot plant using electrolytic hydrogen (built for fertiliser).",
-          "confidence": "low",
-          "source": {
-            "url": "https://issues.org/wind-ammonia-minnesota-kagan-reese/",
-            "title": "Harvesting Minnesota's Wind Twice"
-          }
         }
       ]
     },
@@ -6747,143 +6371,6 @@
         }
       ]
     },
-    "tech:supply-chain-digital-twins-2a04f09c-6245-45b5-a8f5-87b21f927b71": {
-      "level": 7,
-      "explainer": "supply-chain-digital-twins",
-      "explainer_text": {
-        "headline": "A digital twin lets a port close in a replica of the supply chain before it closes in the world.",
-        "caption": "Teams can test other routes and find single points of failure while the real network keeps running."
-      },
-      "description": [
-        "Supply chain digital twins are virtual replicas of supply, manufacturing and logistics networks that mirror live operations. They simulate the supply chain from raw material sourcing through manufacturing, distribution and retail, with monitoring, predictive analytics and scenario planning. They integrate data from IoT sensors, ERP, WMS and TMS systems. They use cloud infrastructure, machine learning and visualization tools.",
-        "Organizations use twins for simulation and optimization of supply networks. Twins let them simulate scenarios such as port closures, supplier bankruptcies, demand surges and delays before they happen. They help optimize inventory positioning, identify single points of failure and evaluate sourcing, warehouse location, transport mode and supplier diversification decisions. Twins also model the carbon footprint of sourcing and transport decisions, which lets planners balance cost, speed and environmental impact. By breaking down silos, they give a unified view across procurement, manufacturing, logistics and sales.",
-        "Dassault Systèmes, Siemens and specialist software providers are developing supply chain twin capabilities. As of February 2026, early implementations are mainly at large manufacturers and retailers, with cloud platforms starting to reach mid-sized firms."
-      ],
-      "history": [
-        {
-          "level": 1,
-          "reached_on": "1961",
-          "event": "Jay Forrester's Industrial Dynamics reports a simulation model of a production and distribution chain. It shows that inventory swings come from the chain's own decision rules (the later bullwhip effect). This is the earliest principle behind simulating a supply chain.",
-          "confidence": "low",
-          "source": {
-            "url": "https://en.wikipedia.org/wiki/Jay_Wright_Forrester",
-            "title": "Jay Wright Forrester"
-          }
-        },
-        {
-          "level": 2,
-          "reached_on": "1997-01",
-          "event": "NIST researchers describe a virtual supply chain management framework. It has a simulation-based decision support system for an integration testbed, and the paper gives the concept, architecture and business process models. No experiment is reported on the page.",
-          "confidence": "medium",
-          "source": {
-            "url": "https://www.nist.gov/node/740506",
-            "title": "Virtual Supply Chain Management: A Re-Engineering Approach Using Discrete Event Simulation"
-          }
-        },
-        {
-          "level": 6,
-          "reached_on": "2017-07-07",
-          "event": "A GE Global Research team builds digital twins of supply chain and factory processes. The Baker Hughes plant in Minden, Nevada uses them for inventory and throughput decisions. The page does not say pilot or prototype, and this may be level 7 evidence.",
-          "confidence": "low",
-          "source": {
-            "url": "https://www.ge.com/news/reports/twinsies-digital-twin-wins-accolades-tames-factory-operations/",
-            "title": "Twinsies: Digital Twin Wins Accolades, Tames Factory Operations"
-          }
-        },
-        {
-          "level": 7,
-          "reached_on": "2018-09-19",
-          "event": "GE and Baker Hughes (BHGE) report a supply chain digital twin in real operation at the Turbomachinery & Process Solutions unit. It combines supplier, sensor and database data. It cut inventory costs by more than $30 million and raised inventory turns by over 100 percent.",
-          "confidence": "medium",
-          "source": {
-            "url": "https://www.ge.com/news/reports/seeing-double-digital-twins-make-ge-baker-hughes-supply-chain-innovators",
-            "title": "Seeing Double: Digital Twins Make GE and Baker Hughes Supply Chain Innovators"
-          }
-        }
-      ],
-      "forecasts": [
-        {
-          "year": 2017,
-          "statement": "Digital Twin: phase not stated, plateau in 5-10 years",
-          "verdict": null,
-          "about": {
-            "title": "Digital Twin",
-            "relation": "narrower"
-          },
-          "url": "https://www.envisioning.com/hindsight/claims/gartner-hype-cycle-2017-009"
-        },
-        {
-          "year": 2018,
-          "statement": "Digital Twin: phase not stated, plateau in 5-10 years",
-          "verdict": null,
-          "about": {
-            "title": "Digital Twin",
-            "relation": "narrower"
-          },
-          "url": "https://www.envisioning.com/hindsight/claims/gartner-hype-cycle-2018-013"
-        },
-        {
-          "year": 2020,
-          "statement": "That scale may not happen in the next 18 to 24 months, but the digital twins trend will evolve and grow for years to come.",
-          "verdict": "faded",
-          "about": {
-            "title": "Digital Twin",
-            "relation": "narrower"
-          },
-          "url": "https://www.envisioning.com/hindsight/claims/deloitte-tech-trends-2020-003"
-        },
-        {
-          "year": 2021,
-          "statement": "As leaders thread technology through all aspects of the business, the valuable troves of data generated are being used to build massive networks of intelligent digital twins.",
-          "verdict": "faded",
-          "about": {
-            "title": "Digital Twin",
-            "relation": "narrower"
-          },
-          "url": "https://www.envisioning.com/hindsight/claims/accenture-tech-vision-2021-002"
-        },
-        {
-          "year": 2021,
-          "statement": "Over the next 18 to 24 months, we expect to see manufacturers, retailers, and others take supply chain transformation to the next level by optimizing their supply chain ecosystems for resilience and risk.",
-          "verdict": "faded",
-          "about": {
-            "title": "Digital supply chains",
-            "relation": "narrower"
-          },
-          "url": "https://www.envisioning.com/hindsight/claims/deloitte-tech-trends-2021-003"
-        },
-        {
-          "year": 2021,
-          "statement": "Digital twins are virtual representations of real-world environments, products, or assets for a variety of purposes.",
-          "verdict": "renamed",
-          "about": {
-            "title": "Digital Twin",
-            "relation": "narrower"
-          },
-          "url": "https://www.envisioning.com/hindsight/claims/ftsg-tech-trends-2021-010"
-        },
-        {
-          "year": 2023,
-          "statement": "Digital twins, which are virtual duplicates of physical objects or processes, can assist in the monitoring of resources; model production needs and shipping routes; and prepare the supply chain for future disruptions.",
-          "verdict": "faded",
-          "about": {
-            "title": "Digital Twin Testing for Preparedness",
-            "relation": "same"
-          },
-          "url": "https://www.envisioning.com/hindsight/claims/ftsg-tech-trends-2023-590"
-        },
-        {
-          "year": 2024,
-          "statement": "True-to-reality digital twins are revolutionizing industries from autonomous vehicles to smart cities by enabling virtual testing and optimization of complex real-world systems.",
-          "verdict": null,
-          "about": {
-            "title": "Industrial True-to-Reality Simulations and Digital Twins",
-            "relation": "narrower"
-          },
-          "url": "https://www.envisioning.com/hindsight/claims/ftsg-tech-trends-2024-145"
-        }
-      ]
-    },
     "tech:undersea-sensor-grids-seabed-infrastructure-5f8a764f-e91e-4f07-859c-54bbd6885363": {
       "level": 7,
       "explainer": "undersea-sensor-grids-seabed-infrastructure",
@@ -6936,83 +6423,6 @@
             "url": "https://en.wikipedia.org/wiki/Anti-submarine_indicator_loop",
             "title": "Anti-submarine indicator loop"
           }
-        }
-      ]
-    },
-    "tech:wind-assisted-ship-propulsion-wasp-b8674a0e-b6b5-4621-8e0b-425223ea20d6": {
-      "level": 7,
-      "explainer": "wind-assisted-ship-propulsion-wasp",
-      "explainer_text": {
-        "headline": "A spinning rotor on deck turns a side wind into forward push.",
-        "caption": "The main engine carries less load and burns less fuel, while automated controls adjust to the wind and the ship's course."
-      },
-      "description": [
-        "The maritime shipping industry faces mounting pressure to reduce its substantial carbon footprint. Wind-Assisted Ship Propulsion (WASP) technologies combine sailing principles with modern engineering, employing Flettner rotors, rigid wing sails, or suction wing systems to harness wind energy. Advanced automation and control systems enable these installations to operate efficiently without manual intervention, adjusting to wind and vessel course.",
-        "WASP addresses environmental concerns and economic pressures from volatile fuel prices and emissions regulations. These systems provide auxiliary propulsion, directly reducing main engine load and fuel consumption. Unlike alternative fuels, WASP can be retrofitted to existing vessels, making it attractive for operators seeking incremental improvements. Fuel savings vary by vessel type and route, with potential reductions exceeding 20% on favourable passages. Beyond cost savings, WASP helps companies meet compliance requirements and enhance sustainability credentials.",
-        "Early commercial deployments on various vessel classes have demonstrated WASP's viability. Several shipping companies are installing Flettner rotors and rigid wing sails, with real-world data validating projected fuel savings. WASP aligns with broader decarbonisation trends. As wind forecasting improves and installation costs decrease, wider adoption is anticipated. Integration with digital twins and AI-driven route optimisation promises further performance enhancements, potentially making wind assistance a standard feature on future merchant vessels."
-      ],
-      "history": [
-        {
-          "level": 1,
-          "reached_on": "1672-02",
-          "event": "Isaac Newton described the curved path of a spinning tennis ball in a letter to the Royal Society, the first account of the force on a spinning body in a flow.",
-          "confidence": "medium",
-          "source": {
-            "url": "https://en.wikipedia.org/wiki/Magnus_effect",
-            "title": "Magnus effect"
-          }
-        },
-        {
-          "level": 2,
-          "reached_on": "1922-09",
-          "event": "Anton Flettner applied for a German patent on a rotor ship that uses the Magnus effect for ship propulsion.",
-          "confidence": "medium",
-          "source": {
-            "url": "https://imarest.org/resource/rotor-sails-put-a-new-spin-on-flettner.html",
-            "title": "Rotor sails put a new spin on Flettner"
-          }
-        },
-        {
-          "level": 3,
-          "reached_on": "1923",
-          "event": "The AVA Göttingen tested a rotating cylinder in a wind tunnel, showing the transverse force that rotor propulsion uses.",
-          "confidence": "medium",
-          "source": {
-            "url": "https://www.dlr.de/en/media/publications/magazines/all-digital-magazines/dlrmagazine-177/a-voyage-of-rotating-cylinders",
-            "title": "A voyage of rotating cylinders"
-          }
-        },
-        {
-          "level": 6,
-          "reached_on": "1924-10",
-          "event": "Flettner's two-rotor schooner Buckau made its first voyages; Prandtl and Betz verified the propulsion on 1924-11-12.",
-          "confidence": "high",
-          "source": {
-            "url": "https://www.dlr.de/en/media/publications/magazines/all-digital-magazines/dlrmagazine-177/a-voyage-of-rotating-cylinders",
-            "title": "A voyage of rotating cylinders"
-          }
-        },
-        {
-          "level": 7,
-          "reached_on": "1926-05",
-          "event": "Baden-Baden (ex-Buckau) crossed the Atlantic from Germany to New York under rotor power, arriving 1926-05-09; IMarEST reports a fuel use of 12 t against 45 t for a comparable motor ship.",
-          "confidence": "medium",
-          "source": {
-            "url": "https://imarest.org/resource/rotor-sails-put-a-new-spin-on-flettner.html",
-            "title": "Rotor sails put a new spin on Flettner"
-          }
-        }
-      ],
-      "forecasts": [
-        {
-          "year": 2024,
-          "statement": "With shipping being such a large part of global trade, many ships are looking to reduce their carbon footprint due to new carbon efficiency regulations.",
-          "verdict": null,
-          "about": {
-            "title": "Ocean",
-            "relation": "narrower"
-          },
-          "url": "https://www.envisioning.com/hindsight/claims/ftsg-tech-trends-2024-351"
         }
       ]
     },
@@ -7133,287 +6543,6 @@
         }
       ]
     },
-    "tech:industrial-carbon-capture-and-utilization-ccus-fde952b4-8bab-4b7b-9749-040853d2b762": {
-      "level": 7,
-      "explainer": "carbon-capture-utilisation-and-storage",
-      "explainer_text": {
-        "headline": "Captured CO₂ goes deep into a depleted oil reservoir, where it helps recover oil and is stored.",
-        "caption": "This can keep carbon from large emitters out of the air, but cost, infrastructure and policy still limit wider use."
-      },
-      "description": [
-        "Industrial carbon capture, utilization, and storage (CCUS) involves capturing CO2 emissions from industrial processes, such as those in power plants, steel mills, and cement factories, and then either storing it underground or utilizing it for applications like enhanced oil recovery, chemical production, or building materials.",
-        "In Korea, companies like POSCO are actively developing CCUS technologies. POSCO's Pohang Works has been working on capturing CO2 from steelmaking exhaust and re-injecting it into coke ovens as a heat source. Beyond domestic applications, POSCO is exploring international collaborations, such as evaluating clean ammonia production with US-based CF Industries using captured CO2.",
-        "The implementation of Korea's Emissions Trading System (K-ETS) since 2015 has spurred industrial groups to develop CCUS business strategies. KNOC has been involved in building CCUS infrastructure. However, as of 2026, many of these initiatives are still in their early stages, with specific capture technologies under development and collaboration agreements focused on evaluation rather than full-scale deployment."
-      ],
-      "history": [
-        {
-          "level": 1,
-          "reached_on": "1977-03",
-          "event": "Cesare Marchetti proposed a fossil-fuel cycle in which CO2 is collected at conversion points and disposed of by injection into sinking deep-ocean currents.",
-          "confidence": "medium",
-          "source": {
-            "url": "https://weathermodificationhistory.com/1977-cesare-marchetti-coins-term-geoengineering/index.html",
-            "title": "1977: Cesare Marchetti coins term geoengineering"
-          }
-        },
-        {
-          "level": 4,
-          "reached_on": "2007",
-          "event": "Huaneng's Gaobeidian coal-fired cogeneration plant in Beijing captured CO2 on a side stream, China's first coal-plant capture demonstration (small scale, CO2 used in food and drink).",
-          "confidence": "low",
-          "source": {
-            "url": "https://ieaghg.org/insights/leta-ciab-report-china-ccus/",
-            "title": "LETA/CIAB Report: China's Impressive Strides Towards CCUS"
-          }
-        },
-        {
-          "level": 7,
-          "reached_on": "2009",
-          "event": "PetroChina's Jilin oilfield CO2-EOR project, China's first, began operating with CO2 from a natural gas processing plant.",
-          "confidence": "medium",
-          "source": {
-            "url": "https://sequestration.mit.edu/tools/projects/jilin.html",
-            "title": "Jilin Fact Sheet: Carbon Dioxide Capture and Storage Project"
-          }
-        }
-      ],
-      "forecasts": [
-        {
-          "year": 2023,
-          "statement": "Climate technologies include carbon capture, utilization, and storage (CCUS); carbon removals; natural climate solutions; circular technologies; alternative proteins and agriculture; water and biodiversity solutions and adaptation; and technologies to track net-zero progress.",
-          "verdict": "persisted",
-          "about": {
-            "title": "Climate technologies (CCUS, carbon removal, circularity)",
-            "relation": "narrower"
-          },
-          "url": "https://www.envisioning.com/hindsight/claims/mckinsey-tech-trends-2023-028"
-        },
-        {
-          "year": 2024,
-          "statement": "Climate technologies beyond electrification and renewables cover technologies related to circularity and resources and carbon capture and removal.",
-          "verdict": "renamed",
-          "about": {
-            "title": "Climate technologies (CCUS, carbon removal, circularity)",
-            "relation": "narrower"
-          },
-          "url": "https://www.envisioning.com/hindsight/claims/mckinsey-tech-trends-2024-022"
-        }
-      ]
-    },
-    "tech:offshore-wind-energy-development-fd3d86bb-1aa2-4d30-b739-44daec9c3d1a": {
-      "level": 9,
-      "explainer": "offshore-wind-energy",
-      "explainer_text": {
-        "headline": "A floating base lets a wind turbine work in deeper water.",
-        "caption": "This opens deeper waters to offshore wind, though floating technology is still at an early stage."
-      },
-      "description": [
-        "Offshore wind energy generates electricity from turbines installed at sea, and floating wind technology is still nascent globally as of 2026. The Goto floating wind farm off Nagasaki is one of the world's first commercial-scale floating wind projects.",
-        "The resource is large: the Philippines has assessed offshore wind potential of 178 GW as of 2026, and Japan targets 30-45 GW of offshore wind by 2040. Japan's offshore wind deployment still lags far behind the UK, China and Northern Europe.",
-        "By mid-2026 the Philippine DOE had awarded 92 to 95 offshore wind service contracts, over 68 GW, all still in development. First commercial operations in the Philippines are targeted for 2028-2030, and major players include Copenhagen Infrastructure Partners and ACEN. The country lacks port facilities for offshore wind at scale. In Japan, areas were designated as promotion zones under the 2019 Renewable Energy Sea Area Use Act. On 27 August 2025 Mitsubishi withdrew from 1.76 GW of Round 1 projects in Akita and Chiba, and the government plans to re-auction them."
-      ],
-      "history": [
-        {
-          "level": 2,
-          "reached_on": "1972",
-          "event": "William E. Heronemus (UMass Amherst) proposed a large offshore wind power system of megawatt-scale turbines moored on the US Atlantic continental shelf.",
-          "confidence": "medium",
-          "source": {
-            "url": "https://www.osti.gov/biblio/6046094",
-            "title": "Power from the ocean winds"
-          }
-        },
-        {
-          "level": 6,
-          "reached_on": "1990",
-          "event": "A single 220 kW Wind World W25 turbine (Svante 1) was installed in the sea at Nogersund, Sweden, the first offshore wind turbine, ahead of any offshore farm.",
-          "confidence": "medium",
-          "source": {
-            "url": "https://en.wikipedia.org/wiki/List_of_offshore_wind_farms_in_Sweden",
-            "title": "List of offshore wind farms in Sweden"
-          }
-        },
-        {
-          "level": 7,
-          "reached_on": "1991",
-          "event": "Elkraft/SEAS put Vindeby, 11 Bonus 450 kW turbines off Lolland, into grid operation as a test of offshore wind's viability; it ran 25 years.",
-          "confidence": "high",
-          "source": {
-            "url": "https://orsted.com/en/media/news/2017/03/the-worlds-first-offshore-wind-farm-is-retiring",
-            "title": "The world's first offshore wind farm is retiring"
-          }
-        },
-        {
-          "level": 8,
-          "reached_on": "2002-12-11",
-          "event": "Elsam completed Horns Rev 1, 80 Vestas V80 2 MW turbines (160 MW) in the North Sea, the world's first large-scale offshore wind farm.",
-          "confidence": "high",
-          "source": {
-            "url": "https://en.wikipedia.org/wiki/Horns_Rev_Offshore_Wind_Farm",
-            "title": "Horns Rev Offshore Wind Farm"
-          }
-        },
-        {
-          "level": 9,
-          "reached_on": "2010-12",
-          "event": "EWEA statistics show offshore wind in routine use in Europe at end of 2010: 1,136 grid-connected turbines, 2,946 MW in 45 wind farms in nine countries, with 883 MW added that year.",
-          "confidence": "high",
-          "source": {
-            "url": "https://maritime-executive.com/article/european-offshore-wind-power-market-increases-51",
-            "title": "European Offshore Wind Power Market Increases by 51%"
-          }
-        }
-      ],
-      "forecasts": [
-        {
-          "year": 2025,
-          "statement": "Offshore wind turbines generate electricity by harnessing wind energy over open water, where wind speeds are typically stronger and more consistent than on land.",
-          "verdict": null,
-          "about": {
-            "title": "Offshore Wind Turbines",
-            "relation": "narrower"
-          },
-          "url": "https://www.envisioning.com/hindsight/claims/ftsg-tech-trends-2025-305"
-        }
-      ]
-    },
-    "tech:digital-supply-chain-twins-174f21c0-52a9-4338-9d2c-3106cb4c33c0": {
-      "level": 7,
-      "explainer": "supply-chain-digital-twins",
-      "explainer_text": {
-        "headline": "A digital twin lets a port close in a replica of the supply chain before it closes in the world.",
-        "caption": "Teams can test other routes and find single points of failure while the real network keeps running."
-      },
-      "description": [
-        "Supply chain digital twins are virtual replicas of supply, manufacturing and logistics networks that mirror live operations. They simulate the supply chain from raw material sourcing through manufacturing, distribution and retail, with monitoring, predictive analytics and scenario planning. They integrate data from IoT sensors, ERP, WMS and TMS systems. They use cloud infrastructure, machine learning and visualization tools.",
-        "Organizations use twins for simulation and optimization of supply networks. Twins let them simulate scenarios such as port closures, supplier bankruptcies, demand surges and delays before they happen. They help optimize inventory positioning, identify single points of failure and evaluate sourcing, warehouse location, transport mode and supplier diversification decisions. Twins also model the carbon footprint of sourcing and transport decisions, which lets planners balance cost, speed and environmental impact. By breaking down silos, they give a unified view across procurement, manufacturing, logistics and sales.",
-        "Dassault Systèmes, Siemens and specialist software providers are developing supply chain twin capabilities. As of February 2026, early implementations are mainly at large manufacturers and retailers, with cloud platforms starting to reach mid-sized firms."
-      ],
-      "history": [
-        {
-          "level": 1,
-          "reached_on": "1961",
-          "event": "Jay Forrester's Industrial Dynamics reports a simulation model of a production and distribution chain. It shows that inventory swings come from the chain's own decision rules (the later bullwhip effect). This is the earliest principle behind simulating a supply chain.",
-          "confidence": "low",
-          "source": {
-            "url": "https://en.wikipedia.org/wiki/Jay_Wright_Forrester",
-            "title": "Jay Wright Forrester"
-          }
-        },
-        {
-          "level": 2,
-          "reached_on": "1997-01",
-          "event": "NIST researchers describe a virtual supply chain management framework. It has a simulation-based decision support system for an integration testbed, and the paper gives the concept, architecture and business process models. No experiment is reported on the page.",
-          "confidence": "medium",
-          "source": {
-            "url": "https://www.nist.gov/node/740506",
-            "title": "Virtual Supply Chain Management: A Re-Engineering Approach Using Discrete Event Simulation"
-          }
-        },
-        {
-          "level": 6,
-          "reached_on": "2017-07-07",
-          "event": "A GE Global Research team builds digital twins of supply chain and factory processes. The Baker Hughes plant in Minden, Nevada uses them for inventory and throughput decisions. The page does not say pilot or prototype, and this may be level 7 evidence.",
-          "confidence": "low",
-          "source": {
-            "url": "https://www.ge.com/news/reports/twinsies-digital-twin-wins-accolades-tames-factory-operations/",
-            "title": "Twinsies: Digital Twin Wins Accolades, Tames Factory Operations"
-          }
-        },
-        {
-          "level": 7,
-          "reached_on": "2018-09-19",
-          "event": "GE and Baker Hughes (BHGE) report a supply chain digital twin in real operation at the Turbomachinery & Process Solutions unit. It combines supplier, sensor and database data. It cut inventory costs by more than $30 million and raised inventory turns by over 100 percent.",
-          "confidence": "medium",
-          "source": {
-            "url": "https://www.ge.com/news/reports/seeing-double-digital-twins-make-ge-baker-hughes-supply-chain-innovators",
-            "title": "Seeing Double: Digital Twins Make GE and Baker Hughes Supply Chain Innovators"
-          }
-        }
-      ],
-      "forecasts": [
-        {
-          "year": 2017,
-          "statement": "Digital Twin: phase not stated, plateau in 5-10 years",
-          "verdict": null,
-          "about": {
-            "title": "Digital Twin",
-            "relation": "narrower"
-          },
-          "url": "https://www.envisioning.com/hindsight/claims/gartner-hype-cycle-2017-009"
-        },
-        {
-          "year": 2018,
-          "statement": "Digital Twin: phase not stated, plateau in 5-10 years",
-          "verdict": null,
-          "about": {
-            "title": "Digital Twin",
-            "relation": "narrower"
-          },
-          "url": "https://www.envisioning.com/hindsight/claims/gartner-hype-cycle-2018-013"
-        },
-        {
-          "year": 2020,
-          "statement": "That scale may not happen in the next 18 to 24 months, but the digital twins trend will evolve and grow for years to come.",
-          "verdict": "faded",
-          "about": {
-            "title": "Digital Twin",
-            "relation": "narrower"
-          },
-          "url": "https://www.envisioning.com/hindsight/claims/deloitte-tech-trends-2020-003"
-        },
-        {
-          "year": 2021,
-          "statement": "As leaders thread technology through all aspects of the business, the valuable troves of data generated are being used to build massive networks of intelligent digital twins.",
-          "verdict": "faded",
-          "about": {
-            "title": "Digital Twin",
-            "relation": "narrower"
-          },
-          "url": "https://www.envisioning.com/hindsight/claims/accenture-tech-vision-2021-002"
-        },
-        {
-          "year": 2021,
-          "statement": "Over the next 18 to 24 months, we expect to see manufacturers, retailers, and others take supply chain transformation to the next level by optimizing their supply chain ecosystems for resilience and risk.",
-          "verdict": "faded",
-          "about": {
-            "title": "Digital supply chains",
-            "relation": "narrower"
-          },
-          "url": "https://www.envisioning.com/hindsight/claims/deloitte-tech-trends-2021-003"
-        },
-        {
-          "year": 2021,
-          "statement": "Digital twins are virtual representations of real-world environments, products, or assets for a variety of purposes.",
-          "verdict": "renamed",
-          "about": {
-            "title": "Digital Twin",
-            "relation": "narrower"
-          },
-          "url": "https://www.envisioning.com/hindsight/claims/ftsg-tech-trends-2021-010"
-        },
-        {
-          "year": 2023,
-          "statement": "Digital twins, which are virtual duplicates of physical objects or processes, can assist in the monitoring of resources; model production needs and shipping routes; and prepare the supply chain for future disruptions.",
-          "verdict": "faded",
-          "about": {
-            "title": "Digital Twin Testing for Preparedness",
-            "relation": "same"
-          },
-          "url": "https://www.envisioning.com/hindsight/claims/ftsg-tech-trends-2023-590"
-        },
-        {
-          "year": 2024,
-          "statement": "True-to-reality digital twins are revolutionizing industries from autonomous vehicles to smart cities by enabling virtual testing and optimization of complex real-world systems.",
-          "verdict": null,
-          "about": {
-            "title": "Industrial True-to-Reality Simulations and Digital Twins",
-            "relation": "narrower"
-          },
-          "url": "https://www.envisioning.com/hindsight/claims/ftsg-tech-trends-2024-145"
-        }
-      ]
-    },
     "tech:autonomous-marine-vessels-c3aeecec-6bcf-471f-99d2-591450771034": {
       "level": 8,
       "explainer": "autonomous-cargo-vessels",
@@ -7528,150 +6657,6 @@
             "relation": "same"
           },
           "url": "https://www.envisioning.com/hindsight/claims/ftsg-tech-trends-2025-416"
-        }
-      ]
-    },
-    "tech:industrial-carbon-capture-utilization-and-storage-ccus-b4571c02-3eae-4a98-8ee6-6692dc7395e1": {
-      "level": 7,
-      "explainer": "carbon-capture-utilisation-and-storage",
-      "explainer_text": {
-        "headline": "Captured CO₂ goes deep into a depleted oil reservoir, where it helps recover oil and is stored.",
-        "caption": "This can keep carbon from large emitters out of the air, but cost, infrastructure and policy still limit wider use."
-      },
-      "description": [
-        "Industrial carbon capture, utilization, and storage (CCUS) involves capturing CO2 emissions from industrial processes, such as those in power plants, steel mills, and cement factories, and then either storing it underground or utilizing it for applications like enhanced oil recovery, chemical production, or building materials.",
-        "In Korea, companies like POSCO are actively developing CCUS technologies. POSCO's Pohang Works has been working on capturing CO2 from steelmaking exhaust and re-injecting it into coke ovens as a heat source. Beyond domestic applications, POSCO is exploring international collaborations, such as evaluating clean ammonia production with US-based CF Industries using captured CO2.",
-        "The implementation of Korea's Emissions Trading System (K-ETS) since 2015 has spurred industrial groups to develop CCUS business strategies. KNOC has been involved in building CCUS infrastructure. However, as of 2026, many of these initiatives are still in their early stages, with specific capture technologies under development and collaboration agreements focused on evaluation rather than full-scale deployment."
-      ],
-      "history": [
-        {
-          "level": 1,
-          "reached_on": "1977-03",
-          "event": "Cesare Marchetti proposed a fossil-fuel cycle in which CO2 is collected at conversion points and disposed of by injection into sinking deep-ocean currents.",
-          "confidence": "medium",
-          "source": {
-            "url": "https://weathermodificationhistory.com/1977-cesare-marchetti-coins-term-geoengineering/index.html",
-            "title": "1977: Cesare Marchetti coins term geoengineering"
-          }
-        },
-        {
-          "level": 4,
-          "reached_on": "2007",
-          "event": "Huaneng's Gaobeidian coal-fired cogeneration plant in Beijing captured CO2 on a side stream, China's first coal-plant capture demonstration (small scale, CO2 used in food and drink).",
-          "confidence": "low",
-          "source": {
-            "url": "https://ieaghg.org/insights/leta-ciab-report-china-ccus/",
-            "title": "LETA/CIAB Report: China's Impressive Strides Towards CCUS"
-          }
-        },
-        {
-          "level": 7,
-          "reached_on": "2009",
-          "event": "PetroChina's Jilin oilfield CO2-EOR project, China's first, began operating with CO2 from a natural gas processing plant.",
-          "confidence": "medium",
-          "source": {
-            "url": "https://sequestration.mit.edu/tools/projects/jilin.html",
-            "title": "Jilin Fact Sheet: Carbon Dioxide Capture and Storage Project"
-          }
-        }
-      ],
-      "forecasts": [
-        {
-          "year": 2023,
-          "statement": "Climate technologies include carbon capture, utilization, and storage (CCUS); carbon removals; natural climate solutions; circular technologies; alternative proteins and agriculture; water and biodiversity solutions and adaptation; and technologies to track net-zero progress.",
-          "verdict": "persisted",
-          "about": {
-            "title": "Climate technologies (CCUS, carbon removal, circularity)",
-            "relation": "narrower"
-          },
-          "url": "https://www.envisioning.com/hindsight/claims/mckinsey-tech-trends-2023-028"
-        },
-        {
-          "year": 2024,
-          "statement": "Climate technologies beyond electrification and renewables cover technologies related to circularity and resources and carbon capture and removal.",
-          "verdict": "renamed",
-          "about": {
-            "title": "Climate technologies (CCUS, carbon removal, circularity)",
-            "relation": "narrower"
-          },
-          "url": "https://www.envisioning.com/hindsight/claims/mckinsey-tech-trends-2024-022"
-        }
-      ]
-    },
-    "tech:offshore-wind-energy-development-cc938eca-45e7-4e28-a3b9-637a45e75390": {
-      "level": 9,
-      "explainer": "offshore-wind-energy",
-      "explainer_text": {
-        "headline": "A floating base lets a wind turbine work in deeper water.",
-        "caption": "This opens deeper waters to offshore wind, though floating technology is still at an early stage."
-      },
-      "description": [
-        "Offshore wind energy generates electricity from turbines installed at sea, and floating wind technology is still nascent globally as of 2026. The Goto floating wind farm off Nagasaki is one of the world's first commercial-scale floating wind projects.",
-        "The resource is large: the Philippines has assessed offshore wind potential of 178 GW as of 2026, and Japan targets 30-45 GW of offshore wind by 2040. Japan's offshore wind deployment still lags far behind the UK, China and Northern Europe.",
-        "By mid-2026 the Philippine DOE had awarded 92 to 95 offshore wind service contracts, over 68 GW, all still in development. First commercial operations in the Philippines are targeted for 2028-2030, and major players include Copenhagen Infrastructure Partners and ACEN. The country lacks port facilities for offshore wind at scale. In Japan, areas were designated as promotion zones under the 2019 Renewable Energy Sea Area Use Act. On 27 August 2025 Mitsubishi withdrew from 1.76 GW of Round 1 projects in Akita and Chiba, and the government plans to re-auction them."
-      ],
-      "history": [
-        {
-          "level": 2,
-          "reached_on": "1972",
-          "event": "William E. Heronemus (UMass Amherst) proposed a large offshore wind power system of megawatt-scale turbines moored on the US Atlantic continental shelf.",
-          "confidence": "medium",
-          "source": {
-            "url": "https://www.osti.gov/biblio/6046094",
-            "title": "Power from the ocean winds"
-          }
-        },
-        {
-          "level": 6,
-          "reached_on": "1990",
-          "event": "A single 220 kW Wind World W25 turbine (Svante 1) was installed in the sea at Nogersund, Sweden, the first offshore wind turbine, ahead of any offshore farm.",
-          "confidence": "medium",
-          "source": {
-            "url": "https://en.wikipedia.org/wiki/List_of_offshore_wind_farms_in_Sweden",
-            "title": "List of offshore wind farms in Sweden"
-          }
-        },
-        {
-          "level": 7,
-          "reached_on": "1991",
-          "event": "Elkraft/SEAS put Vindeby, 11 Bonus 450 kW turbines off Lolland, into grid operation as a test of offshore wind's viability; it ran 25 years.",
-          "confidence": "high",
-          "source": {
-            "url": "https://orsted.com/en/media/news/2017/03/the-worlds-first-offshore-wind-farm-is-retiring",
-            "title": "The world's first offshore wind farm is retiring"
-          }
-        },
-        {
-          "level": 8,
-          "reached_on": "2002-12-11",
-          "event": "Elsam completed Horns Rev 1, 80 Vestas V80 2 MW turbines (160 MW) in the North Sea, the world's first large-scale offshore wind farm.",
-          "confidence": "high",
-          "source": {
-            "url": "https://en.wikipedia.org/wiki/Horns_Rev_Offshore_Wind_Farm",
-            "title": "Horns Rev Offshore Wind Farm"
-          }
-        },
-        {
-          "level": 9,
-          "reached_on": "2010-12",
-          "event": "EWEA statistics show offshore wind in routine use in Europe at end of 2010: 1,136 grid-connected turbines, 2,946 MW in 45 wind farms in nine countries, with 883 MW added that year.",
-          "confidence": "high",
-          "source": {
-            "url": "https://maritime-executive.com/article/european-offshore-wind-power-market-increases-51",
-            "title": "European Offshore Wind Power Market Increases by 51%"
-          }
-        }
-      ],
-      "forecasts": [
-        {
-          "year": 2025,
-          "statement": "Offshore wind turbines generate electricity by harnessing wind energy over open water, where wind speeds are typically stronger and more consistent than on land.",
-          "verdict": null,
-          "about": {
-            "title": "Offshore Wind Turbines",
-            "relation": "narrower"
-          },
-          "url": "https://www.envisioning.com/hindsight/claims/ftsg-tech-trends-2025-305"
         }
       ]
     },
@@ -7829,6 +6814,1035 @@
             "relation": "same"
           },
           "url": "https://www.envisioning.com/hindsight/claims/ftsg-tech-trends-2025-483"
+        }
+      ]
+    },
+    "tech:floating-offshore-wind-b2ff761b-7add-4ccd-8387-aa02bfd7a615": {
+      "level": 8,
+      "explainer": "floating-offshore-wind",
+      "explainer_text": {
+        "headline": "A floating foundation moored to the seabed puts turbines in water too deep for fixed towers.",
+        "caption": "Semi-submersible and spar hulls built in shipyards open deep-water sites where fixed-bottom structures cannot reach."
+      },
+      "description": [
+        "South Korea is targeting 14.3 GW of offshore wind by 2030, with a significant portion planned for floating wind installations in deep waters. Major shipbuilders like HD Hyundai Heavy Industries and Samsung Heavy Industries are leveraging their extensive experience in constructing deepwater vessels and offshore platforms to develop and manufacture floating wind turbine foundations. These foundations, primarily semi-submersible and spar-type designs, are crucial for enabling wind energy generation in locations where fixed-bottom structures are not feasible due to water depth.",
+        "The manufacturing capabilities of Korean shipyards align closely with the requirements for floating wind foundations. Skills in welding large steel structures, managing complex offshore logistics, and operating heavy-lift equipment, honed over decades of shipbuilding, are directly transferable. This positions companies like HD Hyundai, with its Ulsan shipyard, to produce these foundations at a scale and potentially cost that offers a competitive advantage.",
+        "The Ulsan Floating Offshore Wind Project, a 1.5 GW development, serves as a key initiative, attracting participation from major Korean conglomerates such as SK, Hanwha, and HD Hyundai. The successful transition of these shipyards into floating wind foundation manufacturing represents a strategic diversification, providing a new revenue stream to mitigate the cyclical nature of the commercial shipbuilding industry while utilizing existing infrastructure and skilled labor."
+      ],
+      "history": [
+        {
+          "level": 2,
+          "reached_on": "1972",
+          "event": "William Heronemus (UMass Amherst) introduced the concept of large-scale offshore floating wind turbines.",
+          "confidence": "medium",
+          "source": {
+            "url": "https://en.wikipedia.org/wiki/Floating_wind_turbine",
+            "title": "Floating wind turbine"
+          }
+        },
+        {
+          "level": 4,
+          "reached_on": "2005",
+          "event": "Statoil/Norsk Hydro tested a 1:47 scale Hywind model in the MARINTEK ocean basin, the first tests of the offshore floating turbine design.",
+          "confidence": "low",
+          "source": {
+            "url": "https://www.sintef.no/en/sintef-group/timeline/green-world-premiere/",
+            "title": "2005: Green world premiere"
+          }
+        },
+        {
+          "level": 6,
+          "reached_on": "2007-12",
+          "event": "Blue H Technologies deployed an 80 kW floating wind turbine prototype off Apulia, Italy, in deep water.",
+          "confidence": "medium",
+          "source": {
+            "url": "https://en.wikipedia.org/wiki/Floating_wind_turbine",
+            "title": "Floating wind turbine"
+          }
+        },
+        {
+          "level": 7,
+          "reached_on": "2009-09-08",
+          "event": "Statoil's 2.3 MW Hywind Demo, grid-connected in August 2009, officially opened off Karmøy as a pilot test deployment.",
+          "confidence": "high",
+          "source": {
+            "url": "https://en.wikipedia.org/wiki/Hywind",
+            "title": "Hywind"
+          }
+        },
+        {
+          "level": 8,
+          "reached_on": "2017-10",
+          "event": "Hywind Scotland, a 30 MW floating wind farm of five 6 MW turbines, was commissioned off Peterhead by Equinor and Masdar.",
+          "confidence": "high",
+          "source": {
+            "url": "https://en.wikipedia.org/wiki/Hywind_Scotland",
+            "title": "Hywind Scotland"
+          }
+        }
+      ],
+      "forecasts": [
+        {
+          "year": 2023,
+          "statement": "The development of floating offshore wind farms continue to accelerate.",
+          "verdict": "persisted",
+          "about": {
+            "title": "Offshore Floating Wind Turbines",
+            "relation": "narrower"
+          },
+          "url": "https://www.envisioning.com/hindsight/claims/ftsg-tech-trends-2023-078"
+        },
+        {
+          "year": 2024,
+          "statement": "Offshore floating wind technology is growing with changes in base designs, innovative turbine configurations, and strengthened regulatory backing in the US and Europe.",
+          "verdict": null,
+          "about": {
+            "title": "Offshore Floating Wind Turbines",
+            "relation": "narrower"
+          },
+          "url": "https://www.envisioning.com/hindsight/claims/ftsg-tech-trends-2024-267"
+        }
+      ]
+    },
+    "tech:industrial-carbon-capture-and-utilization-ccus-fde952b4-8bab-4b7b-9749-040853d2b762": {
+      "level": 7,
+      "explainer": "carbon-capture-utilisation-and-storage",
+      "explainer_text": {
+        "headline": "Captured CO₂ goes deep into a depleted oil reservoir, where it helps recover oil and is stored.",
+        "caption": "This can keep carbon from large emitters out of the air, but cost, infrastructure and policy still limit wider use."
+      },
+      "description": [
+        "Industrial carbon capture, utilization, and storage (CCUS) involves capturing CO2 emissions from industrial processes, such as those in power plants, steel mills, and cement factories, and then either storing it underground or utilizing it for applications like enhanced oil recovery, chemical production, or building materials.",
+        "In Korea, companies like POSCO are actively developing CCUS technologies. POSCO's Pohang Works has been working on capturing CO2 from steelmaking exhaust and re-injecting it into coke ovens as a heat source. Beyond domestic applications, POSCO is exploring international collaborations, such as evaluating clean ammonia production with US-based CF Industries using captured CO2.",
+        "The implementation of Korea's Emissions Trading System (K-ETS) since 2015 has spurred industrial groups to develop CCUS business strategies. KNOC has been involved in building CCUS infrastructure. However, as of 2026, many of these initiatives are still in their early stages, with specific capture technologies under development and collaboration agreements focused on evaluation rather than full-scale deployment."
+      ],
+      "history": [
+        {
+          "level": 1,
+          "reached_on": "1977-03",
+          "event": "Cesare Marchetti proposed a fossil-fuel cycle in which CO2 is collected at conversion points and disposed of by injection into sinking deep-ocean currents.",
+          "confidence": "medium",
+          "source": {
+            "url": "https://weathermodificationhistory.com/1977-cesare-marchetti-coins-term-geoengineering/index.html",
+            "title": "1977: Cesare Marchetti coins term geoengineering"
+          }
+        },
+        {
+          "level": 4,
+          "reached_on": "2007",
+          "event": "Huaneng's Gaobeidian coal-fired cogeneration plant in Beijing captured CO2 on a side stream, China's first coal-plant capture demonstration (small scale, CO2 used in food and drink).",
+          "confidence": "low",
+          "source": {
+            "url": "https://ieaghg.org/insights/leta-ciab-report-china-ccus/",
+            "title": "LETA/CIAB Report: China's Impressive Strides Towards CCUS"
+          }
+        },
+        {
+          "level": 7,
+          "reached_on": "2009",
+          "event": "PetroChina's Jilin oilfield CO2-EOR project, China's first, began operating with CO2 from a natural gas processing plant.",
+          "confidence": "medium",
+          "source": {
+            "url": "https://sequestration.mit.edu/tools/projects/jilin.html",
+            "title": "Jilin Fact Sheet: Carbon Dioxide Capture and Storage Project"
+          }
+        }
+      ],
+      "forecasts": [
+        {
+          "year": 2023,
+          "statement": "Climate technologies include carbon capture, utilization, and storage (CCUS); carbon removals; natural climate solutions; circular technologies; alternative proteins and agriculture; water and biodiversity solutions and adaptation; and technologies to track net-zero progress.",
+          "verdict": "persisted",
+          "about": {
+            "title": "Climate technologies (CCUS, carbon removal, circularity)",
+            "relation": "narrower"
+          },
+          "url": "https://www.envisioning.com/hindsight/claims/mckinsey-tech-trends-2023-028"
+        },
+        {
+          "year": 2024,
+          "statement": "Climate technologies beyond electrification and renewables cover technologies related to circularity and resources and carbon capture and removal.",
+          "verdict": "renamed",
+          "about": {
+            "title": "Climate technologies (CCUS, carbon removal, circularity)",
+            "relation": "narrower"
+          },
+          "url": "https://www.envisioning.com/hindsight/claims/mckinsey-tech-trends-2024-022"
+        }
+      ]
+    },
+    "tech:industrial-carbon-capture-utilization-and-storage-ccus-b4571c02-3eae-4a98-8ee6-6692dc7395e1": {
+      "level": 7,
+      "explainer": "carbon-capture-utilisation-and-storage",
+      "explainer_text": {
+        "headline": "Captured CO₂ goes deep into a depleted oil reservoir, where it helps recover oil and is stored.",
+        "caption": "This can keep carbon from large emitters out of the air, but cost, infrastructure and policy still limit wider use."
+      },
+      "description": [
+        "Industrial carbon capture, utilization, and storage (CCUS) involves capturing CO2 emissions from industrial processes, such as those in power plants, steel mills, and cement factories, and then either storing it underground or utilizing it for applications like enhanced oil recovery, chemical production, or building materials.",
+        "In Korea, companies like POSCO are actively developing CCUS technologies. POSCO's Pohang Works has been working on capturing CO2 from steelmaking exhaust and re-injecting it into coke ovens as a heat source. Beyond domestic applications, POSCO is exploring international collaborations, such as evaluating clean ammonia production with US-based CF Industries using captured CO2.",
+        "The implementation of Korea's Emissions Trading System (K-ETS) since 2015 has spurred industrial groups to develop CCUS business strategies. KNOC has been involved in building CCUS infrastructure. However, as of 2026, many of these initiatives are still in their early stages, with specific capture technologies under development and collaboration agreements focused on evaluation rather than full-scale deployment."
+      ],
+      "history": [
+        {
+          "level": 1,
+          "reached_on": "1977-03",
+          "event": "Cesare Marchetti proposed a fossil-fuel cycle in which CO2 is collected at conversion points and disposed of by injection into sinking deep-ocean currents.",
+          "confidence": "medium",
+          "source": {
+            "url": "https://weathermodificationhistory.com/1977-cesare-marchetti-coins-term-geoengineering/index.html",
+            "title": "1977: Cesare Marchetti coins term geoengineering"
+          }
+        },
+        {
+          "level": 4,
+          "reached_on": "2007",
+          "event": "Huaneng's Gaobeidian coal-fired cogeneration plant in Beijing captured CO2 on a side stream, China's first coal-plant capture demonstration (small scale, CO2 used in food and drink).",
+          "confidence": "low",
+          "source": {
+            "url": "https://ieaghg.org/insights/leta-ciab-report-china-ccus/",
+            "title": "LETA/CIAB Report: China's Impressive Strides Towards CCUS"
+          }
+        },
+        {
+          "level": 7,
+          "reached_on": "2009",
+          "event": "PetroChina's Jilin oilfield CO2-EOR project, China's first, began operating with CO2 from a natural gas processing plant.",
+          "confidence": "medium",
+          "source": {
+            "url": "https://sequestration.mit.edu/tools/projects/jilin.html",
+            "title": "Jilin Fact Sheet: Carbon Dioxide Capture and Storage Project"
+          }
+        }
+      ],
+      "forecasts": [
+        {
+          "year": 2023,
+          "statement": "Climate technologies include carbon capture, utilization, and storage (CCUS); carbon removals; natural climate solutions; circular technologies; alternative proteins and agriculture; water and biodiversity solutions and adaptation; and technologies to track net-zero progress.",
+          "verdict": "persisted",
+          "about": {
+            "title": "Climate technologies (CCUS, carbon removal, circularity)",
+            "relation": "narrower"
+          },
+          "url": "https://www.envisioning.com/hindsight/claims/mckinsey-tech-trends-2023-028"
+        },
+        {
+          "year": 2024,
+          "statement": "Climate technologies beyond electrification and renewables cover technologies related to circularity and resources and carbon capture and removal.",
+          "verdict": "renamed",
+          "about": {
+            "title": "Climate technologies (CCUS, carbon removal, circularity)",
+            "relation": "narrower"
+          },
+          "url": "https://www.envisioning.com/hindsight/claims/mckinsey-tech-trends-2024-022"
+        }
+      ]
+    },
+    "tech:wind-assisted-ship-propulsion-wasp-b8674a0e-b6b5-4621-8e0b-425223ea20d6": {
+      "level": 7,
+      "explainer": "wind-assisted-ship-propulsion-wasp",
+      "explainer_text": {
+        "headline": "A spinning rotor on deck turns a side wind into forward push.",
+        "caption": "The main engine carries less load and burns less fuel, while automated controls adjust to the wind and the ship's course."
+      },
+      "description": [
+        "The maritime shipping industry faces mounting pressure to reduce its substantial carbon footprint. Wind-Assisted Ship Propulsion (WASP) technologies combine sailing principles with modern engineering, employing Flettner rotors, rigid wing sails, or suction wing systems to harness wind energy. Advanced automation and control systems enable these installations to operate efficiently without manual intervention, adjusting to wind and vessel course.",
+        "WASP addresses environmental concerns and economic pressures from volatile fuel prices and emissions regulations. These systems provide auxiliary propulsion, directly reducing main engine load and fuel consumption. Unlike alternative fuels, WASP can be retrofitted to existing vessels, making it attractive for operators seeking incremental improvements. Fuel savings vary by vessel type and route, with potential reductions exceeding 20% on favourable passages. Beyond cost savings, WASP helps companies meet compliance requirements and enhance sustainability credentials.",
+        "Early commercial deployments on various vessel classes have demonstrated WASP's viability. Several shipping companies are installing Flettner rotors and rigid wing sails, with real-world data validating projected fuel savings. WASP aligns with broader decarbonisation trends. As wind forecasting improves and installation costs decrease, wider adoption is anticipated. Integration with digital twins and AI-driven route optimisation promises further performance enhancements, potentially making wind assistance a standard feature on future merchant vessels."
+      ],
+      "history": [
+        {
+          "level": 1,
+          "reached_on": "1672-02",
+          "event": "Isaac Newton described the curved path of a spinning tennis ball in a letter to the Royal Society, the first account of the force on a spinning body in a flow.",
+          "confidence": "medium",
+          "source": {
+            "url": "https://en.wikipedia.org/wiki/Magnus_effect",
+            "title": "Magnus effect"
+          }
+        },
+        {
+          "level": 2,
+          "reached_on": "1922-09",
+          "event": "Anton Flettner applied for a German patent on a rotor ship that uses the Magnus effect for ship propulsion.",
+          "confidence": "medium",
+          "source": {
+            "url": "https://imarest.org/resource/rotor-sails-put-a-new-spin-on-flettner.html",
+            "title": "Rotor sails put a new spin on Flettner"
+          }
+        },
+        {
+          "level": 3,
+          "reached_on": "1923",
+          "event": "The AVA Göttingen tested a rotating cylinder in a wind tunnel, showing the transverse force that rotor propulsion uses.",
+          "confidence": "medium",
+          "source": {
+            "url": "https://www.dlr.de/en/media/publications/magazines/all-digital-magazines/dlrmagazine-177/a-voyage-of-rotating-cylinders",
+            "title": "A voyage of rotating cylinders"
+          }
+        },
+        {
+          "level": 6,
+          "reached_on": "1924-10",
+          "event": "Flettner's two-rotor schooner Buckau made its first voyages; Prandtl and Betz verified the propulsion on 1924-11-12.",
+          "confidence": "high",
+          "source": {
+            "url": "https://www.dlr.de/en/media/publications/magazines/all-digital-magazines/dlrmagazine-177/a-voyage-of-rotating-cylinders",
+            "title": "A voyage of rotating cylinders"
+          }
+        },
+        {
+          "level": 7,
+          "reached_on": "1926-05",
+          "event": "Baden-Baden (ex-Buckau) crossed the Atlantic from Germany to New York under rotor power, arriving 1926-05-09; IMarEST reports a fuel use of 12 t against 45 t for a comparable motor ship.",
+          "confidence": "medium",
+          "source": {
+            "url": "https://imarest.org/resource/rotor-sails-put-a-new-spin-on-flettner.html",
+            "title": "Rotor sails put a new spin on Flettner"
+          }
+        }
+      ],
+      "forecasts": [
+        {
+          "year": 2024,
+          "statement": "With shipping being such a large part of global trade, many ships are looking to reduce their carbon footprint due to new carbon efficiency regulations.",
+          "verdict": null,
+          "about": {
+            "title": "Ocean",
+            "relation": "narrower"
+          },
+          "url": "https://www.envisioning.com/hindsight/claims/ftsg-tech-trends-2024-351"
+        }
+      ]
+    },
+    "tech:green-ammonia-for-export-and-shipping-fuel-5f0f5092-ab9f-4604-af18-41094a0a9ddc": {
+      "level": 6,
+      "explainer": "green-ammonia-for-export-and-shipping-fuel",
+      "explainer_text": {
+        "headline": "Green ammonia is being developed to give ammonia two new jobs: carrying hydrogen exports and fuelling ships.",
+        "caption": "Existing ammonia transport gives it a base, but Australian efforts are still early and global rules for net-zero shipping fuels keep being deferred."
+      },
+      "description": [
+        "Green ammonia is being developed for dual purposes: as a carrier for hydrogen exports and as a fuel for maritime shipping. The existing global infrastructure for ammonia transport provides a foundation for its use in these applications. As of late 2026, several Australian initiatives are focused on producing green ammonia for export markets, particularly to Japan and Korea, supported by Australia's Guarantee of Origin scheme.",
+        "Despite these developments, the technology's adoption remains in the project stage. For instance, a significant project anticipated final investment decisions in 2027, with construction planned for 2028. A key impediment to broader deployment is the slow pace of international regulatory alignment. Decisions on frameworks for net-zero shipping fuels have been repeatedly deferred by the International Maritime Organization (IMO), with discussions set to continue into 2027, highlighting the challenges in establishing a clear regulatory path for green ammonia as a shipping fuel."
+      ],
+      "history": [
+        {
+          "level": 2,
+          "reached_on": "1976-04",
+          "event": "An APL-linked report described ocean thermal plant-ships making ammonia at sea from renewable power for delivery to the US.",
+          "confidence": "high",
+          "source": {
+            "url": "https://www.osti.gov/biblio/7294627",
+            "title": "Maritime and construction aspects of ocean thermal energy conversion (OTEC) plant ships: detailed report"
+          }
+        },
+        {
+          "level": 6,
+          "reached_on": "2013",
+          "event": "The University of Minnesota's West Central Research and Outreach Center brought online a wind-powered ammonia pilot plant using electrolytic hydrogen (built for fertiliser).",
+          "confidence": "low",
+          "source": {
+            "url": "https://issues.org/wind-ammonia-minnesota-kagan-reese/",
+            "title": "Harvesting Minnesota's Wind Twice"
+          }
+        }
+      ]
+    },
+    "tech:supply-chain-digital-twins-7a4bf360-94b8-4279-9ce7-81ced54fe73b": {
+      "level": 7,
+      "explainer": "supply-chain-digital-twins",
+      "explainer_text": {
+        "headline": "A digital twin lets a port close in a replica of the supply chain before it closes in the world.",
+        "caption": "Teams can test other routes and find single points of failure while the real network keeps running."
+      },
+      "description": [
+        "Supply chain digital twins are virtual replicas of supply, manufacturing and logistics networks that mirror live operations. They simulate the supply chain from raw material sourcing through manufacturing, distribution and retail, with monitoring, predictive analytics and scenario planning. They integrate data from IoT sensors, ERP, WMS and TMS systems. They use cloud infrastructure, machine learning and visualization tools.",
+        "Organizations use twins for simulation and optimization of supply networks. Twins let them simulate scenarios such as port closures, supplier bankruptcies, demand surges and delays before they happen. They help optimize inventory positioning, identify single points of failure and evaluate sourcing, warehouse location, transport mode and supplier diversification decisions. Twins also model the carbon footprint of sourcing and transport decisions, which lets planners balance cost, speed and environmental impact. By breaking down silos, they give a unified view across procurement, manufacturing, logistics and sales.",
+        "Dassault Systèmes, Siemens and specialist software providers are developing supply chain twin capabilities. As of February 2026, early implementations are mainly at large manufacturers and retailers, with cloud platforms starting to reach mid-sized firms."
+      ],
+      "history": [
+        {
+          "level": 1,
+          "reached_on": "1961",
+          "event": "Jay Forrester's Industrial Dynamics reports a simulation model of a production and distribution chain. It shows that inventory swings come from the chain's own decision rules (the later bullwhip effect). This is the earliest principle behind simulating a supply chain.",
+          "confidence": "low",
+          "source": {
+            "url": "https://en.wikipedia.org/wiki/Jay_Wright_Forrester",
+            "title": "Jay Wright Forrester"
+          }
+        },
+        {
+          "level": 2,
+          "reached_on": "1997-01",
+          "event": "NIST researchers describe a virtual supply chain management framework. It has a simulation-based decision support system for an integration testbed, and the paper gives the concept, architecture and business process models. No experiment is reported on the page.",
+          "confidence": "medium",
+          "source": {
+            "url": "https://www.nist.gov/node/740506",
+            "title": "Virtual Supply Chain Management: A Re-Engineering Approach Using Discrete Event Simulation"
+          }
+        },
+        {
+          "level": 6,
+          "reached_on": "2017-07-07",
+          "event": "A GE Global Research team builds digital twins of supply chain and factory processes. The Baker Hughes plant in Minden, Nevada uses them for inventory and throughput decisions. The page does not say pilot or prototype, and this may be level 7 evidence.",
+          "confidence": "low",
+          "source": {
+            "url": "https://www.ge.com/news/reports/twinsies-digital-twin-wins-accolades-tames-factory-operations/",
+            "title": "Twinsies: Digital Twin Wins Accolades, Tames Factory Operations"
+          }
+        },
+        {
+          "level": 7,
+          "reached_on": "2018-09-19",
+          "event": "GE and Baker Hughes (BHGE) report a supply chain digital twin in real operation at the Turbomachinery & Process Solutions unit. It combines supplier, sensor and database data. It cut inventory costs by more than $30 million and raised inventory turns by over 100 percent.",
+          "confidence": "medium",
+          "source": {
+            "url": "https://www.ge.com/news/reports/seeing-double-digital-twins-make-ge-baker-hughes-supply-chain-innovators",
+            "title": "Seeing Double: Digital Twins Make GE and Baker Hughes Supply Chain Innovators"
+          }
+        }
+      ],
+      "forecasts": [
+        {
+          "year": 2017,
+          "statement": "Digital Twin: phase not stated, plateau in 5-10 years",
+          "verdict": null,
+          "about": {
+            "title": "Digital Twin",
+            "relation": "narrower"
+          },
+          "url": "https://www.envisioning.com/hindsight/claims/gartner-hype-cycle-2017-009"
+        },
+        {
+          "year": 2018,
+          "statement": "Digital Twin: phase not stated, plateau in 5-10 years",
+          "verdict": null,
+          "about": {
+            "title": "Digital Twin",
+            "relation": "narrower"
+          },
+          "url": "https://www.envisioning.com/hindsight/claims/gartner-hype-cycle-2018-013"
+        },
+        {
+          "year": 2020,
+          "statement": "That scale may not happen in the next 18 to 24 months, but the digital twins trend will evolve and grow for years to come.",
+          "verdict": "faded",
+          "about": {
+            "title": "Digital Twin",
+            "relation": "narrower"
+          },
+          "url": "https://www.envisioning.com/hindsight/claims/deloitte-tech-trends-2020-003"
+        },
+        {
+          "year": 2021,
+          "statement": "As leaders thread technology through all aspects of the business, the valuable troves of data generated are being used to build massive networks of intelligent digital twins.",
+          "verdict": "faded",
+          "about": {
+            "title": "Digital Twin",
+            "relation": "narrower"
+          },
+          "url": "https://www.envisioning.com/hindsight/claims/accenture-tech-vision-2021-002"
+        },
+        {
+          "year": 2021,
+          "statement": "Over the next 18 to 24 months, we expect to see manufacturers, retailers, and others take supply chain transformation to the next level by optimizing their supply chain ecosystems for resilience and risk.",
+          "verdict": "faded",
+          "about": {
+            "title": "Digital supply chains",
+            "relation": "narrower"
+          },
+          "url": "https://www.envisioning.com/hindsight/claims/deloitte-tech-trends-2021-003"
+        },
+        {
+          "year": 2021,
+          "statement": "Digital twins are virtual representations of real-world environments, products, or assets for a variety of purposes.",
+          "verdict": "renamed",
+          "about": {
+            "title": "Digital Twin",
+            "relation": "narrower"
+          },
+          "url": "https://www.envisioning.com/hindsight/claims/ftsg-tech-trends-2021-010"
+        },
+        {
+          "year": 2023,
+          "statement": "Digital twins, which are virtual duplicates of physical objects or processes, can assist in the monitoring of resources; model production needs and shipping routes; and prepare the supply chain for future disruptions.",
+          "verdict": "faded",
+          "about": {
+            "title": "Digital Twin Testing for Preparedness",
+            "relation": "same"
+          },
+          "url": "https://www.envisioning.com/hindsight/claims/ftsg-tech-trends-2023-590"
+        },
+        {
+          "year": 2024,
+          "statement": "True-to-reality digital twins are revolutionizing industries from autonomous vehicles to smart cities by enabling virtual testing and optimization of complex real-world systems.",
+          "verdict": null,
+          "about": {
+            "title": "Industrial True-to-Reality Simulations and Digital Twins",
+            "relation": "narrower"
+          },
+          "url": "https://www.envisioning.com/hindsight/claims/ftsg-tech-trends-2024-145"
+        }
+      ]
+    },
+    "tech:supply-chain-digital-twins-2a04f09c-6245-45b5-a8f5-87b21f927b71": {
+      "level": 7,
+      "explainer": "supply-chain-digital-twins",
+      "explainer_text": {
+        "headline": "A digital twin lets a port close in a replica of the supply chain before it closes in the world.",
+        "caption": "Teams can test other routes and find single points of failure while the real network keeps running."
+      },
+      "description": [
+        "Supply chain digital twins are virtual replicas of supply, manufacturing and logistics networks that mirror live operations. They simulate the supply chain from raw material sourcing through manufacturing, distribution and retail, with monitoring, predictive analytics and scenario planning. They integrate data from IoT sensors, ERP, WMS and TMS systems. They use cloud infrastructure, machine learning and visualization tools.",
+        "Organizations use twins for simulation and optimization of supply networks. Twins let them simulate scenarios such as port closures, supplier bankruptcies, demand surges and delays before they happen. They help optimize inventory positioning, identify single points of failure and evaluate sourcing, warehouse location, transport mode and supplier diversification decisions. Twins also model the carbon footprint of sourcing and transport decisions, which lets planners balance cost, speed and environmental impact. By breaking down silos, they give a unified view across procurement, manufacturing, logistics and sales.",
+        "Dassault Systèmes, Siemens and specialist software providers are developing supply chain twin capabilities. As of February 2026, early implementations are mainly at large manufacturers and retailers, with cloud platforms starting to reach mid-sized firms."
+      ],
+      "history": [
+        {
+          "level": 1,
+          "reached_on": "1961",
+          "event": "Jay Forrester's Industrial Dynamics reports a simulation model of a production and distribution chain. It shows that inventory swings come from the chain's own decision rules (the later bullwhip effect). This is the earliest principle behind simulating a supply chain.",
+          "confidence": "low",
+          "source": {
+            "url": "https://en.wikipedia.org/wiki/Jay_Wright_Forrester",
+            "title": "Jay Wright Forrester"
+          }
+        },
+        {
+          "level": 2,
+          "reached_on": "1997-01",
+          "event": "NIST researchers describe a virtual supply chain management framework. It has a simulation-based decision support system for an integration testbed, and the paper gives the concept, architecture and business process models. No experiment is reported on the page.",
+          "confidence": "medium",
+          "source": {
+            "url": "https://www.nist.gov/node/740506",
+            "title": "Virtual Supply Chain Management: A Re-Engineering Approach Using Discrete Event Simulation"
+          }
+        },
+        {
+          "level": 6,
+          "reached_on": "2017-07-07",
+          "event": "A GE Global Research team builds digital twins of supply chain and factory processes. The Baker Hughes plant in Minden, Nevada uses them for inventory and throughput decisions. The page does not say pilot or prototype, and this may be level 7 evidence.",
+          "confidence": "low",
+          "source": {
+            "url": "https://www.ge.com/news/reports/twinsies-digital-twin-wins-accolades-tames-factory-operations/",
+            "title": "Twinsies: Digital Twin Wins Accolades, Tames Factory Operations"
+          }
+        },
+        {
+          "level": 7,
+          "reached_on": "2018-09-19",
+          "event": "GE and Baker Hughes (BHGE) report a supply chain digital twin in real operation at the Turbomachinery & Process Solutions unit. It combines supplier, sensor and database data. It cut inventory costs by more than $30 million and raised inventory turns by over 100 percent.",
+          "confidence": "medium",
+          "source": {
+            "url": "https://www.ge.com/news/reports/seeing-double-digital-twins-make-ge-baker-hughes-supply-chain-innovators",
+            "title": "Seeing Double: Digital Twins Make GE and Baker Hughes Supply Chain Innovators"
+          }
+        }
+      ],
+      "forecasts": [
+        {
+          "year": 2017,
+          "statement": "Digital Twin: phase not stated, plateau in 5-10 years",
+          "verdict": null,
+          "about": {
+            "title": "Digital Twin",
+            "relation": "narrower"
+          },
+          "url": "https://www.envisioning.com/hindsight/claims/gartner-hype-cycle-2017-009"
+        },
+        {
+          "year": 2018,
+          "statement": "Digital Twin: phase not stated, plateau in 5-10 years",
+          "verdict": null,
+          "about": {
+            "title": "Digital Twin",
+            "relation": "narrower"
+          },
+          "url": "https://www.envisioning.com/hindsight/claims/gartner-hype-cycle-2018-013"
+        },
+        {
+          "year": 2020,
+          "statement": "That scale may not happen in the next 18 to 24 months, but the digital twins trend will evolve and grow for years to come.",
+          "verdict": "faded",
+          "about": {
+            "title": "Digital Twin",
+            "relation": "narrower"
+          },
+          "url": "https://www.envisioning.com/hindsight/claims/deloitte-tech-trends-2020-003"
+        },
+        {
+          "year": 2021,
+          "statement": "As leaders thread technology through all aspects of the business, the valuable troves of data generated are being used to build massive networks of intelligent digital twins.",
+          "verdict": "faded",
+          "about": {
+            "title": "Digital Twin",
+            "relation": "narrower"
+          },
+          "url": "https://www.envisioning.com/hindsight/claims/accenture-tech-vision-2021-002"
+        },
+        {
+          "year": 2021,
+          "statement": "Over the next 18 to 24 months, we expect to see manufacturers, retailers, and others take supply chain transformation to the next level by optimizing their supply chain ecosystems for resilience and risk.",
+          "verdict": "faded",
+          "about": {
+            "title": "Digital supply chains",
+            "relation": "narrower"
+          },
+          "url": "https://www.envisioning.com/hindsight/claims/deloitte-tech-trends-2021-003"
+        },
+        {
+          "year": 2021,
+          "statement": "Digital twins are virtual representations of real-world environments, products, or assets for a variety of purposes.",
+          "verdict": "renamed",
+          "about": {
+            "title": "Digital Twin",
+            "relation": "narrower"
+          },
+          "url": "https://www.envisioning.com/hindsight/claims/ftsg-tech-trends-2021-010"
+        },
+        {
+          "year": 2023,
+          "statement": "Digital twins, which are virtual duplicates of physical objects or processes, can assist in the monitoring of resources; model production needs and shipping routes; and prepare the supply chain for future disruptions.",
+          "verdict": "faded",
+          "about": {
+            "title": "Digital Twin Testing for Preparedness",
+            "relation": "same"
+          },
+          "url": "https://www.envisioning.com/hindsight/claims/ftsg-tech-trends-2023-590"
+        },
+        {
+          "year": 2024,
+          "statement": "True-to-reality digital twins are revolutionizing industries from autonomous vehicles to smart cities by enabling virtual testing and optimization of complex real-world systems.",
+          "verdict": null,
+          "about": {
+            "title": "Industrial True-to-Reality Simulations and Digital Twins",
+            "relation": "narrower"
+          },
+          "url": "https://www.envisioning.com/hindsight/claims/ftsg-tech-trends-2024-145"
+        }
+      ]
+    },
+    "tech:digital-supply-chain-twins-174f21c0-52a9-4338-9d2c-3106cb4c33c0": {
+      "level": 7,
+      "explainer": "supply-chain-digital-twins",
+      "explainer_text": {
+        "headline": "A digital twin lets a port close in a replica of the supply chain before it closes in the world.",
+        "caption": "Teams can test other routes and find single points of failure while the real network keeps running."
+      },
+      "description": [
+        "Supply chain digital twins are virtual replicas of supply, manufacturing and logistics networks that mirror live operations. They simulate the supply chain from raw material sourcing through manufacturing, distribution and retail, with monitoring, predictive analytics and scenario planning. They integrate data from IoT sensors, ERP, WMS and TMS systems. They use cloud infrastructure, machine learning and visualization tools.",
+        "Organizations use twins for simulation and optimization of supply networks. Twins let them simulate scenarios such as port closures, supplier bankruptcies, demand surges and delays before they happen. They help optimize inventory positioning, identify single points of failure and evaluate sourcing, warehouse location, transport mode and supplier diversification decisions. Twins also model the carbon footprint of sourcing and transport decisions, which lets planners balance cost, speed and environmental impact. By breaking down silos, they give a unified view across procurement, manufacturing, logistics and sales.",
+        "Dassault Systèmes, Siemens and specialist software providers are developing supply chain twin capabilities. As of February 2026, early implementations are mainly at large manufacturers and retailers, with cloud platforms starting to reach mid-sized firms."
+      ],
+      "history": [
+        {
+          "level": 1,
+          "reached_on": "1961",
+          "event": "Jay Forrester's Industrial Dynamics reports a simulation model of a production and distribution chain. It shows that inventory swings come from the chain's own decision rules (the later bullwhip effect). This is the earliest principle behind simulating a supply chain.",
+          "confidence": "low",
+          "source": {
+            "url": "https://en.wikipedia.org/wiki/Jay_Wright_Forrester",
+            "title": "Jay Wright Forrester"
+          }
+        },
+        {
+          "level": 2,
+          "reached_on": "1997-01",
+          "event": "NIST researchers describe a virtual supply chain management framework. It has a simulation-based decision support system for an integration testbed, and the paper gives the concept, architecture and business process models. No experiment is reported on the page.",
+          "confidence": "medium",
+          "source": {
+            "url": "https://www.nist.gov/node/740506",
+            "title": "Virtual Supply Chain Management: A Re-Engineering Approach Using Discrete Event Simulation"
+          }
+        },
+        {
+          "level": 6,
+          "reached_on": "2017-07-07",
+          "event": "A GE Global Research team builds digital twins of supply chain and factory processes. The Baker Hughes plant in Minden, Nevada uses them for inventory and throughput decisions. The page does not say pilot or prototype, and this may be level 7 evidence.",
+          "confidence": "low",
+          "source": {
+            "url": "https://www.ge.com/news/reports/twinsies-digital-twin-wins-accolades-tames-factory-operations/",
+            "title": "Twinsies: Digital Twin Wins Accolades, Tames Factory Operations"
+          }
+        },
+        {
+          "level": 7,
+          "reached_on": "2018-09-19",
+          "event": "GE and Baker Hughes (BHGE) report a supply chain digital twin in real operation at the Turbomachinery & Process Solutions unit. It combines supplier, sensor and database data. It cut inventory costs by more than $30 million and raised inventory turns by over 100 percent.",
+          "confidence": "medium",
+          "source": {
+            "url": "https://www.ge.com/news/reports/seeing-double-digital-twins-make-ge-baker-hughes-supply-chain-innovators",
+            "title": "Seeing Double: Digital Twins Make GE and Baker Hughes Supply Chain Innovators"
+          }
+        }
+      ],
+      "forecasts": [
+        {
+          "year": 2017,
+          "statement": "Digital Twin: phase not stated, plateau in 5-10 years",
+          "verdict": null,
+          "about": {
+            "title": "Digital Twin",
+            "relation": "narrower"
+          },
+          "url": "https://www.envisioning.com/hindsight/claims/gartner-hype-cycle-2017-009"
+        },
+        {
+          "year": 2018,
+          "statement": "Digital Twin: phase not stated, plateau in 5-10 years",
+          "verdict": null,
+          "about": {
+            "title": "Digital Twin",
+            "relation": "narrower"
+          },
+          "url": "https://www.envisioning.com/hindsight/claims/gartner-hype-cycle-2018-013"
+        },
+        {
+          "year": 2020,
+          "statement": "That scale may not happen in the next 18 to 24 months, but the digital twins trend will evolve and grow for years to come.",
+          "verdict": "faded",
+          "about": {
+            "title": "Digital Twin",
+            "relation": "narrower"
+          },
+          "url": "https://www.envisioning.com/hindsight/claims/deloitte-tech-trends-2020-003"
+        },
+        {
+          "year": 2021,
+          "statement": "As leaders thread technology through all aspects of the business, the valuable troves of data generated are being used to build massive networks of intelligent digital twins.",
+          "verdict": "faded",
+          "about": {
+            "title": "Digital Twin",
+            "relation": "narrower"
+          },
+          "url": "https://www.envisioning.com/hindsight/claims/accenture-tech-vision-2021-002"
+        },
+        {
+          "year": 2021,
+          "statement": "Over the next 18 to 24 months, we expect to see manufacturers, retailers, and others take supply chain transformation to the next level by optimizing their supply chain ecosystems for resilience and risk.",
+          "verdict": "faded",
+          "about": {
+            "title": "Digital supply chains",
+            "relation": "narrower"
+          },
+          "url": "https://www.envisioning.com/hindsight/claims/deloitte-tech-trends-2021-003"
+        },
+        {
+          "year": 2021,
+          "statement": "Digital twins are virtual representations of real-world environments, products, or assets for a variety of purposes.",
+          "verdict": "renamed",
+          "about": {
+            "title": "Digital Twin",
+            "relation": "narrower"
+          },
+          "url": "https://www.envisioning.com/hindsight/claims/ftsg-tech-trends-2021-010"
+        },
+        {
+          "year": 2023,
+          "statement": "Digital twins, which are virtual duplicates of physical objects or processes, can assist in the monitoring of resources; model production needs and shipping routes; and prepare the supply chain for future disruptions.",
+          "verdict": "faded",
+          "about": {
+            "title": "Digital Twin Testing for Preparedness",
+            "relation": "same"
+          },
+          "url": "https://www.envisioning.com/hindsight/claims/ftsg-tech-trends-2023-590"
+        },
+        {
+          "year": 2024,
+          "statement": "True-to-reality digital twins are revolutionizing industries from autonomous vehicles to smart cities by enabling virtual testing and optimization of complex real-world systems.",
+          "verdict": null,
+          "about": {
+            "title": "Industrial True-to-Reality Simulations and Digital Twins",
+            "relation": "narrower"
+          },
+          "url": "https://www.envisioning.com/hindsight/claims/ftsg-tech-trends-2024-145"
+        }
+      ]
+    },
+    "tech:offshore-wind-energy-development-fd3d86bb-1aa2-4d30-b739-44daec9c3d1a": {
+      "level": 9,
+      "explainer": "offshore-wind-energy",
+      "explainer_text": {
+        "headline": "A floating base lets a wind turbine work in deeper water.",
+        "caption": "This opens deeper waters to offshore wind, though floating technology is still at an early stage."
+      },
+      "description": [
+        "Offshore wind energy generates electricity from turbines installed at sea, and floating wind technology is still nascent globally as of 2026. The Goto floating wind farm off Nagasaki is one of the world's first commercial-scale floating wind projects.",
+        "The resource is large: the Philippines has assessed offshore wind potential of 178 GW as of 2026, and Japan targets 30-45 GW of offshore wind by 2040. Japan's offshore wind deployment still lags far behind the UK, China and Northern Europe.",
+        "By mid-2026 the Philippine DOE had awarded 92 to 95 offshore wind service contracts, over 68 GW, all still in development. First commercial operations in the Philippines are targeted for 2028-2030, and major players include Copenhagen Infrastructure Partners and ACEN. The country lacks port facilities for offshore wind at scale. In Japan, areas were designated as promotion zones under the 2019 Renewable Energy Sea Area Use Act. On 27 August 2025 Mitsubishi withdrew from 1.76 GW of Round 1 projects in Akita and Chiba, and the government plans to re-auction them."
+      ],
+      "history": [
+        {
+          "level": 2,
+          "reached_on": "1972",
+          "event": "William E. Heronemus (UMass Amherst) proposed a large offshore wind power system of megawatt-scale turbines moored on the US Atlantic continental shelf.",
+          "confidence": "medium",
+          "source": {
+            "url": "https://www.osti.gov/biblio/6046094",
+            "title": "Power from the ocean winds"
+          }
+        },
+        {
+          "level": 6,
+          "reached_on": "1990",
+          "event": "A single 220 kW Wind World W25 turbine (Svante 1) was installed in the sea at Nogersund, Sweden, the first offshore wind turbine, ahead of any offshore farm.",
+          "confidence": "medium",
+          "source": {
+            "url": "https://en.wikipedia.org/wiki/List_of_offshore_wind_farms_in_Sweden",
+            "title": "List of offshore wind farms in Sweden"
+          }
+        },
+        {
+          "level": 7,
+          "reached_on": "1991",
+          "event": "Elkraft/SEAS put Vindeby, 11 Bonus 450 kW turbines off Lolland, into grid operation as a test of offshore wind's viability; it ran 25 years.",
+          "confidence": "high",
+          "source": {
+            "url": "https://orsted.com/en/media/news/2017/03/the-worlds-first-offshore-wind-farm-is-retiring",
+            "title": "The world's first offshore wind farm is retiring"
+          }
+        },
+        {
+          "level": 8,
+          "reached_on": "2002-12-11",
+          "event": "Elsam completed Horns Rev 1, 80 Vestas V80 2 MW turbines (160 MW) in the North Sea, the world's first large-scale offshore wind farm.",
+          "confidence": "high",
+          "source": {
+            "url": "https://en.wikipedia.org/wiki/Horns_Rev_Offshore_Wind_Farm",
+            "title": "Horns Rev Offshore Wind Farm"
+          }
+        },
+        {
+          "level": 9,
+          "reached_on": "2010-12",
+          "event": "EWEA statistics show offshore wind in routine use in Europe at end of 2010: 1,136 grid-connected turbines, 2,946 MW in 45 wind farms in nine countries, with 883 MW added that year.",
+          "confidence": "high",
+          "source": {
+            "url": "https://maritime-executive.com/article/european-offshore-wind-power-market-increases-51",
+            "title": "European Offshore Wind Power Market Increases by 51%"
+          }
+        }
+      ],
+      "forecasts": [
+        {
+          "year": 2025,
+          "statement": "Offshore wind turbines generate electricity by harnessing wind energy over open water, where wind speeds are typically stronger and more consistent than on land.",
+          "verdict": null,
+          "about": {
+            "title": "Offshore Wind Turbines",
+            "relation": "narrower"
+          },
+          "url": "https://www.envisioning.com/hindsight/claims/ftsg-tech-trends-2025-305"
+        }
+      ]
+    },
+    "tech:offshore-wind-energy-development-cc938eca-45e7-4e28-a3b9-637a45e75390": {
+      "level": 9,
+      "explainer": "offshore-wind-energy",
+      "explainer_text": {
+        "headline": "A floating base lets a wind turbine work in deeper water.",
+        "caption": "This opens deeper waters to offshore wind, though floating technology is still at an early stage."
+      },
+      "description": [
+        "Offshore wind energy generates electricity from turbines installed at sea, and floating wind technology is still nascent globally as of 2026. The Goto floating wind farm off Nagasaki is one of the world's first commercial-scale floating wind projects.",
+        "The resource is large: the Philippines has assessed offshore wind potential of 178 GW as of 2026, and Japan targets 30-45 GW of offshore wind by 2040. Japan's offshore wind deployment still lags far behind the UK, China and Northern Europe.",
+        "By mid-2026 the Philippine DOE had awarded 92 to 95 offshore wind service contracts, over 68 GW, all still in development. First commercial operations in the Philippines are targeted for 2028-2030, and major players include Copenhagen Infrastructure Partners and ACEN. The country lacks port facilities for offshore wind at scale. In Japan, areas were designated as promotion zones under the 2019 Renewable Energy Sea Area Use Act. On 27 August 2025 Mitsubishi withdrew from 1.76 GW of Round 1 projects in Akita and Chiba, and the government plans to re-auction them."
+      ],
+      "history": [
+        {
+          "level": 2,
+          "reached_on": "1972",
+          "event": "William E. Heronemus (UMass Amherst) proposed a large offshore wind power system of megawatt-scale turbines moored on the US Atlantic continental shelf.",
+          "confidence": "medium",
+          "source": {
+            "url": "https://www.osti.gov/biblio/6046094",
+            "title": "Power from the ocean winds"
+          }
+        },
+        {
+          "level": 6,
+          "reached_on": "1990",
+          "event": "A single 220 kW Wind World W25 turbine (Svante 1) was installed in the sea at Nogersund, Sweden, the first offshore wind turbine, ahead of any offshore farm.",
+          "confidence": "medium",
+          "source": {
+            "url": "https://en.wikipedia.org/wiki/List_of_offshore_wind_farms_in_Sweden",
+            "title": "List of offshore wind farms in Sweden"
+          }
+        },
+        {
+          "level": 7,
+          "reached_on": "1991",
+          "event": "Elkraft/SEAS put Vindeby, 11 Bonus 450 kW turbines off Lolland, into grid operation as a test of offshore wind's viability; it ran 25 years.",
+          "confidence": "high",
+          "source": {
+            "url": "https://orsted.com/en/media/news/2017/03/the-worlds-first-offshore-wind-farm-is-retiring",
+            "title": "The world's first offshore wind farm is retiring"
+          }
+        },
+        {
+          "level": 8,
+          "reached_on": "2002-12-11",
+          "event": "Elsam completed Horns Rev 1, 80 Vestas V80 2 MW turbines (160 MW) in the North Sea, the world's first large-scale offshore wind farm.",
+          "confidence": "high",
+          "source": {
+            "url": "https://en.wikipedia.org/wiki/Horns_Rev_Offshore_Wind_Farm",
+            "title": "Horns Rev Offshore Wind Farm"
+          }
+        },
+        {
+          "level": 9,
+          "reached_on": "2010-12",
+          "event": "EWEA statistics show offshore wind in routine use in Europe at end of 2010: 1,136 grid-connected turbines, 2,946 MW in 45 wind farms in nine countries, with 883 MW added that year.",
+          "confidence": "high",
+          "source": {
+            "url": "https://maritime-executive.com/article/european-offshore-wind-power-market-increases-51",
+            "title": "European Offshore Wind Power Market Increases by 51%"
+          }
+        }
+      ],
+      "forecasts": [
+        {
+          "year": 2025,
+          "statement": "Offshore wind turbines generate electricity by harnessing wind energy over open water, where wind speeds are typically stronger and more consistent than on land.",
+          "verdict": null,
+          "about": {
+            "title": "Offshore Wind Turbines",
+            "relation": "narrower"
+          },
+          "url": "https://www.envisioning.com/hindsight/claims/ftsg-tech-trends-2025-305"
+        }
+      ]
+    },
+    "tech:green-ammonia-export-infrastructure-121c9fa3-0b9b-4b31-91ad-7ab017b288b8": {
+      "level": 8,
+      "explainer": "green-ammonia-export-infrastructure",
+      "explainer_text": {
+        "headline": "Gulf states turn green hydrogen into ammonia, so clean energy can be exported by ship.",
+        "caption": "Ammonia can use existing shipping infrastructure, but production and dedicated export facilities still have to scale."
+      },
+      "description": [
+        "Green ammonia is being positioned by Gulf states as a key vector for clean energy exports, leveraging their established petrochemical expertise, port infrastructure, and global energy trade relationships. This strategy aims to maintain their position as major energy suppliers in a decarbonizing world.",
+        "As of August 2026, Saudi Arabia is actively developing green ammonia production and export facilities. The NEOM green hydrogen project, a significant undertaking, is in its commissioning phase with commercial operations anticipated in 2027. This project, alongside initiatives like the Saudi-German Hydrogen Bridge agreement and Oman's Hydrom projects, demonstrates a concrete shift towards building the necessary infrastructure for large-scale green ammonia export.",
+        "While ammonia can utilize existing shipping infrastructure, the development of dedicated export facilities and the scaling of green ammonia production are critical. Challenges remain in optimizing supply chains and addressing potential market failures that could inhibit the full development of this export industry, as highlighted by recent research."
+      ],
+      "history": [
+        {
+          "level": 2,
+          "reached_on": "2020-07-07",
+          "event": "Air Products, ACWA Power and NEOM signed an agreement for a USD 5 billion renewable-powered plant at NEOM to make 1.2 million t/yr of green ammonia for export; Air Products to transport it worldwide and crack it back to hydrogen.",
+          "confidence": "high",
+          "source": {
+            "url": "https://acwapower.com/en/media-center/latest-news/air-products-acwa-power-and-neom-sign-agreement-for-5-billion-production-facility-in-neom-powered-by-renewable-energy-for-production-and-export-of-green-hydrogen-to-global-markets/",
+            "title": "Air Products, ACWA Power and NEOM sign agreement for $5 billion production facility in NEOM powered by renewable energy for production and export of green hydrogen to global markets"
+          }
+        },
+        {
+          "level": 8,
+          "reached_on": "2023-05-22",
+          "event": "NEOM Green Hydrogen Company reached financial close (USD 8.4 billion) and secured an exclusive 30-year offtake agreement with Air Products for all green ammonia from the NEOM plant, for export.",
+          "confidence": "medium",
+          "source": {
+            "url": "https://acwapower.com/en/media-center/latest-news/neom-green-hydrogen-company-completes-financial-close-at-a-total-investment-value-of-usd-84-billion-in-the-world-s-largest-carbon-free-green-hydrogen-plant/",
+            "title": "NEOM Green Hydrogen Company completes financial close at a total investment value of USD 8.4 billion"
+          }
+        }
+      ]
+    },
+    "tech:electrically-heated-firebrick-thermal-battery-455591a6-d08b-4dd4-b37c-d15f9298e075": {
+      "level": 8,
+      "explainer": "electrically-heated-firebrick-thermal-battery",
+      "explainer_text": {
+        "headline": "Intermittent renewable power goes into hot bricks, and continuous process heat comes out.",
+        "caption": "Air or steam passed through the insulated stack picks up stored heat for industry, reducing reliance on fossil fuels."
+      },
+      "description": [
+        "These systems store intermittent renewable electricity as sensible heat within insulated stacks of refractory ceramic bricks, reaching temperatures over 1,500 °C. When heat is needed, air or steam is passed through the brick matrix to deliver continuous process heat. This technology is particularly suited for high-temperature industrial applications such as cement, steel, food processing, and chemical manufacturing.",
+        "The primary advantage lies in its ability to provide a low-cost method for decarbonizing industrial heat, a sector that is challenging to electrify directly. By converting surplus renewable electricity into a storable thermal form, these batteries help balance grid supply and demand while reducing reliance on fossil fuels for industrial heat generation.",
+        "Commercial units are now operational at industrial sites, validating the technology's performance in real-world conditions. This marks a significant step towards widespread adoption, positioning firebrick thermal storage as a key enabler for industrial decarbonization. Current limitations may include the specific temperature requirements of certain niche industrial processes and the integration challenges with existing plant infrastructure."
+      ],
+      "history": [
+        {
+          "level": 2,
+          "reached_on": "2015-11",
+          "event": "Ibekwe and Forsberg (MIT) present FIRES at the ANS Winter Meeting. It converts low-price electricity into high-temperature firebrick heat for industrial applications.",
+          "confidence": "medium",
+          "source": {
+            "url": "https://www.osti.gov/biblio/1484358",
+            "title": "Firebrick Resistance-Heated Energy Storage: Existing Technology Base"
+          }
+        },
+        {
+          "level": 3,
+          "reached_on": "2021-02",
+          "event": "Daniel Stack's MIT PhD thesis reports measured resistivity of doped ceramic firebrick up to 1500 °C and a proof of concept of direct resistance heating of a small stack of doped samples.",
+          "confidence": "medium",
+          "source": {
+            "url": "https://dspace.mit.edu/handle/1721.1/130800",
+            "title": "Development of high-temperature firebrick resistance-heated energy storage (FIRES) using doped ceramic heating system"
+          }
+        },
+        {
+          "level": 4,
+          "reached_on": "2022",
+          "event": "Rondo founders O'Donnell and von Behrens proved their heat-battery brick prototype with a 200 kWh project. The result led to the 2 MWh Calgren installation.",
+          "confidence": "medium",
+          "source": {
+            "url": "https://www.latitudemedia.com/news/how-big-does-a-heat-battery-brick-need-to-be/",
+            "title": "How big does a heat battery brick need to be?"
+          }
+        },
+        {
+          "level": 5,
+          "reached_on": "2022",
+          "event": "Rondo Energy deployed small-scale brick heat batteries before its Calgren unit, starting with a 40 kWh project (with a 200 kWh project after it).",
+          "confidence": "low",
+          "source": {
+            "url": "https://www.latitudemedia.com/news/green-blueprint-rondo-energys-complicated-path-to-building-heat-batteries/",
+            "title": "Rondo Energy's complicated path to building heat batteries"
+          }
+        },
+        {
+          "level": 7,
+          "reached_on": "2023-03",
+          "event": "Rondo started a 2 MWh heat battery in commercial operation at Calgren Renewable Fuels' ethanol plant in Pixley, California.",
+          "confidence": "medium",
+          "source": {
+            "url": "https://rondo.com/news/rondo-energy-announces-worlds-highest-temperature-thermal-energy-storage",
+            "title": "Rondo Energy Announces World's Highest Temperature Thermal Energy Storage"
+          }
+        },
+        {
+          "level": 8,
+          "reached_on": "2023-03",
+          "event": "Rondo delivered heat from the Calgren battery on a Heat-as-a-Service basis at a price per MMBtu below gas, a commercial supply arrangement.",
+          "confidence": "medium",
+          "source": {
+            "url": "https://rondo.com/news/rondo-energy-announces-worlds-highest-temperature-thermal-energy-storage",
+            "title": "Rondo Energy Announces World's Highest Temperature Thermal Energy Storage"
+          }
+        }
+      ],
+      "forecasts": [
+        {
+          "year": 2014,
+          "statement": "Products and services using Thermal storage are generally available around 2027",
+          "verdict": null,
+          "about": {
+            "title": "Thermal storage",
+            "relation": "narrower"
+          },
+          "url": "https://www.envisioning.com/hindsight/claims/envisioning-horizons-2014-058"
+        },
+        {
+          "year": 2024,
+          "statement": "Thermal batteries",
+          "verdict": null,
+          "about": {
+            "title": "Thermal batteries",
+            "relation": "narrower"
+          },
+          "url": "https://www.envisioning.com/hindsight/claims/mit-tr-10-breakthrough-2024-011"
         }
       ]
     }
