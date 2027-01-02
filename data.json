@@ -1876,6 +1876,7 @@
       "node_id": "poab-authority",
       "as_of": "2025-12-31",
       "source": "https://ec.europa.eu/eurostat/databrowser/view/mar_go_am_be/default/table",
+      "refresh_url": "https://ec.europa.eu/eurostat/api/dissemination/statistics/1.0/data/mar_go_am_be?format=JSON&rep_mar=BE_0BE003&unit=THS_T&direct=TOTAL&cargo=TOTAL&natvessr=TOTAL&par_mar=TOTAL&sinceTimePeriod={year}&untilTimePeriod={year}",
       "visibility": "public"
     },
     {
@@ -2068,6 +2069,7 @@
       "node_id": "off-containers",
       "as_of": "2025-12-31",
       "source": "https://ec.europa.eu/eurostat/databrowser/view/mar_mg_am_pvh/default/table",
+      "refresh_url": "https://ec.europa.eu/eurostat/api/dissemination/statistics/1.0/data/mar_mg_am_pvh?format=JSON&unit=THS_TEU&loadstat=TOTAL&rep_mar=BE_0BE003&sinceTimePeriod={year}&untilTimePeriod={year}",
       "visibility": "public"
     },
     {
@@ -2464,6 +2466,109 @@
       "node_id": "harbour-master",
       "as_of": "2025-12-31",
       "source": "https://ec.europa.eu/eurostat/databrowser/view/mar_tf_qm/default/table",
+      "visibility": "public"
+    },
+    {
+      "metric": "ship_co2",
+      "label": "CO₂e from ships in the port area",
+      "group": "CO₂e from ships, per year",
+      "value": 1210165,
+      "status": "actual",
+      "unit": "tonnes CO₂e",
+      "node_id": "cap-energy-transition",
+      "as_of": "2019-12-31",
+      "source": "https://media.portofantwerpbruges.com/asset/5c347795-a2e2-454d-9ef9-415d74bfcc58/PUBLICATIE_Jaarverslag_ENG_2025.pdf",
+      "note": "Ships from the pilot stations to the berth. At Zeebrugge, from the breakwater.",
+      "visibility": "public"
+    },
+    {
+      "metric": "ship_co2",
+      "label": "CO₂e from ships in the port area",
+      "group": "CO₂e from ships, per year",
+      "value": 1148193,
+      "status": "actual",
+      "unit": "tonnes CO₂e",
+      "node_id": "cap-energy-transition",
+      "as_of": "2020-12-31",
+      "source": "https://media.portofantwerpbruges.com/asset/5c347795-a2e2-454d-9ef9-415d74bfcc58/PUBLICATIE_Jaarverslag_ENG_2025.pdf",
+      "note": "Ships from the pilot stations to the berth. At Zeebrugge, from the breakwater.",
+      "visibility": "public"
+    },
+    {
+      "metric": "ship_co2",
+      "label": "CO₂e from ships in the port area",
+      "group": "CO₂e from ships, per year",
+      "value": 1264997,
+      "status": "actual",
+      "unit": "tonnes CO₂e",
+      "node_id": "cap-energy-transition",
+      "as_of": "2021-12-31",
+      "source": "https://media.portofantwerpbruges.com/asset/5c347795-a2e2-454d-9ef9-415d74bfcc58/PUBLICATIE_Jaarverslag_ENG_2025.pdf",
+      "note": "Ships from the pilot stations to the berth. At Zeebrugge, from the breakwater.",
+      "visibility": "public"
+    },
+    {
+      "metric": "ship_co2",
+      "label": "CO₂e from ships in the port area",
+      "group": "CO₂e from ships, per year",
+      "value": 1355690,
+      "status": "actual",
+      "unit": "tonnes CO₂e",
+      "node_id": "cap-energy-transition",
+      "as_of": "2022-12-31",
+      "source": "https://media.portofantwerpbruges.com/asset/5c347795-a2e2-454d-9ef9-415d74bfcc58/PUBLICATIE_Jaarverslag_ENG_2025.pdf",
+      "note": "Ships from the pilot stations to the berth. At Zeebrugge, from the breakwater.",
+      "visibility": "public"
+    },
+    {
+      "metric": "ship_co2",
+      "label": "CO₂e from ships in the port area",
+      "group": "CO₂e from ships, per year",
+      "value": 1251172,
+      "status": "actual",
+      "unit": "tonnes CO₂e",
+      "node_id": "cap-energy-transition",
+      "as_of": "2023-12-31",
+      "source": "https://media.portofantwerpbruges.com/asset/5c347795-a2e2-454d-9ef9-415d74bfcc58/PUBLICATIE_Jaarverslag_ENG_2025.pdf",
+      "note": "Ships from the pilot stations to the berth. At Zeebrugge, from the breakwater.",
+      "visibility": "public"
+    },
+    {
+      "metric": "ship_co2",
+      "label": "CO₂e from ships in the port area",
+      "group": "CO₂e from ships, per year",
+      "value": 1256022,
+      "status": "actual",
+      "unit": "tonnes CO₂e",
+      "node_id": "cap-energy-transition",
+      "as_of": "2024-12-31",
+      "source": "https://media.portofantwerpbruges.com/asset/5c347795-a2e2-454d-9ef9-415d74bfcc58/PUBLICATIE_Jaarverslag_ENG_2025.pdf",
+      "note": "Ships from the pilot stations to the berth. At Zeebrugge, from the breakwater.",
+      "visibility": "public"
+    },
+    {
+      "metric": "ship_co2",
+      "label": "CO₂e from ships in the port area",
+      "group": "CO₂e from ships, per year",
+      "value": 1223416,
+      "status": "actual",
+      "unit": "tonnes CO₂e",
+      "node_id": "cap-energy-transition",
+      "as_of": "2025-12-31",
+      "source": "https://media.portofantwerpbruges.com/asset/5c347795-a2e2-454d-9ef9-415d74bfcc58/PUBLICATIE_Jaarverslag_ENG_2025.pdf",
+      "note": "Ships from the pilot stations to the berth. At Zeebrugge, from the breakwater.",
+      "visibility": "public"
+    },
+    {
+      "metric": "ship_co2_forecast_2030",
+      "label": "Forecast for 2030: CO₂e from ships, against 2019",
+      "value": -6.49,
+      "status": "actual",
+      "unit": "% from 2019",
+      "node_id": "cap-energy-transition",
+      "as_of": "2030-12-31",
+      "source": "https://media.portofantwerpbruges.com/asset/5c347795-a2e2-454d-9ef9-415d74bfcc58/PUBLICATIE_Jaarverslag_ENG_2025.pdf",
+      "note": "The report says this is a forecast and not a target.",
       "visibility": "public"
     }
   ],
@@ -4355,7 +4460,7 @@
       "added_at": "2026-12-26"
     }
   ],
-  "built_at": "2026-12-31T09:53:35.810Z",
+  "built_at": "2027-01-01T14:00:22.789Z",
   "implications": [
     {
       "id": "imp-01-dock-vetting",
@@ -4840,7 +4945,7 @@
   "audit": [],
   "gaps": {
     "org_id": "org:belgium-antwerp-bruges",
-    "checked_at": "2026-12-31T09:53:35.744Z",
+    "checked_at": "2027-01-01T14:00:22.731Z",
     "gaps": [
       {
         "kind": "stale_high_relevance_tech",
@@ -4961,6 +5066,12 @@
         "severity": "medium",
         "entity_id": "ship_calls",
         "message": "Measure 'Sea-going ships (Eurostat)' (ship_calls) is stale (> 14 days since 2025-12-31)."
+      },
+      {
+        "kind": "stale_measure",
+        "severity": "medium",
+        "entity_id": "ship_co2",
+        "message": "Measure 'CO₂e from ships in the port area' (ship_co2) is stale (> 14 days since 2025-12-31)."
       }
     ]
   },
@@ -5199,33 +5310,13 @@
       ],
       "history": [
         {
-          "level": 1,
-          "reached_on": "1977-03",
-          "event": "Cesare Marchetti proposed a fossil-fuel cycle in which CO2 is collected at conversion points and disposed of by injection into sinking deep-ocean currents.",
-          "confidence": "medium",
-          "source": {
-            "url": "https://weathermodificationhistory.com/1977-cesare-marchetti-coins-term-geoengineering/index.html",
-            "title": "1977: Cesare Marchetti coins term geoengineering"
-          }
-        },
-        {
-          "level": 2,
-          "reached_on": "1980-05",
-          "event": "Albanese and Steinberg at Brookhaven published a design study for capturing CO2 from fossil power plant stacks with seawater or monoethanolamine and injecting it into the deep ocean.",
-          "confidence": "high",
-          "source": {
-            "url": "https://www.osti.gov/biblio/5384102",
-            "title": "Environmental control technology for atmospheric carbon dioxide. Final report"
-          }
-        },
-        {
           "level": 3,
-          "reached_on": "1986-10",
-          "event": "Battelle Columbus ran Argonne-designed combustor tests of pulverized coal burning in CO2/O2 mixtures, the oxy-fuel route to CO2 capture, and Argonne compared its model with the data.",
+          "reached_on": "1972",
+          "event": "The Terrell gas processing plant in Texas, along with several other plants, began supplying captured CO2 through a long-distance pipeline to an oilfield.",
           "confidence": "medium",
           "source": {
-            "url": "https://www.osti.gov/biblio/7054706-modeling-study-pulverized-coal-combustion-co-sub-sub-atmospheres",
-            "title": "A modeling study of pulverized coal combustion in CO2/O2 atmospheres"
+            "url": "https://www.c2es.org/content/carbon-capture/",
+            "title": "Carbon Capture"
           }
         },
         {
@@ -5488,225 +5579,68 @@
         }
       ]
     },
-    "tech:green-ammonia-production-067bec56-ef90-479b-a2f9-00cd2ac4e771": {
-      "level": 7,
-      "explainer": "green-ammonia-production",
+    "tech:digital-freight-marketplaces-and-dynamic-pricing-6c4c9df4-21c8-4cfb-abe8-765c99360023": {
+      "level": 9,
+      "explainer": "digital-freight-marketplaces-and-dynamic-pricing",
       "explainer_text": {
-        "headline": "Green ammonia takes its hydrogen from water split by renewable power, not from natural gas.",
-        "caption": "The result is lower-carbon ammonia that can store renewable energy and carry it in international trade."
+        "headline": "An algorithm matches shippers with carriers and prices each load as the market moves.",
+        "caption": "Shippers get instant quotes, and smart contracts automate booking, payment and documents."
       },
       "description": [
-        "A prototype works in real conditions.",
-        "No record yet: Adoption, Fiction.",
-        "An electrolyzer uses renewable power to split water and release hydrogen. A separate unit extracts nitrogen from air. The Haber-Bosch process then combines the two gases into ammonia in a synthesis loop, which can be designed to adjust as the power supply varies.",
-        "The product can serve as fertilizer feedstock, ship fuel or a way to store and ship renewable energy, with much lower carbon emissions than the usual route. Ammonia is toxic, so storing, moving and burning it requires strict safety handling."
+        "It is fully proven.",
+        "No record yet: Cost, Barriers, Adoption, Fiction, Dependencies.",
+        "A freight marketplace pools the loads that shippers post with the capacity that carriers offer. Its algorithm pairs them by route, timing and cargo details, and quotes a rate that follows supply and demand. Smart contracts, which are programs that carry out agreed terms, then automate booking, payment and documents.",
+        "The job is to find capacity and show prices quickly, without a traditional broker arranging each shipment. Smaller carriers can reach more customers this way and spend less effort on paperwork."
       ],
       "history": [
         {
           "level": 1,
-          "reached_on": "1807",
-          "event": "Humphry Davy electrolysed water in air and detected small amounts of ammonia, the first observation of ammonia forming from water-derived hydrogen and nitrogen.",
+          "reached_on": "1986",
+          "event": "Malone, Yates and Benjamin (MIT) described the principle that information technology enables electronic markets that connect buyers and sellers, and predicted a shift toward coordination by markets.",
           "confidence": "low",
           "source": {
-            "url": "https://edu.rsc.org/feature/who-really-discovered-the-haber-process/2020277.article",
-            "title": "Who really discovered the Haber process?"
-          }
-        },
-        {
-          "level": 3,
-          "reached_on": "1918",
-          "event": "Giacomo Fauser began ammonia synthesis experiments in the family workshop in Novara, with a reactor made from a 320 mm howitzer barrel and work on their own water-electrolysis cell for hydrogen.",
-          "confidence": "medium",
-          "source": {
-            "url": "https://www.treccani.it/enciclopedia/giacomo-fauser_(Dizionario-Biografico)/",
-            "title": "FAUSER, Giacomo - Dizionario Biografico degli Italiani"
-          }
-        },
-        {
-          "level": 6,
-          "reached_on": "1921",
-          "event": "Fauser's synthetic ammonia pilot plant was running in Novara by early 1921. Its success led Montecatini to found the Società elettrochimica novarese with Fauser on 31 May 1921.",
-          "confidence": "medium",
-          "source": {
-            "url": "https://www.treccani.it/enciclopedia/giacomo-fauser_(Dizionario-Biografico)/",
-            "title": "FAUSER, Giacomo - Dizionario Biografico degli Italiani"
-          }
-        },
-        {
-          "level": 7,
-          "reached_on": "2022-04-07",
-          "event": "Merano, Italy: Fauser-Montecatini plant on hydropower electrolytic hydrogen at about 108 t NH3/day, the world's largest renewable ammonia plant of its time; Casale process licensed worldwide from 1921.",
-          "confidence": "low",
-          "source": {
-            "url": "https://www.mdpi.com/1577874",
-            "title": "MDPI review on renewable ammonia history"
-          }
-        }
-      ]
-    },
-    "tech:information-operations-cognitive-security-platforms-bad67245-7652-41ff-89f3-0e055845f193": {
-      "level": 5,
-      "explainer": "information-operations-cognitive-security-platforms",
-      "explainer_text": {
-        "headline": "Posts that push one narrative in step across channels give a coordinated campaign away.",
-        "caption": "Defense and government teams can detect an influence operation early, before its narrative becomes entrenched, and plan counter-messaging."
-      },
-      "description": [
-        "It works in realistic test conditions.",
-        "Too early: Cost, Rules.",
-        "No record yet: Adoption, Fiction, Dependencies.",
-        "The software collects posts and articles from social networks, messaging apps, news outlets and forums. Network analysis finds accounts that post in step, and language processing traces how a narrative spreads. Machine learning models flag activity that looks inauthentic, which separates orchestrated campaigns from ordinary public discussion.",
-        "Defense and government teams use these tools to spot an influence operation before its narrative takes hold, then plan counter-messaging. One approach, called prebunking, shows people a weakened form of a manipulation technique in advance so that they recognize it later."
-      ],
-      "history": [
-        {
-          "level": 1,
-          "reached_on": "2010-04-26",
-          "event": "At WebSci 2010 (Raleigh), Wellesley researchers Metaxas and Mustafaraj report the first documented Twitter-bomb: a small set of new accounts sent coordinated reply-tweets in the Coakley-Brown Senate race, and they identify account creation and tweet bursts as a signature of the campaign.",
-          "confidence": "medium",
-          "source": {
-            "url": "https://www.slideshare.net/slideshow/web-science2010-slides/15802663",
-            "title": "Web Science 2010 slides"
+            "url": "https://aisel.aisnet.org/icis1986/32",
+            "title": "Electronic Markets and Electronic Hierarchies: Effects of Information Technology on Market Structure and Corporate Strategies"
           }
         },
         {
           "level": 2,
-          "reached_on": "2010-09-28",
-          "event": "Indiana University announces the Truthy site, which is designed to detect astroturf, smear tactics and Twitter-bombs before the 2010 midterms. The design combines keyword mining, diffusion-network analysis and crowdsourced labels. The release reports no results.",
-          "confidence": "low",
-          "source": {
-            "url": "https://www.sciencedaily.com/releases/2010/09/100928122612.htm",
-            "title": "'Truthy' web site to search, identify smear tactics, Twitter-bombs through election runup"
-          }
-        },
-        {
-          "level": 3,
-          "reached_on": "2010-11-16",
-          "event": "Indiana University researchers post the Truthy framework and web service, which uses diffusion-network features and supervised learning to flag suspicious political memes on Twitter, with preliminary results.",
+          "reached_on": "1998-07-14",
+          "event": "IBM filed a patent for an electronic exchange where carriers post asks (capacity, minimum price) and shippers post bids (load, price), and a clearinghouse matches them by double auction.",
           "confidence": "medium",
           "source": {
-            "url": "https://arxiv.org/abs/1011.3768",
-            "title": "Detecting and Tracking Political Abuse in Social Media"
-          }
-        },
-        {
-          "level": 4,
-          "reached_on": "2011-03-28",
-          "event": "Indiana University demonstrates the integrated Truthy web service at WWW 2011 (Hyderabad). It joins meme mining, visualization, classification and modelling of Twitter streams to detect political astroturf and smear campaigns.",
-          "confidence": "medium",
-          "source": {
-            "url": "https://www.sciweavers.org/node/322024",
-            "title": "Truthy: mapping the spread of astroturf in microblog streams"
-          }
-        },
-        {
-          "level": 5,
-          "reached_on": "2017",
-          "event": "MIT Lincoln Laboratory runs its Reconnaissance of Influence Operations (RIO) prototype on real-time Twitter data in the 30 days before the 2017 French presidential election. It found disinformation accounts with 96 percent precision.",
-          "confidence": "high",
-          "source": {
-            "url": "https://news.mit.edu/2021/artificial-intelligence-system-could-help-counter-spread-disinformation-0527",
-            "title": "Artificial intelligence system could help counter the spread of disinformation"
-          }
-        }
-      ]
-    },
-    "tech:onboard-carbon-capture-for-ships-7d38a6bd-68f9-5eb5-8463-9a63c92d4eaa": {
-      "level": 8,
-      "description": [
-        "It works in real use.",
-        "No record yet: Cost, Rules, Barriers, Adoption, Fiction, Dependencies.",
-        "A capture plant treats the exhaust before it reaches the air. One design washes the gas with an amine solvent that binds carbon dioxide. Heating the solvent releases the gas, which is liquefied and held in tanks. Another route uses calcium-based sorbents and keeps the carbon as a solid.",
-        "The equipment lets ships that still burn fossil fuel send less carbon dioxide into the air. Its limit is that capture takes energy, so the vessel burns more fuel, and the captured carbon needs a port that can receive it."
-      ]
-    },
-    "tech:closed-loop-water-recycling-systems-98efcbf1-dc4e-411f-8795-b75dd7f937e6": {
-      "level": 7,
-      "explainer": "closed-loop-water-recycling-systems",
-      "explainer_text": {
-        "headline": "Membranes clean used process water so it goes back to work, again and again.",
-        "caption": "Ultrafiltration and reverse osmosis help these circuits recover over 90% of process water, which cuts the need for fresh intake."
-      },
-      "description": [
-        "A prototype works in real conditions.",
-        "No record yet: Cost, Barriers, Adoption, Dependencies.",
-        "A closed-loop circuit collects used process water from a mine or industrial plant. Thickening settles out solids, then ultrafiltration, reverse osmosis and ion exchange remove finer particles and dissolved substances. Sensors track acidity, dissolved solids and chemicals, so treatment adjusts automatically before the water goes back to work.",
-        "Mines and heavy industry use these circuits to depend less on rivers or municipal supply, especially in dry areas. Reusing water, instead of discharging it after one pass, also lowers the risk tied to discharge permits."
-      ],
-      "history": [
-        {
-          "level": 7,
-          "reached_on": "2004",
-          "event": "eMalahleni pilot plant (4.5 m3/h, UF plus RO with precipitation) treated mine water at operating South African coal mines.",
-          "confidence": "low",
-          "source": {
-            "url": "https://mineclosure.gtk.fi/emalahleni-water-treatment-plant/",
-            "title": "eMalahleni water treatment plant"
-          }
-        }
-      ]
-    },
-    "tech:ammonia-cracking-to-hydrogen-95b9125c-5476-530d-b212-3f7aa13118fd": {
-      "level": 7,
-      "description": [
-        "A prototype works in real conditions.",
-        "No record yet: Cost, Rules, Adoption, Fiction, Dependencies.",
-        "An ammonia cracker passes the gas over a catalyst, usually based on nickel or ruthenium, inside externally heated reactors. At about 500 to 700 °C the molecules break apart into hydrogen and nitrogen. The gas mixture can then be purified to recover the hydrogen.",
-        "Ammonia is easier to ship and store than hydrogen gas, so cracking lets distant users receive hydrogen in this form. The built-in limit is heat: splitting ammonia absorbs energy, which comes from burning ammonia, cracked gas or another fuel."
-      ]
-    },
-    "tech:logistics-control-tower-platforms-5a0df4b0-2e6f-4d1f-a5b0-5c3037af1b2d": {
-      "level": 7,
-      "explainer": "logistics-control-tower-platforms",
-      "explainer_text": {
-        "headline": "A control tower merges siloed logistics data and flags potential disruptions before teams have to react.",
-        "caption": "Teams can focus on the critical exceptions, which speeds up resolution and reduces costly delays."
-      },
-      "description": [
-        "A prototype works in real conditions.",
-        "No record yet: Barriers, Adoption, Fiction, Dependencies.",
-        "A control tower collects data from transport, warehouse and business software, and from sensors on the goods and vehicles. It combines these feeds into one picture across carriers and modes of transport. Using past data and outside factors, it predicts arrival times and marks shipments that are likely to be disrupted.",
-        "Logistics teams use the flags to act on exceptions before a delay spreads, for example by rerouting a shipment or moving inventory. This replaces checking separate systems one by one and reacting after something has gone wrong."
-      ],
-      "history": [
-        {
-          "level": 2,
-          "reached_on": "1992-01",
-          "event": "The EU FRAME freight management project starts with a design for a central store of vehicle, cargo and route data, linked to vehicle location, that raises an alarm when a vehicle departs from its predicted movement pattern.",
-          "confidence": "medium",
-          "source": {
-            "url": "https://cordis.europa.eu/project/id/V2034",
-            "title": "Freight Management in Europe (FRAME, V2034)"
-          }
-        },
-        {
-          "level": 4,
-          "reached_on": "1994",
-          "event": "The EU Combined Transport Communication Systems project reports a demonstration prototype with all basic functions, designed to give the location of transport units and signal irregularities in the transport chain.",
-          "confidence": "medium",
-          "source": {
-            "url": "https://cordis.europa.eu/project/id/V2003",
-            "title": "Combined Transport Communication Systems (V2003)"
-          }
-        },
-        {
-          "level": 5,
-          "reached_on": "2001",
-          "event": "The EU ParcelCall project tests its cross-carrier, real-time tracking and tracing system in a field trial. The system is designed to alert owners or operators to route deviations, delays and alarms.",
-          "confidence": "low",
-          "source": {
-            "url": "https://cordis.europa.eu/project/id/IST-1999-10700/results",
-            "title": "ParcelCall (IST-1999-10700), project results"
+            "url": "https://patents.google.com/patent/US6035289",
+            "title": "US6035289A - Method and apparatus for electronic trading of carrier cargo capacity"
           }
         },
         {
           "level": 7,
-          "reached_on": "2003",
-          "event": "Exel puts its Logistic Control Tower (LCT) into operation on the Parcelhouse/IBM Control Tower Solution. The LCT lets Exel manage multiple providers from one hub with real-time red-flagging of deviations. Implementation began in 2003, and Alfa Laval was the first Exel customer served by it.",
+          "reached_on": "2000-10",
+          "event": "FreightWise began a controlled launch of an internet truckload exchange: shippers bid on carrier-posted capacity, with online settlement and payment guarantee.",
           "confidence": "medium",
           "source": {
-            "url": "https://www.logisticsmanager.com/348-ground-control/",
-            "title": "Ground control"
+            "url": "https://www.truckinginfo.com/news/freightwise-exchange-debuts-on-web",
+            "title": "FreightWise exchange debuts on web"
+          }
+        },
+        {
+          "level": 8,
+          "reached_on": "2004-02",
+          "event": "uShip launched an online freight marketplace where shippers post loads, carriers place competing bids, and the deal and payment are completed online.",
+          "confidence": "medium",
+          "source": {
+            "url": "https://www.ttnews.com/articles/itech-striking-freight-deals-online",
+            "title": "iTECH: Striking Freight Deals Online"
+          }
+        },
+        {
+          "level": 9,
+          "reached_on": "2024-11",
+          "event": "Several suppliers offer automated matching, instant booking and automated tendering and acceptance (Uber Freight, C.H. Robinson, RXO, Parade, Flexport/Convoy, Transfix); Uber Freight reported about $1.27B freight gross bookings in Q4 2024.",
+          "confidence": "low",
+          "source": {
+            "url": "https://www.logisticsmgmt.com/article/2024_digital_freight_matching_roundtable_evolving_for_a_digitized_future/technology",
+            "title": "2024 Digital Freight Matching Roundtable: Evolving for a digitized future"
           }
         }
       ]
@@ -5809,343 +5743,260 @@
         }
       ]
     },
-    "tech:digital-freight-marketplaces-and-dynamic-pricing-6c4c9df4-21c8-4cfb-abe8-765c99360023": {
-      "level": 9,
-      "explainer": "digital-freight-marketplaces-and-dynamic-pricing",
+    "tech:information-operations-cognitive-security-platforms-bad67245-7652-41ff-89f3-0e055845f193": {
+      "level": 5,
+      "explainer": "information-operations-cognitive-security-platforms",
       "explainer_text": {
-        "headline": "An algorithm matches shippers with carriers and prices each load as the market moves.",
-        "caption": "Shippers get instant quotes, and smart contracts automate booking, payment and documents."
+        "headline": "Posts that push one narrative in step across channels give a coordinated campaign away.",
+        "caption": "Defense and government teams can detect an influence operation early, before its narrative becomes entrenched, and plan counter-messaging."
       },
       "description": [
-        "It is fully proven.",
-        "No record yet: Cost, Barriers, Adoption, Fiction, Dependencies.",
-        "A freight marketplace pools the loads that shippers post with the capacity that carriers offer. Its algorithm pairs them by route, timing and cargo details, and quotes a rate that follows supply and demand. Smart contracts, which are programs that carry out agreed terms, then automate booking, payment and documents.",
-        "The job is to find capacity and show prices quickly, without a traditional broker arranging each shipment. Smaller carriers can reach more customers this way and spend less effort on paperwork."
+        "It works in realistic test conditions.",
+        "Too early: Cost, Rules.",
+        "No record yet: Adoption, Fiction, Dependencies.",
+        "The software collects posts and articles from social networks, messaging apps, news outlets and forums. Network analysis finds accounts that post in step, and language processing traces how a narrative spreads. Machine learning models flag activity that looks inauthentic, which separates orchestrated campaigns from ordinary public discussion.",
+        "Defense and government teams use these tools to spot an influence operation before its narrative takes hold, then plan counter-messaging. One approach, called prebunking, shows people a weakened form of a manipulation technique in advance so that they recognize it later."
       ],
       "history": [
         {
           "level": 1,
-          "reached_on": "1986",
-          "event": "Malone, Yates and Benjamin (MIT) described the principle that information technology enables electronic markets that connect buyers and sellers, and predicted a shift toward coordination by markets.",
-          "confidence": "low",
+          "reached_on": "2010-04-26",
+          "event": "At WebSci 2010 (Raleigh), Wellesley researchers Metaxas and Mustafaraj report the first documented Twitter-bomb: a small set of new accounts sent coordinated reply-tweets in the Coakley-Brown Senate race, and they identify account creation and tweet bursts as a signature of the campaign.",
+          "confidence": "medium",
           "source": {
-            "url": "https://aisel.aisnet.org/icis1986/32",
-            "title": "Electronic Markets and Electronic Hierarchies: Effects of Information Technology on Market Structure and Corporate Strategies"
+            "url": "https://www.slideshare.net/slideshow/web-science2010-slides/15802663",
+            "title": "Web Science 2010 slides"
           }
         },
         {
           "level": 2,
-          "reached_on": "1998-07-14",
-          "event": "IBM filed a patent for an electronic exchange where carriers post asks (capacity, minimum price) and shippers post bids (load, price), and a clearinghouse matches them by double auction.",
-          "confidence": "medium",
-          "source": {
-            "url": "https://patents.google.com/patent/US6035289",
-            "title": "US6035289A - Method and apparatus for electronic trading of carrier cargo capacity"
-          }
-        },
-        {
-          "level": 7,
-          "reached_on": "2000-10",
-          "event": "FreightWise began a controlled launch of an internet truckload exchange: shippers bid on carrier-posted capacity, with online settlement and payment guarantee.",
-          "confidence": "medium",
-          "source": {
-            "url": "https://www.truckinginfo.com/news/freightwise-exchange-debuts-on-web",
-            "title": "FreightWise exchange debuts on web"
-          }
-        },
-        {
-          "level": 8,
-          "reached_on": "2004-02",
-          "event": "uShip launched an online freight marketplace where shippers post loads, carriers place competing bids, and the deal and payment are completed online.",
-          "confidence": "medium",
-          "source": {
-            "url": "https://www.ttnews.com/articles/itech-striking-freight-deals-online",
-            "title": "iTECH: Striking Freight Deals Online"
-          }
-        },
-        {
-          "level": 9,
-          "reached_on": "2024-11",
-          "event": "Several suppliers offer automated matching, instant booking and automated tendering and acceptance (Uber Freight, C.H. Robinson, RXO, Parade, Flexport/Convoy, Transfix); Uber Freight reported about $1.27B freight gross bookings in Q4 2024.",
+          "reached_on": "2010-09-28",
+          "event": "Indiana University announces the Truthy site, which is designed to detect astroturf, smear tactics and Twitter-bombs before the 2010 midterms. The design combines keyword mining, diffusion-network analysis and crowdsourced labels. The release reports no results.",
           "confidence": "low",
           "source": {
-            "url": "https://www.logisticsmgmt.com/article/2024_digital_freight_matching_roundtable_evolving_for_a_digitized_future/technology",
-            "title": "2024 Digital Freight Matching Roundtable: Evolving for a digitized future"
-          }
-        }
-      ]
-    },
-    "tech:green-hydrogen-production-51d9de49-6fd7-45a8-ade6-230f8277a5c1": {
-      "level": 7,
-      "explainer": "green-hydrogen-production",
-      "explainer_text": {
-        "headline": "Renewable electricity splits water into hydrogen and oxygen in an electrolyser.",
-        "caption": "The hydrogen carries no fossil carbon, and ports can ship it as liquid hydrogen or ammonia."
-      },
-      "description": [
-        "A prototype works in real conditions, and commercial use is at an early stage.",
-        "No record yet: Fiction.",
-        "An electrolyzer holds two electrodes, an anode and a cathode, separated by an electrolyte that carries charged particles between them. Electricity drives the reaction, so water comes apart into hydrogen and oxygen. The electrolyte can be an alkaline liquid, a solid plastic membrane or a ceramic that works at very high temperatures.",
-        "The process supplies hydrogen without using fossil fuels, and ports can ship it as liquid hydrogen or as ammonia. One limit comes from the power source: renewable electricity fluctuates, and ramping an electrolyzer up and down can degrade its materials."
-      ],
-      "history": [
-        {
-          "level": 1,
-          "reached_on": "1789",
-          "event": "Jan Rudolph Deiman and Adriaan Paets van Troostwijk split water with electricity from an electrostatic machine, discharged on gold electrodes.",
-          "confidence": "high",
-          "source": {
-            "url": "https://mappingignorance.org/?p=17629",
-            "title": null
-          }
-        },
-        {
-          "level": 2,
-          "reached_on": "1891",
-          "event": "Poul la Cour proposed storing wind power as hydrogen and oxygen made by electrolysis of water.",
-          "confidence": "low",
-          "source": {
-            "url": "https://en.wikipedia.org/wiki/Poul_la_Cour",
-            "title": "Poul la Cour"
+            "url": "https://www.sciencedaily.com/releases/2010/09/100928122612.htm",
+            "title": "'Truthy' web site to search, identify smear tactics, Twitter-bombs through election runup"
           }
         },
         {
           "level": 3,
-          "reached_on": "1895",
-          "event": "Poul la Cour showed at Askov that hydrogen made by electrolysis with wind power can serve as an energy carrier.",
-          "confidence": "low",
+          "reached_on": "2010-11-16",
+          "event": "Indiana University researchers post the Truthy framework and web service, which uses diffusion-network features and supervised learning to flag suspicious political memes on Twitter, with preliminary results.",
+          "confidence": "medium",
           "source": {
-            "url": "https://en.wikipedia.org/wiki/Poul_la_Cour",
-            "title": null
+            "url": "https://arxiv.org/abs/1011.3768",
+            "title": "Detecting and Tracking Political Abuse in Social Media"
           }
         },
         {
           "level": 4,
-          "reached_on": "1895",
-          "event": "Wind-turbine-driven electrolysis at Askov Folk High School produced hydrogen and oxygen stored in a gas tank and used to light the school, 1895 to 1902.",
+          "reached_on": "2011-03-28",
+          "event": "Indiana University demonstrates the integrated Truthy web service at WWW 2011 (Hyderabad). It joins meme mining, visualization, classification and modelling of Twitter streams to detect political astroturf and smear campaigns.",
           "confidence": "medium",
           "source": {
-            "url": "https://en.wikipedia.org/wiki/Poul_la_Cour",
-            "title": "Poul la Cour"
+            "url": "https://www.sciweavers.org/node/322024",
+            "title": "Truthy: mapping the spread of astroturf in microblog streams"
           }
         },
         {
           "level": 5,
-          "reached_on": "2004-07",
-          "event": "Utsira wind-hydrogen demonstration: two 600 kW wind turbines feeding a 48 kW electrolyser (10 Nm3/h) with hydrogen storage, inaugurated in summer 2004.",
-          "confidence": "medium",
+          "reached_on": "2017",
+          "event": "MIT Lincoln Laboratory runs its Reconnaissance of Influence Operations (RIO) prototype on real-time Twitter data in the 30 days before the 2017 French presidential election. It found disinformation accounts with 96 percent precision.",
+          "confidence": "high",
           "source": {
-            "url": "https://www.equinor.com/news/archive/2004/04/15/FACTS",
-            "title": "Key information on the Utsira project"
+            "url": "https://news.mit.edu/2021/artificial-intelligence-system-could-help-counter-spread-disinformation-0527",
+            "title": "Artificial intelligence system could help counter the spread of disinformation"
           }
-        },
-        {
-          "level": 6,
-          "reached_on": "2022-12-15",
-          "event": "EDP Brasil produced its first green hydrogen at its Pecém pilot plant, with a 3 MW solar plant feeding a 250 Nm3/h electrolyser.",
-          "confidence": "medium",
-          "source": {
-            "url": "https://edp.com/en/europe/portugal/media/news/edp-produces-first-green-hydrogen-molecule-brazil",
-            "title": "EDP produces first green hydrogen molecule in Brazil"
-          }
-        },
-        {
-          "level": 7,
-          "reached_on": "2026-04-15",
-          "event": "White Martins opened its 5 MW Jacareí green hydrogen plant (alkaline electrolyser, wind and solar power) and sells about 800 t/yr to industrial customers.",
-          "confidence": "medium",
-          "source": {
-            "url": "https://www.cnnbrasil.com.br/infra/white-martins-lanca-primeira-planta-de-hidrogenio-verde-do-sudeste/",
-            "title": "White Martins lança primeira planta de hidrogênio verde do Sudeste"
-          }
-        }
-      ],
-      "forecasts": [
-        {
-          "year": 2021,
-          "statement": "Hydrogen has always been an intriguing possible replacement for fossil fuels.",
-          "verdict": "miss",
-          "about": {
-            "title": "Green hydrogen",
-            "relation": "narrower"
-          },
-          "url": "https://www.envisioning.com/hindsight/claims/mit-tr-10-breakthrough-2021-006"
         }
       ]
     },
-    "tech:offshore-wind-energy-cc938eca-45e7-4e28-a3b9-637a45e75390": {
-      "level": 9,
-      "explainer": "offshore-wind-energy",
+    "tech:logistics-control-tower-platforms-5a0df4b0-2e6f-4d1f-a5b0-5c3037af1b2d": {
+      "level": 7,
+      "explainer": "logistics-control-tower-platforms",
       "explainer_text": {
-        "headline": "A floating base lets a wind turbine work in deeper water.",
-        "caption": "This opens deeper waters to offshore wind, though floating technology is still at an early stage."
+        "headline": "A control tower merges siloed logistics data and flags potential disruptions before teams have to react.",
+        "caption": "Teams can focus on the critical exceptions, which speeds up resolution and reduces costly delays."
       },
       "description": [
-        "It is fully proven, and early adopters use it: 7.1% of total global installed wind power capacity.",
-        "No record yet: Fiction.",
-        "In shallower water, offshore wind turbines stand on fixed foundations, most often a monopile, a single steel cylinder driven into the sea floor. Deeper sites use floating platforms held by chains and anchors. A spar floats on a long ballasted column, while a semisubmersible spreads its buoyancy sideways. Cables carry the power to land.",
-        "Offshore wind farms supply the onshore grid with power from large turbines placed at sea. Floating platforms open deeper water and can be assembled on shore and towed to the site. Fixed foundations are limited by water depth."
+        "A prototype works in real conditions.",
+        "No record yet: Barriers, Adoption, Fiction, Dependencies.",
+        "A control tower collects data from transport, warehouse and business software, and from sensors on the goods and vehicles. It combines these feeds into one picture across carriers and modes of transport. Using past data and outside factors, it predicts arrival times and marks shipments that are likely to be disrupted.",
+        "Logistics teams use the flags to act on exceptions before a delay spreads, for example by rerouting a shipment or moving inventory. This replaces checking separate systems one by one and reacting after something has gone wrong."
       ],
       "history": [
         {
           "level": 2,
-          "reached_on": "1972",
-          "event": "William E. Heronemus (UMass Amherst) proposed a large offshore wind power system of megawatt-scale turbines moored on the US Atlantic continental shelf.",
+          "reached_on": "1992-01",
+          "event": "The EU FRAME freight management project starts with a design for a central store of vehicle, cargo and route data, linked to vehicle location, that raises an alarm when a vehicle departs from its predicted movement pattern.",
           "confidence": "medium",
           "source": {
-            "url": "https://www.osti.gov/biblio/6046094",
-            "title": "Power from the ocean winds"
-          }
-        },
-        {
-          "level": 6,
-          "reached_on": "1990",
-          "event": "A single 220 kW Wind World W25 turbine (Svante 1) was installed in the sea at Nogersund, Sweden, the first offshore wind turbine, ahead of any offshore farm.",
-          "confidence": "medium",
-          "source": {
-            "url": "https://en.wikipedia.org/wiki/List_of_offshore_wind_farms_in_Sweden",
-            "title": "List of offshore wind farms in Sweden"
-          }
-        },
-        {
-          "level": 7,
-          "reached_on": "1991",
-          "event": "Elkraft/SEAS put Vindeby, 11 Bonus 450 kW turbines off Lolland, into grid operation as a test of offshore wind's viability; it ran 25 years.",
-          "confidence": "high",
-          "source": {
-            "url": "https://orsted.com/en/media/news/2017/03/the-worlds-first-offshore-wind-farm-is-retiring",
-            "title": "The world's first offshore wind farm is retiring"
-          }
-        },
-        {
-          "level": 8,
-          "reached_on": "2002-12-11",
-          "event": "Elsam completed Horns Rev 1, 80 Vestas V80 2 MW turbines (160 MW) in the North Sea, the world's first large-scale offshore wind farm.",
-          "confidence": "high",
-          "source": {
-            "url": "https://en.wikipedia.org/wiki/Horns_Rev_Offshore_Wind_Farm",
-            "title": "Horns Rev Offshore Wind Farm"
-          }
-        },
-        {
-          "level": 9,
-          "reached_on": "2010-12",
-          "event": "EWEA statistics show offshore wind in routine use in Europe at end of 2010: 1,136 grid-connected turbines, 2,946 MW in 45 wind farms in nine countries, with 883 MW added that year.",
-          "confidence": "high",
-          "source": {
-            "url": "https://maritime-executive.com/article/european-offshore-wind-power-market-increases-51",
-            "title": "European Offshore Wind Power Market Increases by 51%"
-          }
-        }
-      ],
-      "forecasts": [
-        {
-          "year": 2025,
-          "statement": "Offshore wind turbines generate electricity by harnessing wind energy over open water, where wind speeds are typically stronger and more consistent than on land.",
-          "verdict": null,
-          "about": {
-            "title": "Offshore Wind Turbines",
-            "relation": "narrower"
-          },
-          "url": "https://www.envisioning.com/hindsight/claims/ftsg-tech-trends-2025-305"
-        }
-      ]
-    },
-    "tech:cyber-physical-security-platform-50910500-d0b5-4fc4-b33f-38a82c8c9b70": {
-      "level": 9,
-      "explainer": "cyber-physical-security-platform",
-      "explainer_text": {
-        "headline": "One platform links events from IT networks and control systems to spot attacks that cross both.",
-        "caption": "It can then automate a response that takes the physical process into account, where a digital attack can cause physical harm."
-      },
-      "description": [
-        "It is fully proven, and early adopters use it: 13% of surveyed industrial organizations.",
-        "No record yet: Cost, Dependencies.",
-        "The platform watches IT networks and operational technology, the systems that control physical processes, such as industrial control equipment. Machine learning models look for anomalies and attack patterns, and link events on one side with events on the other. The platform then coordinates a response across both, which it can automate.",
-        "It catches attacks that pass from digital systems into machinery, and it weighs physical consequences that ordinary IT security does not. The built-in constraint is that a response acts on a running process, so the wrong action can itself compromise safety."
-      ],
-      "history": [
-        {
-          "level": 2,
-          "reached_on": "2002-10-21",
-          "event": "Rockwell Automation filed (priority date) a patent application on intrusion detection for industrial controller networks, including network-based detection with industrial protocol signatures. It reports no experiment.",
-          "confidence": "high",
-          "source": {
-            "url": "https://patents.google.com/patent/EP1414215A2/en",
-            "title": "System and methodology providing automation security protocols and intrusion detection in an industrial controller environment"
-          }
-        },
-        {
-          "level": 3,
-          "reached_on": "2006-11",
-          "event": "University of Tennessee researchers showed anomaly-based intrusion detection (AAKR with a sequential probability ratio test) detecting common attacks on a simulated SCADA system.",
-          "confidence": "medium",
-          "source": {
-            "url": "https://www.osti.gov/biblio/22030013-anomaly-based-intrusion-detection-scada-systems",
-            "title": "Anomaly-based intrusion detection for SCADA systems"
+            "url": "https://cordis.europa.eu/project/id/V2034",
+            "title": "Freight Management in Europe (FRAME, V2034)"
           }
         },
         {
           "level": 4,
-          "reached_on": "2010",
-          "event": "SRI International, with Sandia and ArcSight, built and tested the DATES intrusion detection and SIEM system for energy control systems on lab testbeds at SRI and Sandia (signature, model-based and flow anomaly detection, cross-site correlation).",
+          "reached_on": "1994",
+          "event": "The EU Combined Transport Communication Systems project reports a demonstration prototype with all basic functions, designed to give the location of transport units and signal irregularities in the transport chain.",
+          "confidence": "medium",
+          "source": {
+            "url": "https://cordis.europa.eu/project/id/V2003",
+            "title": "Combined Transport Communication Systems (V2003)"
+          }
+        },
+        {
+          "level": 5,
+          "reached_on": "2001",
+          "event": "The EU ParcelCall project tests its cross-carrier, real-time tracking and tracing system in a field trial. The system is designed to alert owners or operators to route deviations, delays and alarms.",
           "confidence": "low",
           "source": {
-            "url": "https://csl.sri.com/projects/dates/",
-            "title": "DATES: Detection and Analysis of Threats to the Energy Sector"
+            "url": "https://cordis.europa.eu/project/id/IST-1999-10700/results",
+            "title": "ParcelCall (IST-1999-10700), project results"
           }
         },
         {
           "level": 7,
-          "reached_on": "2015-04-28",
-          "event": "Darktrace announced that its Industrial Immune System for SCADA threat detection was already rolled out at the power generator Drax, extending monitoring from corporate IT into SCADA.",
-          "confidence": "high",
-          "source": {
-            "url": "https://darktrace.com/news/darktrace-launches-industrial-immune-system-for-critical-infrastructure",
-            "title": "Darktrace Launches Industrial Immune System for Critical Infrastructure"
-          }
-        },
-        {
-          "level": 8,
-          "reached_on": "2016-10-24",
-          "event": "Nozomi Networks released SCADAguardian, an OT network monitoring and anomaly-detection product, as available now, monitoring 50,000+ industrial devices at customer sites including Enel.",
-          "confidence": "low",
-          "source": {
-            "url": "https://www.nozominetworks.com/press-release/nozomi-networks-delivers-the-industrys-most-advanced-and-proven-cybersecurity-and-operational-visibility-for-industrial-networks",
-            "title": "Nozomi Networks Delivers the Industry's Most Advanced and Proven Cybersecurity and Operational Visibility for Industrial Networks"
-          }
-        },
-        {
-          "level": 9,
-          "reached_on": "2025-02-28",
-          "event": "Gartner published its first Magic Quadrant for cyber-physical systems protection platforms, ranking 17 named vendors (Claroty, Nozomi Networks, Armis, Dragos and Microsoft as Leaders), which shows a multi-supplier market.",
+          "reached_on": "2003",
+          "event": "Exel puts its Logistic Control Tower (LCT) into operation on the Parcelhouse/IBM Control Tower Solution. The LCT lets Exel manage multiple providers from one hub with real-time red-flagging of deviations. Implementation began in 2003, and Alfa Laval was the first Exel customer served by it.",
           "confidence": "medium",
           "source": {
-            "url": "https://www.bankinfosecurity.com/claroty-nozomi-armis-top-cyber-physical-security-rankings-a-27632",
-            "title": "Claroty, Nozomi, Armis Top Cyber-Physical Security Rankings"
+            "url": "https://www.logisticsmanager.com/348-ground-control/",
+            "title": "Ground control"
+          }
+        }
+      ]
+    },
+    "tech:autonomous-sustainability-monitoring-ab384aa9-f2d7-42e8-8731-ddd7ab381786": {
+      "level": 6,
+      "explainer": "autonomous-sustainability-monitoring",
+      "explainer_text": {
+        "headline": "AI reads city sensor feeds in real time and turns unusual patterns into suggested actions.",
+        "caption": "Officials can act early on problems such as water leaks, which manual monitoring can miss."
+      },
+      "description": [
+        "A full prototype has been shown to work.",
+        "No record yet: Cost, Barriers, Adoption, Fiction, Dependencies.",
+        "Sensors and smart meters feed readings on air, water, energy, waste and noise into a shared analysis system, which can add weather data and satellite imagery. AI models look for patterns and unusual values in these streams. They predict problems and recommend actions, such as a different route for waste collection.",
+        "City officials can use the results to find pollution hotspots or water leaks early, instead of relying on periodic manual checks that miss rapid changes. The readings are only as good as the sensors, which need regular calibration and maintenance."
+      ],
+      "history": [
+        {
+          "level": 2,
+          "reached_on": "2004",
+          "event": "Tsujita and co-authors propose a dynamic, self-calibrating gas sensor network on street vehicles and fixed points to monitor urban air pollution, supported by simulation only.",
+          "confidence": "medium",
+          "source": {
+            "url": "https://doi.org/10.1109/icsens.2004.1426098",
+            "title": "Dynamic gas sensor network for air pollution monitoring and its auto-calibration"
+          }
+        },
+        {
+          "level": 5,
+          "reached_on": "2008-07",
+          "event": "Intel's Common Sense toolkit (CO, NOx and ozone sensors plus GPS phones) ran on five San Francisco city street sweepers, with ten more planned. Data went to a server in Berkeley.",
+          "confidence": "low",
+          "source": {
+            "url": "https://www.networkworld.com/article/797382/data-center-intel-measures-air-quality-with-sweepers.html",
+            "title": "Data center: Intel measures air quality with sweepers"
+          }
+        },
+        {
+          "level": 6,
+          "reached_on": "2016-08",
+          "event": "Argonne, University of Chicago and the City of Chicago install the first two Array of Things pilot nodes. The nodes measure air quality, weather and traffic. 500 nodes are planned.",
+          "confidence": "medium",
+          "source": {
+            "url": "https://news.uchicago.edu/story/chicago-becomes-first-city-launch-array-things",
+            "title": "Chicago becomes first city to launch Array of Things"
+          }
+        }
+      ]
+    },
+    "tech:hyperautomated-warehousing-753e6b58-1079-4e56-aec6-42deec241ac2": {
+      "level": 7,
+      "explainer": "hyperautomated-warehousing",
+      "explainer_text": {
+        "headline": "In a dark warehouse, stored goods travel to a robot arm, so no one has to walk the aisles.",
+        "caption": "Software coordinates storage, transport and picking around the clock, though current sites often keep a small crew for exceptions and maintenance."
+      },
+      "description": [
+        "A prototype works in real conditions.",
+        "No record yet: Cost, Barriers, Adoption, Fiction, Dependencies.",
+        "Automated storage and retrieval systems hold goods in dense racks and fetch them on request. Autonomous mobile robots carry the goods between stations, using sensors and maps of the building to navigate, and robotic arms pick individual items. AI software coordinates these machines and adjusts their tasks as live data about orders and inventory arrives.",
+        "Such a site, often called a dark warehouse, is meant to fill orders around the clock and fit more stock into less floor space. Goods travel to the picking point, so nobody has to walk the aisles to collect them."
+      ],
+      "history": [
+        {
+          "level": 1,
+          "reached_on": "1956-11",
+          "event": "A New Departure ad in Scientific American described a 'magic warehouse' in which electronic control received, checked, assembled, packed and shipped orders untouched by human hands. This is an early statement of the fully automated warehouse idea, with no application worked out.",
+          "confidence": "low",
+          "source": {
+            "url": "https://gizmodo.com/the-futuristic-automated-warehouse-of-1956-was-all-smil-1070624879",
+            "title": "The Futuristic Automated Warehouse of 1956 Was All Smiles"
+          }
+        },
+        {
+          "level": 2,
+          "reached_on": "2002",
+          "event": "Kiva's robotic warehouse technology began as diagrams and queuing-theory equations, with no physical test yet.",
+          "confidence": "medium",
+          "source": {
+            "url": "https://spectrum.ieee.org/amp/three-engineers-hundreds-of-robots-one-warehouse-2650250959",
+            "title": "Three Engineers, Hundreds of Robots, One Warehouse"
+          }
+        },
+        {
+          "level": 4,
+          "reached_on": "2008-07",
+          "event": "Kiva (then Distrobot) built its first robot models, metal boxes on wheels that moved between points, before navigation and collision detection existed.",
+          "confidence": "low",
+          "source": {
+            "url": "https://spectrum.ieee.org/amp/three-engineers-hundreds-of-robots-one-warehouse-2650250959",
+            "title": "Three Engineers, Hundreds of Robots, One Warehouse"
+          }
+        },
+        {
+          "level": 6,
+          "reached_on": "2012-12",
+          "event": "Symbotic (formerly CasePick Systems) autonomous rovers converted C&S Wholesale Grocers' Newburgh, N.Y. warehouse to full automation of case storage and retrieval, with no human touch after receiving. This was the first full system working in a real warehouse.",
+          "confidence": "medium",
+          "source": {
+            "url": "https://www.mmh.com/article/automated_warehouse_requires_no_human_touch_after_receiving",
+            "title": "Automated warehouse requires no human touch after receiving"
+          }
+        },
+        {
+          "level": 7,
+          "reached_on": "2017-10-09",
+          "event": "JD.com announces completion of its Shanghai 'Asia No 1' warehouse with receiving, storage, packaging and sorting fully automatic, using about 1,000 robots.",
+          "confidence": "medium",
+          "source": {
+            "url": "https://subsites.chinadaily.com.cn/jiading/2017-10/16/c_709096.htm",
+            "title": "JD.com completes first unmanned warehouse in Shanghai"
           }
         }
       ],
       "forecasts": [
         {
-          "year": 2014,
-          "statement": "Many of these exponentials will likely create industry disruption in 24 months or more, but there can be competitive opportunities for early adoption.",
-          "verdict": "persisted",
+          "year": 2024,
+          "statement": "Smart warehouses are technologically advanced facilities that leverage automation, AI, and real-time data analytics to optimize inventory management and streamline the entire supply chain process.",
+          "verdict": null,
           "about": {
-            "title": "Cybersecurity",
+            "title": "Smart Warehouses",
             "relation": "narrower"
           },
-          "url": "https://www.envisioning.com/hindsight/claims/deloitte-tech-trends-2014-013"
+          "url": "https://www.envisioning.com/hindsight/claims/ftsg-tech-trends-2024-674"
         },
         {
-          "year": 2015,
-          "statement": "Cybercrime has traditionally been a two-dimensional problem: individuals hiding behind computer screens and hacking into the world’s information systems. That’s about to change as cybercrime goes 3D.",
-          "verdict": "faded",
+          "year": 2025,
+          "statement": "Smart warehouses are optimizing efficiency in supply chains, reducing human intervention, and introducing innovations like quantum computing and gesture-based control.",
+          "verdict": null,
           "about": {
-            "title": "Cybersecurity",
+            "title": "Smart Warehouses",
             "relation": "narrower"
           },
-          "url": "https://www.envisioning.com/hindsight/claims/deloitte-tech-trends-2015-014"
+          "url": "https://www.envisioning.com/hindsight/claims/ftsg-tech-trends-2025-655"
         }
       ]
     },
@@ -6237,48 +6088,157 @@
         }
       ]
     },
-    "tech:autonomous-sustainability-monitoring-ab384aa9-f2d7-42e8-8731-ddd7ab381786": {
-      "level": 6,
-      "explainer": "autonomous-sustainability-monitoring",
-      "explainer_text": {
-        "headline": "AI reads city sensor feeds in real time and turns unusual patterns into suggested actions.",
-        "caption": "Officials can act early on problems such as water leaks, which manual monitoring can miss."
-      },
+    "tech:ammonia-cracking-to-hydrogen-95b9125c-5476-530d-b212-3f7aa13118fd": {
+      "level": 7,
       "description": [
-        "A full prototype has been shown to work.",
-        "No record yet: Cost, Barriers, Adoption, Fiction, Dependencies.",
-        "Sensors and smart meters feed readings on air, water, energy, waste and noise into a shared analysis system, which can add weather data and satellite imagery. AI models look for patterns and unusual values in these streams. They predict problems and recommend actions, such as a different route for waste collection.",
-        "City officials can use the results to find pollution hotspots or water leaks early, instead of relying on periodic manual checks that miss rapid changes. The readings are only as good as the sensors, which need regular calibration and maintenance."
+        "A prototype works in real conditions.",
+        "No record yet: Cost, Rules, Adoption, Fiction, Dependencies.",
+        "An ammonia cracker passes the gas over a catalyst, usually based on nickel or ruthenium, inside externally heated reactors. At about 500 to 700 °C the molecules break apart into hydrogen and nitrogen. The gas mixture can then be purified to recover the hydrogen.",
+        "Ammonia is easier to ship and store than hydrogen gas, so cracking lets distant users receive hydrogen in this form. The built-in limit is heat: splitting ammonia absorbs energy, which comes from burning ammonia, cracked gas or another fuel."
       ],
       "history": [
         {
-          "level": 2,
-          "reached_on": "2004",
-          "event": "Tsujita and co-authors propose a dynamic, self-calibrating gas sensor network on street vehicles and fixed points to monitor urban air pollution, supported by simulation only.",
+          "level": 3,
+          "reached_on": "1930-08-01",
+          "event": "George Burke of DuPont filed a compact catalytic ammonia cracker for uses such as welding, and reported a test run producing hydrogen-nitrogen gas from liquid ammonia.",
           "confidence": "medium",
           "source": {
-            "url": "https://doi.org/10.1109/icsens.2004.1426098",
-            "title": "Dynamic gas sensor network for air pollution monitoring and its auto-calibration"
+            "url": "https://patents.google.com/patent/US1915120A/en",
+            "title": "US1915120A - Apparatus for decomposing ammonia"
+          }
+        },
+        {
+          "level": 4,
+          "reached_on": "2005-05",
+          "event": "Apollo Energy Systems demonstrated its ammonia cracker, meant to supply hydrogen to fuel cell vehicles, at its facilities in Pompano Beach, Florida.",
+          "confidence": "medium",
+          "source": {
+            "url": "https://www.theautochannel.com/news/2005/05/23/103241.html",
+            "title": "ZAP and Apollo announce successful demonstration of Ammonia Cracker technology"
           }
         },
         {
           "level": 5,
-          "reached_on": "2008-07",
-          "event": "Intel's Common Sense toolkit (CO, NOx and ozone sensors plus GPS phones) ran on five San Francisco city street sweepers, with ten more planned. Data went to a server in Berkeley.",
-          "confidence": "low",
+          "reached_on": "2018-08-08",
+          "event": "CSIRO refuelled two fuel cell cars in Brisbane with hydrogen made from ammonia using its cracking and membrane separation technology.",
+          "confidence": "medium",
           "source": {
-            "url": "https://www.networkworld.com/article/797382/data-center-intel-measures-air-quality-with-sweepers.html",
-            "title": "Data center: Intel measures air quality with sweepers"
+            "url": "https://www.goauto.com.au/news/general-news/csiro-makes-hydrogen-breakthrough/2018-08-08/74698.html",
+            "title": null
+          }
+        },
+        {
+          "level": 7,
+          "reached_on": "2023-11",
+          "event": "H2SITE ran its membrane ammonia cracker with a fuel cell aboard the operating offshore vessel Bertha B, powering the ship's auxiliary services.",
+          "confidence": "high",
+          "source": {
+            "url": "https://maritime-executive.com/article/project-demonstrates-ammonia-cracking-at-sea-to-power-hydrogen-fuel-cell",
+            "title": "Project demonstrates ammonia cracking at sea to power hydrogen fuel cell"
+          }
+        }
+      ]
+    },
+    "tech:active-monitoring-drone-be61cb89-d920-4799-9ebd-f0ce927d0a03": {
+      "level": 8,
+      "explainer": "active-monitoring-drone",
+      "explainer_text": {
+        "headline": "One drone reads imagery, heat and air, then sends the data to the city in real time.",
+        "caption": "City teams can analyse the readings right away and detect problems early."
+      },
+      "description": [
+        "It works in real use.",
+        "No record yet: Cost, Barriers, Adoption, Dependencies.",
+        "The drone flies over streets and structures with cameras, thermal sensors and air quality instruments. Its communication system sends the images and readings to urban management systems. City teams or software analyze them to spot problems such as traffic disruption or structural damage.",
+        "Cities use it to inspect bridges and other structures, follow traffic flow and see what is happening during emergencies. Unlike fixed sensors, the drone can be redeployed to wherever a closer look is needed."
+      ],
+      "history": [
+        {
+          "level": 2,
+          "reached_on": "1974-09",
+          "event": "A paper on civilian applications of remotely piloted vehicles lists possible missions, including in urban settings, and examines the obstacles to civilian use.",
+          "confidence": "medium",
+          "source": {
+            "url": "https://ntrs.nasa.gov/citations/19740057736",
+            "title": "RPVs - Exploring civilian applications"
+          }
+        },
+        {
+          "level": 4,
+          "reached_on": "1993",
+          "event": "Savannah River Site and partners reported a miniature helicopter platform with physical and chemical sensors whose output was integrated with flight control for real-time data acquisition.",
+          "confidence": "medium",
+          "source": {
+            "url": "https://www.osti.gov/biblio/10136703",
+            "title": "Aerial robotic data acquisition system"
           }
         },
         {
           "level": 6,
-          "reached_on": "2016-08",
-          "event": "Argonne, University of Chicago and the City of Chicago install the first two Array of Things pilot nodes. The nodes measure air quality, weather and traffic. 500 nodes are planned.",
+          "reached_on": "1996",
+          "event": "A sensor-carrying miniature helicopter flew over two previously characterised contaminated sites at the Savannah River Site, including uranium-contaminated Steed Pond.",
+          "confidence": "high",
+          "source": {
+            "url": "https://www.osti.gov/biblio/268933",
+            "title": "Application of UAVs at the Savannah River Site"
+          }
+        },
+        {
+          "level": 7,
+          "reached_on": "2005-09",
+          "event": "CRASAR (University of South Florida) flew a small UAV plane and mini helicopter for Florida responders after Hurricane Katrina in Pearlington, Mississippi. Video and thermal imagery showed no trapped survivors and no flood threat within two hours.",
           "confidence": "medium",
           "source": {
-            "url": "https://news.uchicago.edu/story/chicago-becomes-first-city-launch-array-things",
-            "title": "Chicago becomes first city to launch Array of Things"
+            "url": "https://phys.org/news/2005-09-usf-deploys-mini-unmanned-aircraft.html",
+            "title": "USF Deploys Mini Unmanned Search Aircraft After Katrina"
+          }
+        },
+        {
+          "level": 8,
+          "reached_on": "2009",
+          "event": "The Mesa County Sheriff's Office (Colorado) bought two drones: a $55,000 Falcon fixed-wing and an $18,000 Draganfly multicopter. Uses were search for missing persons and aerial photography of crime scenes and accident sites.",
+          "confidence": "medium",
+          "source": {
+            "url": "https://statetechmagazine.com/article/2014/04/drones-aid-search-and-rescue-operations",
+            "title": "Drones Aid Search and Rescue Operations"
+          }
+        }
+      ],
+      "forecasts": [
+        {
+          "year": 2024,
+          "statement": "New technologies such as edge drones, connected cameras, and novel communication systems are being used to enhance urban management processes.",
+          "verdict": null,
+          "about": {
+            "title": "Enabled Devices for Urban Management",
+            "relation": "narrower"
+          },
+          "url": "https://www.envisioning.com/hindsight/claims/ftsg-tech-trends-2024-513"
+        }
+      ]
+    },
+    "tech:closed-loop-water-recycling-systems-98efcbf1-dc4e-411f-8795-b75dd7f937e6": {
+      "level": 7,
+      "explainer": "closed-loop-water-recycling-systems",
+      "explainer_text": {
+        "headline": "Membranes clean used process water so it goes back to work, again and again.",
+        "caption": "Ultrafiltration and reverse osmosis help these circuits recover over 90% of process water, which cuts the need for fresh intake."
+      },
+      "description": [
+        "A prototype works in real conditions.",
+        "No record yet: Cost, Barriers, Adoption, Dependencies.",
+        "A closed-loop circuit collects used process water from a mine or industrial plant. Thickening settles out solids, then ultrafiltration, reverse osmosis and ion exchange remove finer particles and dissolved substances. Sensors track acidity, dissolved solids and chemicals, so treatment adjusts automatically before the water goes back to work.",
+        "Mines and heavy industry use these circuits to depend less on rivers or municipal supply, especially in dry areas. Reusing water, instead of discharging it after one pass, also lowers the risk tied to discharge permits."
+      ],
+      "history": [
+        {
+          "level": 7,
+          "reached_on": "2004",
+          "event": "eMalahleni pilot plant (4.5 m3/h, UF plus RO with precipitation) treated mine water at operating South African coal mines.",
+          "confidence": "low",
+          "source": {
+            "url": "https://mineclosure.gtk.fi/emalahleni-water-treatment-plant/",
+            "title": "eMalahleni water treatment plant"
           }
         }
       ]
@@ -6419,126 +6379,58 @@
         }
       ]
     },
-    "tech:hyperautomated-warehousing-753e6b58-1079-4e56-aec6-42deec241ac2": {
+    "tech:green-ammonia-production-067bec56-ef90-479b-a2f9-00cd2ac4e771": {
       "level": 7,
-      "explainer": "hyperautomated-warehousing",
+      "explainer": "green-ammonia-production",
       "explainer_text": {
-        "headline": "In a dark warehouse, stored goods travel to a robot arm, so no one has to walk the aisles.",
-        "caption": "Software coordinates storage, transport and picking around the clock, though current sites often keep a small crew for exceptions and maintenance."
+        "headline": "Green ammonia takes its hydrogen from water split by renewable power, not from natural gas.",
+        "caption": "The result is lower-carbon ammonia that can store renewable energy and carry it in international trade."
       },
       "description": [
         "A prototype works in real conditions.",
-        "No record yet: Cost, Barriers, Adoption, Fiction, Dependencies.",
-        "Automated storage and retrieval systems hold goods in dense racks and fetch them on request. Autonomous mobile robots carry the goods between stations, using sensors and maps of the building to navigate, and robotic arms pick individual items. AI software coordinates these machines and adjusts their tasks as live data about orders and inventory arrives.",
-        "Such a site, often called a dark warehouse, is meant to fill orders around the clock and fit more stock into less floor space. Goods travel to the picking point, so nobody has to walk the aisles to collect them."
+        "No record yet: Adoption, Fiction.",
+        "An electrolyzer uses renewable power to split water and release hydrogen. A separate unit extracts nitrogen from air. The Haber-Bosch process then combines the two gases into ammonia in a synthesis loop, which can be designed to adjust as the power supply varies.",
+        "The product can serve as fertilizer feedstock, ship fuel or a way to store and ship renewable energy, with much lower carbon emissions than the usual route. Ammonia is toxic, so storing, moving and burning it requires strict safety handling."
       ],
       "history": [
         {
           "level": 1,
-          "reached_on": "1956-11",
-          "event": "A New Departure ad in Scientific American described a 'magic warehouse' in which electronic control received, checked, assembled, packed and shipped orders untouched by human hands. This is an early statement of the fully automated warehouse idea, with no application worked out.",
+          "reached_on": "1807",
+          "event": "Humphry Davy electrolysed water in air and detected small amounts of ammonia, the first observation of ammonia forming from water-derived hydrogen and nitrogen.",
           "confidence": "low",
           "source": {
-            "url": "https://gizmodo.com/the-futuristic-automated-warehouse-of-1956-was-all-smil-1070624879",
-            "title": "The Futuristic Automated Warehouse of 1956 Was All Smiles"
+            "url": "https://edu.rsc.org/feature/who-really-discovered-the-haber-process/2020277.article",
+            "title": "Who really discovered the Haber process?"
           }
         },
         {
-          "level": 2,
-          "reached_on": "2002",
-          "event": "Kiva's robotic warehouse technology began as diagrams and queuing-theory equations, with no physical test yet.",
+          "level": 3,
+          "reached_on": "1918",
+          "event": "Giacomo Fauser began ammonia synthesis experiments in the family workshop in Novara, with a reactor made from a 320 mm howitzer barrel and work on their own water-electrolysis cell for hydrogen.",
           "confidence": "medium",
           "source": {
-            "url": "https://spectrum.ieee.org/amp/three-engineers-hundreds-of-robots-one-warehouse-2650250959",
-            "title": "Three Engineers, Hundreds of Robots, One Warehouse"
-          }
-        },
-        {
-          "level": 4,
-          "reached_on": "2008-07",
-          "event": "Kiva (then Distrobot) built its first robot models, metal boxes on wheels that moved between points, before navigation and collision detection existed.",
-          "confidence": "low",
-          "source": {
-            "url": "https://spectrum.ieee.org/amp/three-engineers-hundreds-of-robots-one-warehouse-2650250959",
-            "title": "Three Engineers, Hundreds of Robots, One Warehouse"
+            "url": "https://www.treccani.it/enciclopedia/giacomo-fauser_(Dizionario-Biografico)/",
+            "title": "FAUSER, Giacomo - Dizionario Biografico degli Italiani"
           }
         },
         {
           "level": 6,
-          "reached_on": "2012-12",
-          "event": "Symbotic (formerly CasePick Systems) autonomous rovers converted C&S Wholesale Grocers' Newburgh, N.Y. warehouse to full automation of case storage and retrieval, with no human touch after receiving. This was the first full system working in a real warehouse.",
+          "reached_on": "1921",
+          "event": "Fauser's synthetic ammonia pilot plant was running in Novara by early 1921. Its success led Montecatini to found the Società elettrochimica novarese with Fauser on 31 May 1921.",
           "confidence": "medium",
           "source": {
-            "url": "https://www.mmh.com/article/automated_warehouse_requires_no_human_touch_after_receiving",
-            "title": "Automated warehouse requires no human touch after receiving"
+            "url": "https://www.treccani.it/enciclopedia/giacomo-fauser_(Dizionario-Biografico)/",
+            "title": "FAUSER, Giacomo - Dizionario Biografico degli Italiani"
           }
         },
         {
           "level": 7,
-          "reached_on": "2017-10-09",
-          "event": "JD.com announces completion of its Shanghai 'Asia No 1' warehouse with receiving, storage, packaging and sorting fully automatic, using about 1,000 robots.",
-          "confidence": "medium",
+          "reached_on": "2022-04-07",
+          "event": "Merano, Italy: Fauser-Montecatini plant on hydropower electrolytic hydrogen at about 108 t NH3/day, the world's largest renewable ammonia plant of its time; Casale process licensed worldwide from 1921.",
+          "confidence": "low",
           "source": {
-            "url": "https://subsites.chinadaily.com.cn/jiading/2017-10/16/c_709096.htm",
-            "title": "JD.com completes first unmanned warehouse in Shanghai"
-          }
-        }
-      ],
-      "forecasts": [
-        {
-          "year": 2024,
-          "statement": "Smart warehouses are technologically advanced facilities that leverage automation, AI, and real-time data analytics to optimize inventory management and streamline the entire supply chain process.",
-          "verdict": null,
-          "about": {
-            "title": "Smart Warehouses",
-            "relation": "narrower"
-          },
-          "url": "https://www.envisioning.com/hindsight/claims/ftsg-tech-trends-2024-674"
-        },
-        {
-          "year": 2025,
-          "statement": "Smart warehouses are optimizing efficiency in supply chains, reducing human intervention, and introducing innovations like quantum computing and gesture-based control.",
-          "verdict": null,
-          "about": {
-            "title": "Smart Warehouses",
-            "relation": "narrower"
-          },
-          "url": "https://www.envisioning.com/hindsight/claims/ftsg-tech-trends-2025-655"
-        }
-      ]
-    },
-    "tech:integrated-counter-uas-detection-and-defeat-systems-7548b5f7-af5a-4fe4-88fc-6ca554ae7eb9": {
-      "level": 8,
-      "explainer": "integrated-counter-uas-detection-and-defeat-systems",
-      "explainer_text": {
-        "headline": "Radar, radio and optical sensors track one drone, then the system jams it or destroys it.",
-        "caption": "Operators can answer hostile drones in layers, with jamming or cyber means as soft-kill and lasers or interceptors as hard-kill."
-      },
-      "description": [
-        "It works in real use, but commercial use is at an early stage.",
-        "No record yet: Cost, Fiction, Dependencies.",
-        "Radar, radio receivers and optical, infrared and acoustic sensors find an aircraft and help tell it apart from birds. Command software combines their readings into one picture for the operator. The response can be jamming the drone's control link, catching it with a net, or destroying it with a laser or interceptor.",
-        "These defenses are built in layers because no single method works against every drone. A drone steered through an optical fiber has no radio link, so radio detection and jamming do not work against it."
-      ],
-      "history": [
-        {
-          "level": 6,
-          "reached_on": "2015-10",
-          "event": "IAI's ELTA unveiled Drone Guard at ADEX Seoul. It combines adapted 3-D radars, EO sensors and electronic-attack jamming. IAI said it had begun demonstrating it to potential customers.",
-          "confidence": "medium",
-          "source": {
-            "url": "https://www.upi.com/Defense-News/2015/10/23/New-Israeli-anti-drone-counter-measure-makes-debut/4461445628183/",
-            "title": "New Israeli anti-drone counter-measure makes debut"
-          }
-        },
-        {
-          "level": 8,
-          "reached_on": "2018-08",
-          "event": "The UK Ministry of Defence selected Rafael's Drone Dome and ordered six systems (about $20m). The UK is Rafael's first customer for the system.",
-          "confidence": "high",
-          "source": {
-            "url": "https://en.globes.co.il/en/article-1001250393",
-            "title": "Rafael to sell 6 anti-drone systems to UK"
+            "url": "https://www.mdpi.com/1577874",
+            "title": "MDPI review on renewable ammonia history"
           }
         }
       ]
@@ -6839,84 +6731,6 @@
         }
       ]
     },
-    "tech:active-monitoring-drone-be61cb89-d920-4799-9ebd-f0ce927d0a03": {
-      "level": 8,
-      "explainer": "active-monitoring-drone",
-      "explainer_text": {
-        "headline": "One drone reads imagery, heat and air, then sends the data to the city in real time.",
-        "caption": "City teams can analyse the readings right away and detect problems early."
-      },
-      "description": [
-        "It works in real use.",
-        "No record yet: Cost, Barriers, Adoption, Dependencies.",
-        "The drone flies over streets and structures with cameras, thermal sensors and air quality instruments. Its communication system sends the images and readings to urban management systems. City teams or software analyze them to spot problems such as traffic disruption or structural damage.",
-        "Cities use it to inspect bridges and other structures, follow traffic flow and see what is happening during emergencies. Unlike fixed sensors, the drone can be redeployed to wherever a closer look is needed."
-      ],
-      "history": [
-        {
-          "level": 2,
-          "reached_on": "1974-09",
-          "event": "A paper on civilian applications of remotely piloted vehicles lists possible missions, including in urban settings, and examines the obstacles to civilian use.",
-          "confidence": "medium",
-          "source": {
-            "url": "https://ntrs.nasa.gov/citations/19740057736",
-            "title": "RPVs - Exploring civilian applications"
-          }
-        },
-        {
-          "level": 4,
-          "reached_on": "1993",
-          "event": "Savannah River Site and partners reported a miniature helicopter platform with physical and chemical sensors whose output was integrated with flight control for real-time data acquisition.",
-          "confidence": "medium",
-          "source": {
-            "url": "https://www.osti.gov/biblio/10136703",
-            "title": "Aerial robotic data acquisition system"
-          }
-        },
-        {
-          "level": 6,
-          "reached_on": "1996",
-          "event": "A sensor-carrying miniature helicopter flew over two previously characterised contaminated sites at the Savannah River Site, including uranium-contaminated Steed Pond.",
-          "confidence": "high",
-          "source": {
-            "url": "https://www.osti.gov/biblio/268933",
-            "title": "Application of UAVs at the Savannah River Site"
-          }
-        },
-        {
-          "level": 7,
-          "reached_on": "2005-09",
-          "event": "CRASAR (University of South Florida) flew a small UAV plane and mini helicopter for Florida responders after Hurricane Katrina in Pearlington, Mississippi. Video and thermal imagery showed no trapped survivors and no flood threat within two hours.",
-          "confidence": "medium",
-          "source": {
-            "url": "https://phys.org/news/2005-09-usf-deploys-mini-unmanned-aircraft.html",
-            "title": "USF Deploys Mini Unmanned Search Aircraft After Katrina"
-          }
-        },
-        {
-          "level": 8,
-          "reached_on": "2009",
-          "event": "The Mesa County Sheriff's Office (Colorado) bought two drones: a $55,000 Falcon fixed-wing and an $18,000 Draganfly multicopter. Uses were search for missing persons and aerial photography of crime scenes and accident sites.",
-          "confidence": "medium",
-          "source": {
-            "url": "https://statetechmagazine.com/article/2014/04/drones-aid-search-and-rescue-operations",
-            "title": "Drones Aid Search and Rescue Operations"
-          }
-        }
-      ],
-      "forecasts": [
-        {
-          "year": 2024,
-          "statement": "New technologies such as edge drones, connected cameras, and novel communication systems are being used to enhance urban management processes.",
-          "verdict": null,
-          "about": {
-            "title": "Enabled Devices for Urban Management",
-            "relation": "narrower"
-          },
-          "url": "https://www.envisioning.com/hindsight/claims/ftsg-tech-trends-2024-513"
-        }
-      ]
-    },
     "tech:digital-supply-chain-twins-174f21c0-52a9-4338-9d2c-3106cb4c33c0": {
       "level": 7,
       "explainer": "supply-chain-digital-twins",
@@ -7062,6 +6876,367 @@
             "relation": "narrower"
           },
           "url": "https://www.envisioning.com/hindsight/claims/ftsg-tech-trends-2024-145"
+        }
+      ]
+    },
+    "tech:cyber-physical-security-platform-50910500-d0b5-4fc4-b33f-38a82c8c9b70": {
+      "level": 9,
+      "explainer": "cyber-physical-security-platform",
+      "explainer_text": {
+        "headline": "One platform links events from IT networks and control systems to spot attacks that cross both.",
+        "caption": "It can then automate a response that takes the physical process into account, where a digital attack can cause physical harm."
+      },
+      "description": [
+        "It is fully proven, and early adopters use it: 13% of surveyed industrial organizations.",
+        "No record yet: Cost, Dependencies.",
+        "The platform watches IT networks and operational technology, the systems that control physical processes, such as industrial control equipment. Machine learning models look for anomalies and attack patterns, and link events on one side with events on the other. The platform then coordinates a response across both, which it can automate.",
+        "It catches attacks that pass from digital systems into machinery, and it weighs physical consequences that ordinary IT security does not. The built-in constraint is that a response acts on a running process, so the wrong action can itself compromise safety."
+      ],
+      "history": [
+        {
+          "level": 2,
+          "reached_on": "2002-10-21",
+          "event": "Rockwell Automation filed (priority date) a patent application on intrusion detection for industrial controller networks, including network-based detection with industrial protocol signatures. It reports no experiment.",
+          "confidence": "high",
+          "source": {
+            "url": "https://patents.google.com/patent/EP1414215A2/en",
+            "title": "System and methodology providing automation security protocols and intrusion detection in an industrial controller environment"
+          }
+        },
+        {
+          "level": 3,
+          "reached_on": "2006-11",
+          "event": "University of Tennessee researchers showed anomaly-based intrusion detection (AAKR with a sequential probability ratio test) detecting common attacks on a simulated SCADA system.",
+          "confidence": "medium",
+          "source": {
+            "url": "https://www.osti.gov/biblio/22030013-anomaly-based-intrusion-detection-scada-systems",
+            "title": "Anomaly-based intrusion detection for SCADA systems"
+          }
+        },
+        {
+          "level": 4,
+          "reached_on": "2010",
+          "event": "SRI International, with Sandia and ArcSight, built and tested the DATES intrusion detection and SIEM system for energy control systems on lab testbeds at SRI and Sandia (signature, model-based and flow anomaly detection, cross-site correlation).",
+          "confidence": "low",
+          "source": {
+            "url": "https://csl.sri.com/projects/dates/",
+            "title": "DATES: Detection and Analysis of Threats to the Energy Sector"
+          }
+        },
+        {
+          "level": 7,
+          "reached_on": "2015-04-28",
+          "event": "Darktrace announced that its Industrial Immune System for SCADA threat detection was already rolled out at the power generator Drax, extending monitoring from corporate IT into SCADA.",
+          "confidence": "high",
+          "source": {
+            "url": "https://darktrace.com/news/darktrace-launches-industrial-immune-system-for-critical-infrastructure",
+            "title": "Darktrace Launches Industrial Immune System for Critical Infrastructure"
+          }
+        },
+        {
+          "level": 8,
+          "reached_on": "2016-10-24",
+          "event": "Nozomi Networks released SCADAguardian, an OT network monitoring and anomaly-detection product, as available now, monitoring 50,000+ industrial devices at customer sites including Enel.",
+          "confidence": "low",
+          "source": {
+            "url": "https://www.nozominetworks.com/press-release/nozomi-networks-delivers-the-industrys-most-advanced-and-proven-cybersecurity-and-operational-visibility-for-industrial-networks",
+            "title": "Nozomi Networks Delivers the Industry's Most Advanced and Proven Cybersecurity and Operational Visibility for Industrial Networks"
+          }
+        },
+        {
+          "level": 9,
+          "reached_on": "2025-02-28",
+          "event": "Gartner published its first Magic Quadrant for cyber-physical systems protection platforms, ranking 17 named vendors (Claroty, Nozomi Networks, Armis, Dragos and Microsoft as Leaders), which shows a multi-supplier market.",
+          "confidence": "medium",
+          "source": {
+            "url": "https://www.bankinfosecurity.com/claroty-nozomi-armis-top-cyber-physical-security-rankings-a-27632",
+            "title": "Claroty, Nozomi, Armis Top Cyber-Physical Security Rankings"
+          }
+        }
+      ],
+      "forecasts": [
+        {
+          "year": 2014,
+          "statement": "Many of these exponentials will likely create industry disruption in 24 months or more, but there can be competitive opportunities for early adoption.",
+          "verdict": "persisted",
+          "about": {
+            "title": "Cybersecurity",
+            "relation": "narrower"
+          },
+          "url": "https://www.envisioning.com/hindsight/claims/deloitte-tech-trends-2014-013"
+        },
+        {
+          "year": 2015,
+          "statement": "Cybercrime has traditionally been a two-dimensional problem: individuals hiding behind computer screens and hacking into the world’s information systems. That’s about to change as cybercrime goes 3D.",
+          "verdict": "faded",
+          "about": {
+            "title": "Cybersecurity",
+            "relation": "narrower"
+          },
+          "url": "https://www.envisioning.com/hindsight/claims/deloitte-tech-trends-2015-014"
+        }
+      ]
+    },
+    "tech:green-hydrogen-production-51d9de49-6fd7-45a8-ade6-230f8277a5c1": {
+      "level": 7,
+      "explainer": "green-hydrogen-production",
+      "explainer_text": {
+        "headline": "Renewable electricity splits water into hydrogen and oxygen in an electrolyser.",
+        "caption": "The hydrogen carries no fossil carbon, and ports can ship it as liquid hydrogen or ammonia."
+      },
+      "description": [
+        "A prototype works in real conditions, and commercial use is at an early stage.",
+        "No record yet: Fiction.",
+        "An electrolyzer holds two electrodes, an anode and a cathode, separated by an electrolyte that carries charged particles between them. Electricity drives the reaction, so water comes apart into hydrogen and oxygen. The electrolyte can be an alkaline liquid, a solid plastic membrane or a ceramic that works at very high temperatures.",
+        "The process supplies hydrogen without using fossil fuels, and ports can ship it as liquid hydrogen or as ammonia. One limit comes from the power source: renewable electricity fluctuates, and ramping an electrolyzer up and down can degrade its materials."
+      ],
+      "history": [
+        {
+          "level": 1,
+          "reached_on": "1789",
+          "event": "Jan Rudolph Deiman and Adriaan Paets van Troostwijk split water with electricity from an electrostatic machine, discharged on gold electrodes.",
+          "confidence": "high",
+          "source": {
+            "url": "https://mappingignorance.org/?p=17629",
+            "title": null
+          }
+        },
+        {
+          "level": 2,
+          "reached_on": "1891",
+          "event": "Poul la Cour proposed storing wind power as hydrogen and oxygen made by electrolysis of water.",
+          "confidence": "low",
+          "source": {
+            "url": "https://en.wikipedia.org/wiki/Poul_la_Cour",
+            "title": "Poul la Cour"
+          }
+        },
+        {
+          "level": 3,
+          "reached_on": "1895",
+          "event": "Poul la Cour showed at Askov that hydrogen made by electrolysis with wind power can serve as an energy carrier.",
+          "confidence": "low",
+          "source": {
+            "url": "https://en.wikipedia.org/wiki/Poul_la_Cour",
+            "title": null
+          }
+        },
+        {
+          "level": 4,
+          "reached_on": "1895",
+          "event": "Wind-turbine-driven electrolysis at Askov Folk High School produced hydrogen and oxygen stored in a gas tank and used to light the school, 1895 to 1902.",
+          "confidence": "medium",
+          "source": {
+            "url": "https://en.wikipedia.org/wiki/Poul_la_Cour",
+            "title": "Poul la Cour"
+          }
+        },
+        {
+          "level": 5,
+          "reached_on": "2004-07",
+          "event": "Utsira wind-hydrogen demonstration: two 600 kW wind turbines feeding a 48 kW electrolyser (10 Nm3/h) with hydrogen storage, inaugurated in summer 2004.",
+          "confidence": "medium",
+          "source": {
+            "url": "https://www.equinor.com/news/archive/2004/04/15/FACTS",
+            "title": "Key information on the Utsira project"
+          }
+        },
+        {
+          "level": 6,
+          "reached_on": "2022-12-15",
+          "event": "EDP Brasil produced its first green hydrogen at its Pecém pilot plant, with a 3 MW solar plant feeding a 250 Nm3/h electrolyser.",
+          "confidence": "medium",
+          "source": {
+            "url": "https://edp.com/en/europe/portugal/media/news/edp-produces-first-green-hydrogen-molecule-brazil",
+            "title": "EDP produces first green hydrogen molecule in Brazil"
+          }
+        },
+        {
+          "level": 7,
+          "reached_on": "2026-04-15",
+          "event": "White Martins opened its 5 MW Jacareí green hydrogen plant (alkaline electrolyser, wind and solar power) and sells about 800 t/yr to industrial customers.",
+          "confidence": "medium",
+          "source": {
+            "url": "https://www.cnnbrasil.com.br/infra/white-martins-lanca-primeira-planta-de-hidrogenio-verde-do-sudeste/",
+            "title": "White Martins lança primeira planta de hidrogênio verde do Sudeste"
+          }
+        }
+      ],
+      "forecasts": [
+        {
+          "year": 2021,
+          "statement": "Hydrogen has always been an intriguing possible replacement for fossil fuels.",
+          "verdict": "miss",
+          "about": {
+            "title": "Green hydrogen",
+            "relation": "narrower"
+          },
+          "url": "https://www.envisioning.com/hindsight/claims/mit-tr-10-breakthrough-2021-006"
+        }
+      ]
+    },
+    "tech:onboard-carbon-capture-for-ships-7d38a6bd-68f9-5eb5-8463-9a63c92d4eaa": {
+      "level": 8,
+      "description": [
+        "It works in real use.",
+        "No record yet: Cost, Rules, Barriers, Adoption, Fiction, Dependencies.",
+        "A capture plant treats the exhaust before it reaches the air. One design washes the gas with an amine solvent that binds carbon dioxide. Heating the solvent releases the gas, which is liquefied and held in tanks. Another route uses calcium-based sorbents and keeps the carbon as a solid.",
+        "The equipment lets ships that still burn fossil fuel send less carbon dioxide into the air. Its limit is that capture takes energy, so the vessel burns more fuel, and the captured carbon needs a port that can receive it."
+      ],
+      "history": [
+        {
+          "level": 2,
+          "reached_on": "2013-02-12",
+          "event": "DNV and Process Systems Enterprise published a concept design for capturing CO2 from ship exhaust, liquefying it and storing it on board until the ship reaches port.",
+          "confidence": "high",
+          "source": {
+            "url": "https://gcaptain.com/dnv-unveils-concept-design-for-shipboard-carbon-capture-system/",
+            "title": "DNV Unveils Shipboard Carbon Capture System"
+          }
+        },
+        {
+          "level": 3,
+          "reached_on": "2014-10-23",
+          "event": "Peilin Zhou and Haibin Wang of the University of Strathclyde reported that a laboratory CO2 absorption experiment showed that carbon from ship exhaust could be solidified for storage on board.",
+          "confidence": "medium",
+          "source": {
+            "url": "https://strathprints.strath.ac.uk/id/eprint/58068",
+            "title": "CFD simulations of absorption reaction in carbon solidification processes"
+          }
+        },
+        {
+          "level": 7,
+          "reached_on": "2021-10",
+          "event": "Value Maritime equipped Visser Shipping's vessel Nordica with its CO2 capture module, which stores the captured CO2 on board for unloading in port.",
+          "confidence": "medium",
+          "source": {
+            "url": "https://www.freightwaves.com/news/scrubber-alternative-can-now-capture-carbon-emissions-on-vessels",
+            "title": "Scrubber alternative can now capture carbon emissions on vessels"
+          }
+        },
+        {
+          "level": 8,
+          "reached_on": "2025-05-07",
+          "event": "Wärtsilä made its onboard carbon capture system commercially available to shipowners after a full-scale installation on Solvang's gas carrier Clipper Eris.",
+          "confidence": "low",
+          "source": {
+            "url": "https://www.wartsila.com/media/news/07-05-2025-wartsila-launches-carbon-capture-solution-to-shipping-market-after-world-first-full-scale-installation-success-3582634",
+            "title": null
+          }
+        }
+      ]
+    },
+    "tech:integrated-counter-uas-detection-and-defeat-systems-7548b5f7-af5a-4fe4-88fc-6ca554ae7eb9": {
+      "level": 8,
+      "explainer": "integrated-counter-uas-detection-and-defeat-systems",
+      "explainer_text": {
+        "headline": "Radar, radio and optical sensors track one drone, then the system jams it or destroys it.",
+        "caption": "Operators can answer hostile drones in layers, with jamming or cyber means as soft-kill and lasers or interceptors as hard-kill."
+      },
+      "description": [
+        "It works in real use, but commercial use is at an early stage.",
+        "No record yet: Cost, Fiction, Dependencies.",
+        "Radar, radio receivers and optical, infrared and acoustic sensors find an aircraft and help tell it apart from birds. Command software combines their readings into one picture for the operator. The response can be jamming the drone's control link, catching it with a net, or destroying it with a laser or interceptor.",
+        "These defenses are built in layers because no single method works against every drone. A drone steered through an optical fiber has no radio link, so radio detection and jamming do not work against it."
+      ],
+      "history": [
+        {
+          "level": 6,
+          "reached_on": "2015-10",
+          "event": "IAI's ELTA unveiled Drone Guard at ADEX Seoul. It combines adapted 3-D radars, EO sensors and electronic-attack jamming. IAI said it had begun demonstrating it to potential customers.",
+          "confidence": "medium",
+          "source": {
+            "url": "https://www.upi.com/Defense-News/2015/10/23/New-Israeli-anti-drone-counter-measure-makes-debut/4461445628183/",
+            "title": "New Israeli anti-drone counter-measure makes debut"
+          }
+        },
+        {
+          "level": 8,
+          "reached_on": "2018-08",
+          "event": "The UK Ministry of Defence selected Rafael's Drone Dome and ordered six systems (about $20m). The UK is Rafael's first customer for the system.",
+          "confidence": "high",
+          "source": {
+            "url": "https://en.globes.co.il/en/article-1001250393",
+            "title": "Rafael to sell 6 anti-drone systems to UK"
+          }
+        }
+      ]
+    },
+    "tech:offshore-wind-energy-cc938eca-45e7-4e28-a3b9-637a45e75390": {
+      "level": 9,
+      "explainer": "offshore-wind-energy",
+      "explainer_text": {
+        "headline": "A floating base lets a wind turbine work in deeper water.",
+        "caption": "This opens deeper waters to offshore wind, though floating technology is still at an early stage."
+      },
+      "description": [
+        "It is fully proven, and early adopters use it: 7.1% of total global installed wind power capacity.",
+        "No record yet: Fiction.",
+        "In shallower water, offshore wind turbines stand on fixed foundations, most often a monopile, a single steel cylinder driven into the sea floor. Deeper sites use floating platforms held by chains and anchors. A spar floats on a long ballasted column, while a semisubmersible spreads its buoyancy sideways. Cables carry the power to land.",
+        "Offshore wind farms supply the onshore grid with power from large turbines placed at sea. Floating platforms open deeper water and can be assembled on shore and towed to the site. Fixed foundations are limited by water depth."
+      ],
+      "history": [
+        {
+          "level": 2,
+          "reached_on": "1972",
+          "event": "William E. Heronemus (UMass Amherst) proposed a large offshore wind power system of megawatt-scale turbines moored on the US Atlantic continental shelf.",
+          "confidence": "medium",
+          "source": {
+            "url": "https://www.osti.gov/biblio/6046094",
+            "title": "Power from the ocean winds"
+          }
+        },
+        {
+          "level": 6,
+          "reached_on": "1990",
+          "event": "A single 220 kW Wind World W25 turbine (Svante 1) was installed in the sea at Nogersund, Sweden, the first offshore wind turbine, ahead of any offshore farm.",
+          "confidence": "medium",
+          "source": {
+            "url": "https://en.wikipedia.org/wiki/List_of_offshore_wind_farms_in_Sweden",
+            "title": "List of offshore wind farms in Sweden"
+          }
+        },
+        {
+          "level": 7,
+          "reached_on": "1991",
+          "event": "Elkraft/SEAS put Vindeby, 11 Bonus 450 kW turbines off Lolland, into grid operation as a test of offshore wind's viability; it ran 25 years.",
+          "confidence": "high",
+          "source": {
+            "url": "https://orsted.com/en/media/news/2017/03/the-worlds-first-offshore-wind-farm-is-retiring",
+            "title": "The world's first offshore wind farm is retiring"
+          }
+        },
+        {
+          "level": 8,
+          "reached_on": "2002-12-11",
+          "event": "Elsam completed Horns Rev 1, 80 Vestas V80 2 MW turbines (160 MW) in the North Sea, the world's first large-scale offshore wind farm.",
+          "confidence": "high",
+          "source": {
+            "url": "https://en.wikipedia.org/wiki/Horns_Rev_Offshore_Wind_Farm",
+            "title": "Horns Rev Offshore Wind Farm"
+          }
+        },
+        {
+          "level": 9,
+          "reached_on": "2010-12",
+          "event": "EWEA statistics show offshore wind in routine use in Europe at end of 2010: 1,136 grid-connected turbines, 2,946 MW in 45 wind farms in nine countries, with 883 MW added that year.",
+          "confidence": "high",
+          "source": {
+            "url": "https://maritime-executive.com/article/european-offshore-wind-power-market-increases-51",
+            "title": "European Offshore Wind Power Market Increases by 51%"
+          }
+        }
+      ],
+      "forecasts": [
+        {
+          "year": 2025,
+          "statement": "Offshore wind turbines generate electricity by harnessing wind energy over open water, where wind speeds are typically stronger and more consistent than on land.",
+          "verdict": null,
+          "about": {
+            "title": "Offshore Wind Turbines",
+            "relation": "narrower"
+          },
+          "url": "https://www.envisioning.com/hindsight/claims/ftsg-tech-trends-2025-305"
         }
       ]
     }
